@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Silabio · revisión de audios</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="cabecera">
+    <div class="cabecera__fila">
+      <h1>Silabio · revisión de audios</h1>
+      <p class="cabecera__estado" id="estado-manifiesto" aria-live="polite">Cargando…</p>
+    </div>
+
+    <div class="contadores" id="contadores" aria-live="polite"></div>
+
+    <div class="barra">
+      <label class="campo">
+        <span>Lote</span>
+        <select id="sel-lote"></select>
+      </label>
+      <div class="segmentos" role="group" aria-label="Filtrar por estado" id="filtros">
+        <button type="button" data-filtro="todos">Todos</button>
+        <button type="button" data-filtro="pendiente">Pendientes</button>
+        <button type="button" data-filtro="bien">Bien</button>
+        <button type="button" data-filtro="mal">Mal</button>
+        <button type="button" data-filtro="comentados">Con comentario</button>
+      </div>
+      <label class="campo campo--crece">
+        <span>Buscar</span>
+        <input type="search" id="buscar" placeholder="sílaba, archivo, texto…" autocomplete="off">
+      </label>
+      <div class="segmentos" role="group" aria-label="Velocidad para todos" id="velocidades">
+        <button type="button" data-velocidad="0.75">0.75×</button>
+        <button type="button" data-velocidad="1">1×</button>
+      </div>
+    </div>
+
+    <div class="barra barra--acciones">
+      <button type="button" id="btn-actualizar">↻ Actualizar</button>
+      <button type="button" id="btn-copiar">Copiar resumen</button>
+      <button type="button" id="btn-exportar">Exportar revisión (.json)</button>
+      <label class="boton">Importar revisión<input type="file" id="in-importar" accept="application/json,.json" hidden></label>
+      <label class="boton boton--primario">＋ Añadir audios para escuchar<input type="file" id="in-locales" accept="audio/*" multiple hidden></label>
+    </div>
+
+    <div class="aviso-nuevos" id="aviso-nuevos" hidden>
+      Hay audios nuevos o cambios publicados.
+      <button type="button" id="btn-aplicar-nuevos">Mostrar ahora</button>
+    </div>
+  </header>
+
+  <details class="avisos" id="avisos" hidden>
+    <summary id="avisos-resumen"></summary>
+    <ul id="avisos-lista"></ul>
+  </details>
+
+  <main id="lista" tabindex="-1"></main>
+
+  <div class="soltar" id="soltar" hidden><p>Suelta los audios para escucharlos aquí</p></div>
+
+  <footer class="pie">
+    <p><strong>Atajos</strong> (con una tarjeta seleccionada): <kbd>Espacio</kbd> reproducir/pausar ·
+      <kbd>R</kbd> repetir · <kbd>B</kbd> bien · <kbd>M</kbd> mal · <kbd>U</kbd> quitar marca ·
+      <kbd>J</kbd>/<kbd>K</kbd> siguiente/anterior · <kbd>C</kbd> comentar</p>
+    <p>Las marcas y comentarios se guardan en este navegador. Usa «Exportar revisión» para compartirlos.</p>
+  </footer>
+
+  <noscript><p class="vacio">Esta página necesita JavaScript.</p></noscript>
+</body>
+</html>

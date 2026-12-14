@@ -1,0 +1,17 @@
+{
+  "name": "silabio-revision-audios",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Página reutilizable para escuchar y validar audios de Silabio.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "node scripts/servir.mjs",
+    "manifiesto": "node scripts/manifiesto.mjs",
+    "agregar": "node scripts/agregar.mjs",
+    "verificar": "node scripts/verificar.mjs",
+    "test": "node --test scripts/manifiesto.test.mjs"
+  }
+}

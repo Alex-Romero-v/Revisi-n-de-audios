@@ -1,0 +1,11 @@
+# Se genera en cada despliegue y en el servidor local
+public/manifest.json
+public/manifest.json.*.tmp
+
+node_modules/
+.vercel/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.env*
