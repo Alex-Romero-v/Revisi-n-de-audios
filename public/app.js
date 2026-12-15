@@ -733,6 +733,10 @@
         archivo: a.archivo,
         grupo: a.grupo || '',
         etiqueta: a.etiqueta || '',
+        texto: a.texto || '',
+        prompt: a.prompt || '',
+        voz: a.voz || '',
+        modelo: a.modelo || '',
         hash: a.hash || '',
         estado: estadoDe(clave),
         comentario: r.comentario || '',
@@ -781,11 +785,97 @@
     return lineas.join('\n');
   }
 
-  async function copiarResumen() {
-    const texto = textoResumen();
+  function escaparCeldaMd(texto) {
+    return String(texto || '')
+      .trim()
+      .replace(/\|/g, '\\|')
+      .replace(/\s*\r?\n\s*/g, ' / ');
+  }
+
+  function tituloDeLote(idLote) {
+    if (idLote === '(local)') return 'Añadidos en este navegador';
+    const l = estado.manifiesto && estado.manifiesto.lotes.find((x) => x.id === idLote);
+    return l && l.titulo ? l.titulo : idLote;
+  }
+
+  function textoMarkdown() {
+    const filas = filasRevision();
+    const bien = filas.filter((f) => f.estado === 'bien').length;
+    const mal = filas.filter((f) => f.estado === 'mal').length;
+    const pend = filas.length - bien - mal;
+
+    const porLote = new Map();
+    for (const f of filas) {
+      if (!porLote.has(f.lote)) porLote.set(f.lote, []);
+      porLote.get(f.lote).push(f);
+    }
+
+    const etiquetaEstado = {
+      bien: '✅ Bien',
+      mal: '❌ Mal',
+      pendiente: '⏳ Pendiente',
+    };
+
+    const lineas = [
+      '# Revisión de audios Silabio',
+      '',
+      `- **Fecha:** ${new Date().toLocaleString('es-MX')}`,
+      `- **Página:** ${location.origin + location.pathname}`,
+      `- **Totales:** ${filas.length} audios · ${bien} bien · ${mal} mal · ${pend} pendientes`,
+    ];
+
+    for (const [lote, lista] of porLote) {
+      const lBien = lista.filter((f) => f.estado === 'bien').length;
+      const lMal = lista.filter((f) => f.estado === 'mal').length;
+      const lPend = lista.length - lBien - lMal;
+      const titulo = tituloDeLote(lote);
+      lineas.push(
+        '',
+        `## ${titulo} (\`${lote}\`)`,
+        '',
+        `_${lista.length} audios: ${lBien} bien · ${lMal} mal · ${lPend} pendientes_`,
+        '',
+        '| Grupo | Archivo | Etiqueta | Prompt | Estado | Comentario |',
+        '| :--- | :--- | :--- | :--- | :--- | :--- |'
+      );
+      for (const f of lista) {
+        const promptMd = f.prompt ? `\`${escaparCeldaMd(f.prompt).replace(/`/g, "'")}\`` : '—';
+        const comentarioMd = f.comentario ? escaparCeldaMd(f.comentario) : '—';
+        lineas.push(
+          `| ${escaparCeldaMd(f.grupo) || '—'} | \`${escaparCeldaMd(f.archivo)}\` | ${escaparCeldaMd(f.etiqueta) || '—'} | ${promptMd} | ${etiquetaEstado[f.estado]} | ${comentarioMd} |`
+        );
+      }
+    }
+
+    const aprobados = filas.filter((f) => f.estado === 'bien');
+    const rechazados = filas.filter((f) => f.estado === 'mal');
+    if (aprobados.length || rechazados.length) {
+      lineas.push('', '## Resumen para prompts');
+      if (aprobados.length) {
+        lineas.push('', '### ✅ Aprobados');
+        for (const f of aprobados) {
+          lineas.push(
+            `- **${f.grupo || f.archivo}** (\`${f.archivo}\`): ${f.prompt ? `\`${f.prompt}\`` : '(sin prompt)'}${f.comentario ? ` — ${escaparCeldaMd(f.comentario)}` : ''}`
+          );
+        }
+      }
+      if (rechazados.length) {
+        lineas.push('', '### ❌ Rechazados');
+        for (const f of rechazados) {
+          lineas.push(
+            `- **${f.grupo || f.archivo}** (\`${f.archivo}\`): ${f.prompt ? `\`${f.prompt}\`` : '(sin prompt)'}${f.comentario ? ` — ${escaparCeldaMd(f.comentario)}` : ''}`
+          );
+        }
+      }
+    }
+
+    return lineas.join('\n');
+  }
+
+  async function copiarTexto(texto, mensajeOk) {
     try {
       await navigator.clipboard.writeText(texto);
-      notificar('Resumen copiado. Pégalo donde lo necesites.');
+      notificar(mensajeOk);
     } catch {
       const area = h('textarea', { style: 'position:fixed;opacity:0' });
       area.value = texto;
@@ -798,8 +888,16 @@
         ok = false;
       }
       area.remove();
-      notificar(ok ? 'Resumen copiado.' : 'No se pudo copiar; usa «Exportar revisión».');
+      notificar(ok ? mensajeOk : 'No se pudo copiar; usa «Exportar revisión».');
     }
+  }
+
+  async function copiarResumen() {
+    await copiarTexto(textoResumen(), 'Resumen copiado. Pégalo donde lo necesites.');
+  }
+
+  async function copiarMarkdown() {
+    await copiarTexto(textoMarkdown(), 'Revisión en Markdown copiada al portapapeles.');
   }
 
   async function importar(archivo) {
@@ -927,6 +1025,7 @@
   });
   $('#btn-exportar').addEventListener('click', exportar);
   $('#btn-copiar').addEventListener('click', copiarResumen);
+  $('#btn-copiar-md').addEventListener('click', copiarMarkdown);
   $('#in-importar').addEventListener('change', (e) => {
     const f = e.target.files && e.target.files[0];
     if (f) importar(f);

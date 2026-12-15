@@ -70,7 +70,7 @@ recuadro de avisos y sigue funcionando con lo demás.
 
 Las marcas se guardan **en el navegador** (localStorage) y quedan ligadas al contenido del archivo:
 si un audio se regenera con el mismo nombre, vuelve a salir como pendiente.
-Para compartirlas: **Copiar resumen** (texto para pegar) o **Exportar revisión** (`.json`, se puede **Importar** en otro equipo).
+Para compartirlas: **Copiar resumen** (texto simple), **Copiar Markdown** (tabla y resumen de prompts en `.md`) o **Exportar revisión** (`.json`, se puede **Importar** en otro equipo).
 
 ## Probar en tu PC
 

@@ -1,116 +1,74 @@
 {
-  "titulo": "ave, ge, gi, ropa, puro (3 opciones por audio)",
+  "titulo": "ave, ge, gi, ropa, puro (aprobados + nuevas tomas de ave y ge)",
   "fecha": "2026-12-15",
-  "descripcion": "Voz joven mexicana alegre, estilo maestra agradable de niños (Susana Elizabeth · eleven_v4). Tres matices por cada palabra/sílaba.",
+  "descripcion": "Se conservan las 3 tomas aprobadas (gi, ropa, puro) y se regeneran 3 opciones nuevas para ave (IPA/minúscula sin abreviatura) y ge (IPA /xe/ y grafía ge) siguiendo la skill silabio-audios-elevenlabs.",
   "predeterminado": {
     "voz": "cAvMBIZ0VNTU8XdsUpEq",
     "modelo": "eleven_v4"
   },
   "audios": {
-    "ave_op1_alegre_amable.mp3": {
+    "ave_v2_op1_amable_ipa.mp3": {
       "grupo": "ave",
       "texto": "ave",
       "uso": "palabra «ave»",
-      "prompt": "[alegre y amable] Ave.",
-      "etiqueta": "opción 1 · alegre y amable"
+      "prompt": "[amable, cálida y pausada] /ˈa.be/.",
+      "etiqueta": "ronda 2 · opción 1 (amable IPA)"
     },
-    "ave_op2_entusiasta_calida.mp3": {
+    "ave_v2_op2_ipa_dulce.mp3": {
       "grupo": "ave",
       "texto": "ave",
       "uso": "palabra «ave»",
-      "prompt": "[entusiasta y cálida] Ave.",
-      "etiqueta": "opción 2 · entusiasta y cálida"
+      "prompt": "[dulce, alegre y pausada] /ˈa.be/",
+      "etiqueta": "ronda 2 · opción 2 (dulce IPA)"
     },
-    "ave_op3_dulce_pausada.mp3": {
+    "ave_v2_op3_suave_pausada.mp3": {
       "grupo": "ave",
       "texto": "ave",
       "uso": "palabra «ave»",
-      "prompt": "[dulce, alegre y pausada] Ave.",
-      "etiqueta": "opción 3 · dulce y pausada"
+      "prompt": "[suave, dulce y pausada] ave",
+      "etiqueta": "ronda 2 · opción 3 (suave)"
     },
-    "ge_op1_alegre_amable.mp3": {
+    "ge_v2_op1_ipa_dulce.mp3": {
       "grupo": "ge",
       "texto": "ge",
       "uso": "sílaba «ge» /xe/ (gente, gemelo)",
-      "prompt": "[alegre y amable] Jé.",
-      "etiqueta": "opción 1 · alegre y amable"
+      "prompt": "[dulce, alegre y pausada] /xe/",
+      "etiqueta": "ronda 2 · opción 1 (dulce IPA /xe/)"
     },
-    "ge_op2_entusiasta_calida.mp3": {
+    "ge_v2_op2_grafia_dulce.mp3": {
       "grupo": "ge",
       "texto": "ge",
       "uso": "sílaba «ge» /xe/ (gente, gemelo)",
-      "prompt": "[entusiasta y cálida] Jé.",
-      "etiqueta": "opción 2 · entusiasta y cálida"
+      "prompt": "[dulce, alegre y pausada] ge",
+      "etiqueta": "ronda 2 · opción 2 (dulce grafía ge)"
     },
-    "ge_op3_dulce_pausada.mp3": {
+    "ge_v2_op3_amable_calida.mp3": {
       "grupo": "ge",
       "texto": "ge",
       "uso": "sílaba «ge» /xe/ (gente, gemelo)",
-      "prompt": "[dulce, alegre y pausada] Jé.",
-      "etiqueta": "opción 3 · dulce y pausada"
-    },
-    "gi_op1_alegre_amable.mp3": {
-      "grupo": "gi",
-      "texto": "gi",
-      "uso": "sílaba «gi» /xi/ (girasol, gigante)",
-      "prompt": "[alegre y amable] Jí.",
-      "etiqueta": "opción 1 · alegre y amable"
-    },
-    "gi_op2_entusiasta_calida.mp3": {
-      "grupo": "gi",
-      "texto": "gi",
-      "uso": "sílaba «gi» /xi/ (girasol, gigante)",
-      "prompt": "[entusiasta y cálida] Jí.",
-      "etiqueta": "opción 2 · entusiasta y cálida"
+      "prompt": "[amable, cálida y pausada] ge.",
+      "etiqueta": "ronda 2 · opción 3 (amable grafía ge.)"
     },
     "gi_op3_dulce_pausada.mp3": {
       "grupo": "gi",
       "texto": "gi",
       "uso": "sílaba «gi» /xi/ (girasol, gigante)",
       "prompt": "[dulce, alegre y pausada] Jí.",
-      "etiqueta": "opción 3 · dulce y pausada"
-    },
-    "ropa_op1_alegre_amable.mp3": {
-      "grupo": "ropa",
-      "texto": "ropa",
-      "uso": "palabra «ropa» (r fuerte inicial)",
-      "prompt": "[alegre y amable] Ropa.",
-      "etiqueta": "opción 1 · alegre y amable"
-    },
-    "ropa_op2_entusiasta_calida.mp3": {
-      "grupo": "ropa",
-      "texto": "ropa",
-      "uso": "palabra «ropa» (r fuerte inicial)",
-      "prompt": "[entusiasta y cálida] Ropa.",
-      "etiqueta": "opción 2 · entusiasta y cálida"
+      "etiqueta": "aprobada · dulce y pausada"
     },
     "ropa_op3_dulce_pausada.mp3": {
       "grupo": "ropa",
       "texto": "ropa",
       "uso": "palabra «ropa» (r fuerte inicial)",
       "prompt": "[dulce, alegre y pausada] Ropa.",
-      "etiqueta": "opción 3 · dulce y pausada"
-    },
-    "puro_op1_alegre_amable.mp3": {
-      "grupo": "puro",
-      "texto": "puro",
-      "uso": "palabra «puro» (r suave)",
-      "prompt": "[alegre y amable] Puro.",
-      "etiqueta": "opción 1 · alegre y amable"
-    },
-    "puro_op2_entusiasta_calida.mp3": {
-      "grupo": "puro",
-      "texto": "puro",
-      "uso": "palabra «puro» (r suave)",
-      "prompt": "[entusiasta y cálida] Puro.",
-      "etiqueta": "opción 2 · entusiasta y cálida"
+      "etiqueta": "aprobada · dulce y pausada"
     },
     "puro_op3_dulce_pausada.mp3": {
       "grupo": "puro",
       "texto": "puro",
       "uso": "palabra «puro» (r suave)",
       "prompt": "[dulce, alegre y pausada] Puro.",
-      "etiqueta": "opción 3 · dulce y pausada"
+      "etiqueta": "aprobada · dulce y pausada"
     }
   }
 }
