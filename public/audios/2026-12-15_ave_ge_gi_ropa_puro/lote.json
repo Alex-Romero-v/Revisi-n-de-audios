@@ -1,0 +1,116 @@
+{
+  "titulo": "ave, ge, gi, ropa, puro (3 opciones por audio)",
+  "fecha": "2026-12-15",
+  "descripcion": "Voz joven mexicana alegre, estilo maestra agradable de niños (Susana Elizabeth · eleven_v4). Tres matices por cada palabra/sílaba.",
+  "predeterminado": {
+    "voz": "cAvMBIZ0VNTU8XdsUpEq",
+    "modelo": "eleven_v4"
+  },
+  "audios": {
+    "ave_op1_alegre_amable.mp3": {
+      "grupo": "ave",
+      "texto": "ave",
+      "uso": "palabra «ave»",
+      "prompt": "[alegre y amable] Ave.",
+      "etiqueta": "opción 1 · alegre y amable"
+    },
+    "ave_op2_entusiasta_calida.mp3": {
+      "grupo": "ave",
+      "texto": "ave",
+      "uso": "palabra «ave»",
+      "prompt": "[entusiasta y cálida] Ave.",
+      "etiqueta": "opción 2 · entusiasta y cálida"
+    },
+    "ave_op3_dulce_pausada.mp3": {
+      "grupo": "ave",
+      "texto": "ave",
+      "uso": "palabra «ave»",
+      "prompt": "[dulce, alegre y pausada] Ave.",
+      "etiqueta": "opción 3 · dulce y pausada"
+    },
+    "ge_op1_alegre_amable.mp3": {
+      "grupo": "ge",
+      "texto": "ge",
+      "uso": "sílaba «ge» /xe/ (gente, gemelo)",
+      "prompt": "[alegre y amable] Jé.",
+      "etiqueta": "opción 1 · alegre y amable"
+    },
+    "ge_op2_entusiasta_calida.mp3": {
+      "grupo": "ge",
+      "texto": "ge",
+      "uso": "sílaba «ge» /xe/ (gente, gemelo)",
+      "prompt": "[entusiasta y cálida] Jé.",
+      "etiqueta": "opción 2 · entusiasta y cálida"
+    },
+    "ge_op3_dulce_pausada.mp3": {
+      "grupo": "ge",
+      "texto": "ge",
+      "uso": "sílaba «ge» /xe/ (gente, gemelo)",
+      "prompt": "[dulce, alegre y pausada] Jé.",
+      "etiqueta": "opción 3 · dulce y pausada"
+    },
+    "gi_op1_alegre_amable.mp3": {
+      "grupo": "gi",
+      "texto": "gi",
+      "uso": "sílaba «gi» /xi/ (girasol, gigante)",
+      "prompt": "[alegre y amable] Jí.",
+      "etiqueta": "opción 1 · alegre y amable"
+    },
+    "gi_op2_entusiasta_calida.mp3": {
+      "grupo": "gi",
+      "texto": "gi",
+      "uso": "sílaba «gi» /xi/ (girasol, gigante)",
+      "prompt": "[entusiasta y cálida] Jí.",
+      "etiqueta": "opción 2 · entusiasta y cálida"
+    },
+    "gi_op3_dulce_pausada.mp3": {
+      "grupo": "gi",
+      "texto": "gi",
+      "uso": "sílaba «gi» /xi/ (girasol, gigante)",
+      "prompt": "[dulce, alegre y pausada] Jí.",
+      "etiqueta": "opción 3 · dulce y pausada"
+    },
+    "ropa_op1_alegre_amable.mp3": {
+      "grupo": "ropa",
+      "texto": "ropa",
+      "uso": "palabra «ropa» (r fuerte inicial)",
+      "prompt": "[alegre y amable] Ropa.",
+      "etiqueta": "opción 1 · alegre y amable"
+    },
+    "ropa_op2_entusiasta_calida.mp3": {
+      "grupo": "ropa",
+      "texto": "ropa",
+      "uso": "palabra «ropa» (r fuerte inicial)",
+      "prompt": "[entusiasta y cálida] Ropa.",
+      "etiqueta": "opción 2 · entusiasta y cálida"
+    },
+    "ropa_op3_dulce_pausada.mp3": {
+      "grupo": "ropa",
+      "texto": "ropa",
+      "uso": "palabra «ropa» (r fuerte inicial)",
+      "prompt": "[dulce, alegre y pausada] Ropa.",
+      "etiqueta": "opción 3 · dulce y pausada"
+    },
+    "puro_op1_alegre_amable.mp3": {
+      "grupo": "puro",
+      "texto": "puro",
+      "uso": "palabra «puro» (r suave)",
+      "prompt": "[alegre y amable] Puro.",
+      "etiqueta": "opción 1 · alegre y amable"
+    },
+    "puro_op2_entusiasta_calida.mp3": {
+      "grupo": "puro",
+      "texto": "puro",
+      "uso": "palabra «puro» (r suave)",
+      "prompt": "[entusiasta y cálida] Puro.",
+      "etiqueta": "opción 2 · entusiasta y cálida"
+    },
+    "puro_op3_dulce_pausada.mp3": {
+      "grupo": "puro",
+      "texto": "puro",
+      "uso": "palabra «puro» (r suave)",
+      "prompt": "[dulce, alegre y pausada] Puro.",
+      "etiqueta": "opción 3 · dulce y pausada"
+    }
+  }
+}
