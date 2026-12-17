@@ -1,0 +1,12 @@
+{
+  "titulo": "Recorte Que y topo (17 dic 2026)",
+  "fecha": "2026-12-17",
+  "descripcion": "«que» (palabra) y «topo» sonaban dos veces. Se conservó solo la primera toma de cada uno (recorte sobre PCM, RMS de voz −20 dBFS). Escucha el ANTES y el RECORTADO, y marca Bien o Mal el recortado. Todavía no se ha cambiado nada en la app.",
+  "audios": {
+    "que_antes_doble.ogg": { "grupo": "que", "etiqueta": "ANTES · suena dos veces", "texto": "que", "uso": "palabra «que» (pal_que_882dcb), audio actual de la app", "notas": "1,76 s, 2 tomas (0,02–0,42 s y 1,05–1,52 s). Whisper medium: «¿Qué? ¿Qué?»." },
+    "que_recortado_primera_toma.mp3": { "grupo": "que", "etiqueta": "RECORTADO · solo la primera toma", "texto": "que", "uso": "palabra «que» (pal_que_882dcb)", "notas": "0,58 s, 1 isla de voz. QA OK: RMS voz −20,4 dBFS, pico verdadero −7,7 dBTP, Whisper medium «¿Qué?»." },
+    "topo_antes_doble.ogg": { "grupo": "topo", "etiqueta": "ANTES · suena dos veces", "texto": "topo", "uso": "palabra «topo» (pal_topo_06a3c2), audio actual de la app", "notas": "1,94 s, 2 tomas (0,04–0,54 s y 1,06–1,68 s). Whisper medium: «Topo! Topo!»." },
+    "topo_recortado_primera_toma.mp3": { "grupo": "topo", "etiqueta": "RECORTADO · solo la primera toma", "texto": "topo", "uso": "palabra «topo» (pal_topo_06a3c2)", "notas": "0,68 s, 1 isla de voz. QA OK: RMS voz −20,4 dBFS, pico verdadero −7,4 dBTP, Whisper medium «Topo!»." },
+    "silaba_que_actual_referencia.ogg": { "grupo": "que (sílaba)", "etiqueta": "referencia · la sílaba «que» ya suena una sola vez", "texto": "que", "uso": "sílaba «que» (sil_q_que), sin cambios", "notas": "1,20 s, 1 isla de voz (0,05–0,54 s). No se modificó." }
+  }
+}
