@@ -1,0 +1,1627 @@
+{
+ "titulo": "Oraciones con conjunción «y» (69) — 17 dic 2026",
+ "fecha": "2026-12-17",
+ "descripcion": "69 oraciones entre la «s» y la «y» reescritas cambiando «;» por la conjunción «y» (Alex aprobó generarlas). Cada oración trae la PROPUESTA y hasta 2 alternativas, cada toma con una etiqueta de voz distinta. Marca Bien o Mal y pulsa «Copiar Markdown». Todavía no se ha cambiado nada en la app.",
+ "predeterminado": {
+  "voz": "cAvMBIZ0VNTU8XdsUpEq",
+  "modelo": "eleven_v4"
+ },
+ "audios": {
+  "01_s_A_s42.mp3": {
+   "grupo": "01 · S · Susi usa esa mesa y pasa su sopa.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Susi usa esa mesa y pasa su sopa.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Susi usa esa mesa; pasa su sopa.» (ora_t235_susi_usa_esa_mesa_pasa_su_sopa)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Susi usa esa mesa y pasa su sopa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Susy usa esa mesa y pasa su sopa.» Duración 3.129 s. Antes: «Susi usa esa mesa; pasa su sopa.». Imagen sent_s_9 sin cambios."
+  },
+  "01_s_B_s7.mp3": {
+   "grupo": "01 · S · Susi usa esa mesa y pasa su sopa.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Susi usa esa mesa y pasa su sopa.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Susi usa esa mesa; pasa su sopa.» (ora_t235_susi_usa_esa_mesa_pasa_su_sopa)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Susi usa esa mesa y pasa su sopa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Susy usa esa mesa y pasa su sopa.» Duración 3.08 s. Antes: «Susi usa esa mesa; pasa su sopa.». Imagen sent_s_9 sin cambios."
+  },
+  "01_s_C_s1234.mp3": {
+   "grupo": "01 · S · Susi usa esa mesa y pasa su sopa.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Susi usa esa mesa y pasa su sopa.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Susi usa esa mesa; pasa su sopa.» (ora_t235_susi_usa_esa_mesa_pasa_su_sopa)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Susi usa esa mesa y pasa su sopa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Susy usa esa mesa y pasa su sopa.» Duración 3.118 s. Antes: «Susi usa esa mesa; pasa su sopa.». Imagen sent_s_9 sin cambios."
+  },
+  "02_s_A_s42.mp3": {
+   "grupo": "02 · S · Mamá amasa esa masa y papá asea su piso.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Mamá amasa esa masa y papá asea su piso.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Mamá amasa esa masa; papá asea su piso.» (ora_s_11_mama_tilde_amasa_esa_masa_papa_tilde_asea_e85191)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Mamá amasa esa masa y papá asea su piso. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_medium_escribio_igual_sonido_con_otra_separacion) Whisper medium escribió los mismos sonidos con otra separación («asea» → «hace a»); se trata como REVISAR: escúchala con atención Whisper medium: «mamá amasa esa masa y papá hace a su piso» Duración 4.069 s. Antes: «Mamá amasa esa masa; papá asea su piso.». Imagen sent_s_10 sin cambios."
+  },
+  "02_s_B_s7.mp3": {
+   "grupo": "02 · S · Mamá amasa esa masa y papá asea su piso.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Mamá amasa esa masa y papá asea su piso.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Mamá amasa esa masa; papá asea su piso.» (ora_s_11_mama_tilde_amasa_esa_masa_papa_tilde_asea_e85191)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Mamá amasa esa masa y papá asea su piso. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_medium_escribio_igual_sonido_con_otra_separacion) Whisper medium escribió los mismos sonidos con otra separación («asea» → «hace a»); se trata como REVISAR: escúchala con atención Whisper medium: «mamá amasa esa masa y papá hace a su piso» Duración 4.16 s. Antes: «Mamá amasa esa masa; papá asea su piso.». Imagen sent_s_10 sin cambios."
+  },
+  "02_s_C_s1234.mp3": {
+   "grupo": "02 · S · Mamá amasa esa masa y papá asea su piso.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Mamá amasa esa masa y papá asea su piso.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Mamá amasa esa masa; papá asea su piso.» (ora_s_11_mama_tilde_amasa_esa_masa_papa_tilde_asea_e85191)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Mamá amasa esa masa y papá asea su piso. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_medium_escribio_igual_sonido_con_otra_separacion) Whisper medium escribió los mismos sonidos con otra separación («asea» → «hace a»); se trata como REVISAR: escúchala con atención Whisper medium: «mamá amasa esa masa y papá hace a su piso» Duración 4.01 s. Antes: «Mamá amasa esa masa; papá asea su piso.». Imagen sent_s_10 sin cambios."
+  },
+  "03_s_A_s42.mp3": {
+   "grupo": "03 · S · Ese sapo pisa mi piso y Susi se asoma.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Ese sapo pisa mi piso y Susi se asoma.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Ese sapo pisa mi piso; Susi se asoma.» (ora_s_12_ese_sapo_pisa_mi_piso_susi_se_ec47bb)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Ese sapo pisa mi piso y Susi se asoma. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese sapo pisa mi piso y Susy se asoma.» Duración 3.65 s. Antes: «Ese sapo pisa mi piso; Susi se asoma.». Imagen sent_s_11 sin cambios."
+  },
+  "03_s_B_s7.mp3": {
+   "grupo": "03 · S · Ese sapo pisa mi piso y Susi se asoma.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Ese sapo pisa mi piso y Susi se asoma.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Ese sapo pisa mi piso; Susi se asoma.» (ora_s_12_ese_sapo_pisa_mi_piso_susi_se_ec47bb)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Ese sapo pisa mi piso y Susi se asoma. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese sapo pisa mi piso y Susy se asoma.» Duración 3.7 s. Antes: «Ese sapo pisa mi piso; Susi se asoma.». Imagen sent_s_11 sin cambios."
+  },
+  "03_s_C_s1234.mp3": {
+   "grupo": "03 · S · Ese sapo pisa mi piso y Susi se asoma.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Ese sapo pisa mi piso y Susi se asoma.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Ese sapo pisa mi piso; Susi se asoma.» (ora_s_12_ese_sapo_pisa_mi_piso_susi_se_ec47bb)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Ese sapo pisa mi piso y Susi se asoma. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese sapo pisa mi piso y Susy se asoma.» Duración 3.649 s. Antes: «Ese sapo pisa mi piso; Susi se asoma.». Imagen sent_s_11 sin cambios."
+  },
+  "04_s_A_s42.mp3": {
+   "grupo": "04 · S · Susi asea su mesa y mamá puso esa sopa.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Susi asea su mesa y mamá puso esa sopa.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Susi asea su mesa; mamá puso esa sopa.» (ora_s_15_susi_asea_su_mesa_mama_tilde_puso_e_ff9164)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Susi asea su mesa y mamá puso esa sopa. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_medium_escribio_igual_sonido_con_otra_separacion) Whisper medium escribió los mismos sonidos con otra separación («asea» → «hace a»); se trata como REVISAR: escúchala con atención Whisper medium: «Susy hace a su mesa y mamá puso esa sopa.» Duración 3.66 s. Antes: «Susi asea su mesa; mamá puso esa sopa.». Imagen sent_s_14 sin cambios."
+  },
+  "04_s_B_s7.mp3": {
+   "grupo": "04 · S · Susi asea su mesa y mamá puso esa sopa.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Susi asea su mesa y mamá puso esa sopa.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Susi asea su mesa; mamá puso esa sopa.» (ora_s_15_susi_asea_su_mesa_mama_tilde_puso_e_ff9164)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Susi asea su mesa y mamá puso esa sopa. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_medium_escribio_igual_sonido_con_otra_separacion) Whisper medium escribió los mismos sonidos con otra separación («asea» → «hace a»); se trata como REVISAR: escúchala con atención Whisper medium: «Susy hace a su mesa y mamá puso esa sopa.» Duración 3.64 s. Antes: «Susi asea su mesa; mamá puso esa sopa.». Imagen sent_s_14 sin cambios."
+  },
+  "04_s_C_s1234.mp3": {
+   "grupo": "04 · S · Susi asea su mesa y mamá puso esa sopa.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Susi asea su mesa y mamá puso esa sopa.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Susi asea su mesa; mamá puso esa sopa.» (ora_s_15_susi_asea_su_mesa_mama_tilde_puso_e_ff9164)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Susi asea su mesa y mamá puso esa sopa. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_medium_escribio_igual_sonido_con_otra_separacion) Whisper medium escribió los mismos sonidos con otra separación («asea» → «hace a»); se trata como REVISAR: escúchala con atención Whisper medium: «Susy hace a su mesa y mamá puso esa sopa.» Duración 3.72 s. Antes: «Susi asea su mesa; mamá puso esa sopa.». Imagen sent_s_14 sin cambios."
+  },
+  "05_s_A_s42.mp3": {
+   "grupo": "05 · S · Papá pesa esa masa y Pepe pasa su pomo.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Papá pesa esa masa y Pepe pasa su pomo.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Papá pesa esa masa; Pepe pasa su pomo.» (ora_s_16_papa_tilde_pesa_esa_masa_pepe_pasa_64485c)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Papá pesa esa masa y Pepe pasa su pomo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Papá pesa esa masa y Pepe pasa su pomo.» Duración 3.551 s. Antes: «Papá pesa esa masa; Pepe pasa su pomo.». Imagen sent_s_15 sin cambios."
+  },
+  "05_s_B_s7.mp3": {
+   "grupo": "05 · S · Papá pesa esa masa y Pepe pasa su pomo.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Papá pesa esa masa y Pepe pasa su pomo.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Papá pesa esa masa; Pepe pasa su pomo.» (ora_s_16_papa_tilde_pesa_esa_masa_pepe_pasa_64485c)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Papá pesa esa masa y Pepe pasa su pomo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Papá pesa esa masa y Pepe pasa su pomo.» Duración 3.62 s. Antes: «Papá pesa esa masa; Pepe pasa su pomo.». Imagen sent_s_15 sin cambios."
+  },
+  "05_s_C_s1234.mp3": {
+   "grupo": "05 · S · Papá pesa esa masa y Pepe pasa su pomo.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Papá pesa esa masa y Pepe pasa su pomo.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Papá pesa esa masa; Pepe pasa su pomo.» (ora_s_16_papa_tilde_pesa_esa_masa_pepe_pasa_64485c)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Papá pesa esa masa y Pepe pasa su pomo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Papá pesa esa masa y Pepe pasa su pomo.» Duración 3.5 s. Antes: «Papá pesa esa masa; Pepe pasa su pomo.». Imagen sent_s_15 sin cambios."
+  },
+  "06_s_A_s42.mp3": {
+   "grupo": "06 · S · Esa osa pasea paso a paso y su oso se asoma.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Esa osa pasea paso a paso y su oso se asoma.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Esa osa pasea paso a paso; su oso se asoma.» (ora_s_17_esa_osa_pasea_paso_a_paso_su_765ae3)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Esa osa pasea paso a paso y su oso se asoma. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Esa osa pasea paso a paso y su oso se asoma.» Duración 4.16 s. Antes: «Esa osa pasea paso a paso; su oso se asoma.». Imagen sent_s_16 sin cambios."
+  },
+  "06_s_B_s7.mp3": {
+   "grupo": "06 · S · Esa osa pasea paso a paso y su oso se asoma.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Esa osa pasea paso a paso y su oso se asoma.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Esa osa pasea paso a paso; su oso se asoma.» (ora_s_17_esa_osa_pasea_paso_a_paso_su_765ae3)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Esa osa pasea paso a paso y su oso se asoma. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Esa osa pasea paso a paso y su oso se asoma.» Duración 4.41 s. Antes: «Esa osa pasea paso a paso; su oso se asoma.». Imagen sent_s_16 sin cambios."
+  },
+  "06_s_C_s1234.mp3": {
+   "grupo": "06 · S · Esa osa pasea paso a paso y su oso se asoma.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Esa osa pasea paso a paso y su oso se asoma.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Esa osa pasea paso a paso; su oso se asoma.» (ora_s_17_esa_osa_pasea_paso_a_paso_su_765ae3)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Esa osa pasea paso a paso y su oso se asoma. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Esa osa pasea paso a paso y su oso se asoma.» Duración 4.1 s. Antes: «Esa osa pasea paso a paso; su oso se asoma.». Imagen sent_s_16 sin cambios."
+  },
+  "07_s_A_s42.mp3": {
+   "grupo": "07 · S · Mi papá usa su mapa y Susi suma paso a paso.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Mi papá usa su mapa y Susi suma paso a paso.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Mi papá usa su mapa; Susi suma paso a paso.» (ora_t235_mi_pap_usa_su_mapa_susi_suma_paso_a_paso)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Mi papá usa su mapa y Susi suma paso a paso. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mi papá usa su mapa y Susy suma paso a paso.» Duración 3.93 s. Antes: «Mi papá usa su mapa; Susi suma paso a paso.». Imagen sent_s_17 sin cambios."
+  },
+  "07_s_B_s7.mp3": {
+   "grupo": "07 · S · Mi papá usa su mapa y Susi suma paso a paso.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Mi papá usa su mapa y Susi suma paso a paso.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Mi papá usa su mapa; Susi suma paso a paso.» (ora_t235_mi_pap_usa_su_mapa_susi_suma_paso_a_paso)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Mi papá usa su mapa y Susi suma paso a paso. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mi papá usa su mapa y Susy suma paso a paso.» Duración 4.15 s. Antes: «Mi papá usa su mapa; Susi suma paso a paso.». Imagen sent_s_17 sin cambios."
+  },
+  "07_s_C_s1234.mp3": {
+   "grupo": "07 · S · Mi papá usa su mapa y Susi suma paso a paso.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Mi papá usa su mapa y Susi suma paso a paso.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Mi papá usa su mapa; Susi suma paso a paso.» (ora_t235_mi_pap_usa_su_mapa_susi_suma_paso_a_paso)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Mi papá usa su mapa y Susi suma paso a paso. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mi papá usa su mapa y Susy suma paso a paso.» Duración 3.96 s. Antes: «Mi papá usa su mapa; Susi suma paso a paso.». Imagen sent_s_17 sin cambios."
+  },
+  "08_s_A_s42.mp3": {
+   "grupo": "08 · S · Mamá amasa esa masa y Susi asea su mesa paso a paso.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Mamá amasa esa masa y Susi asea su mesa paso a paso.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Mamá amasa esa masa; Susi asea su mesa paso a paso.» (ora_s_19_mama_tilde_amasa_esa_masa_susi_asea_5efd3f)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Mamá amasa esa masa y Susi asea su mesa paso a paso. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_medium_escribio_igual_sonido_con_otra_separacion) Whisper medium escribió los mismos sonidos con otra separación («asea» → «hace a»); se trata como REVISAR: escúchala con atención Whisper medium: «Mamá amasa esa masa y Susy hace a su mesa paso a paso.» Duración 4.999 s. Antes: «Mamá amasa esa masa; Susi asea su mesa paso a paso.». Imagen sent_s_18 sin cambios."
+  },
+  "08_s_B_s7.mp3": {
+   "grupo": "08 · S · Mamá amasa esa masa y Susi asea su mesa paso a paso.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Mamá amasa esa masa y Susi asea su mesa paso a paso.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Mamá amasa esa masa; Susi asea su mesa paso a paso.» (ora_s_19_mama_tilde_amasa_esa_masa_susi_asea_5efd3f)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Mamá amasa esa masa y Susi asea su mesa paso a paso. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_medium_escribio_igual_sonido_con_otra_separacion) Whisper medium escribió los mismos sonidos con otra separación («asea» → «hace a»); se trata como REVISAR: escúchala con atención Whisper medium: «Mamá amasa esa masa y Susy hace a su mesa paso a paso.» Duración 5.19 s. Antes: «Mamá amasa esa masa; Susi asea su mesa paso a paso.». Imagen sent_s_18 sin cambios."
+  },
+  "08_s_C_s1234.mp3": {
+   "grupo": "08 · S · Mamá amasa esa masa y Susi asea su mesa paso a paso.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Mamá amasa esa masa y Susi asea su mesa paso a paso.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Mamá amasa esa masa; Susi asea su mesa paso a paso.» (ora_s_19_mama_tilde_amasa_esa_masa_susi_asea_5efd3f)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Mamá amasa esa masa y Susi asea su mesa paso a paso. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_medium_escribio_igual_sonido_con_otra_separacion) Whisper medium escribió los mismos sonidos con otra separación («asea» → «hace a»); se trata como REVISAR: escúchala con atención Whisper medium: «Mamá amasa esa masa y Susy hace a su mesa paso a paso.» Duración 4.96 s. Antes: «Mamá amasa esa masa; Susi asea su mesa paso a paso.». Imagen sent_s_18 sin cambios."
+  },
+  "09_s_A_s42.mp3": {
+   "grupo": "09 · S · Susi, mi papá pasa esa sopa y Pepe se asoma.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Susi, mi papá pasa esa sopa y Pepe se asoma.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Susi, mi papá pasa esa sopa; Pepe se asoma.» (ora_t235_susi_mi_pap_pasa_esa_sopa_pepe_se_asoma)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Susi, mi papá pasa esa sopa y Pepe se asoma. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Susy, mi papá pasa esa sopa y Pepe se asoma.» Duración 4.05 s. Antes: «Susi, mi papá pasa esa sopa; Pepe se asoma.». Imagen sent_s_19 sin cambios."
+  },
+  "09_s_B_s7.mp3": {
+   "grupo": "09 · S · Susi, mi papá pasa esa sopa y Pepe se asoma.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Susi, mi papá pasa esa sopa y Pepe se asoma.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Susi, mi papá pasa esa sopa; Pepe se asoma.» (ora_t235_susi_mi_pap_pasa_esa_sopa_pepe_se_asoma)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Susi, mi papá pasa esa sopa y Pepe se asoma. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Susy, mi papá pasa esa sopa y Pepe se asoma.» Duración 4.04 s. Antes: «Susi, mi papá pasa esa sopa; Pepe se asoma.». Imagen sent_s_19 sin cambios."
+  },
+  "09_s_C_s1234.mp3": {
+   "grupo": "09 · S · Susi, mi papá pasa esa sopa y Pepe se asoma.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Susi, mi papá pasa esa sopa y Pepe se asoma.",
+   "uso": "Oración reescrita con «y» de la lección S; reemplazaría a «Susi, mi papá pasa esa sopa; Pepe se asoma.» (ora_t235_susi_mi_pap_pasa_esa_sopa_pepe_se_asoma)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Susi, mi papá pasa esa sopa y Pepe se asoma. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Susy, mi papá pasa esa sopa y Pepe se asoma.» Duración 3.97 s. Antes: «Susi, mi papá pasa esa sopa; Pepe se asoma.». Imagen sent_s_19 sin cambios."
+  },
+  "10_l_A_s42.mp3": {
+   "grupo": "10 · L · Lola apila la lima y usa la mesa.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Lola apila la lima y usa la mesa.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Lola apila la lima; usa la mesa.» (ora_t235_lola_apila_la_lima_usa_la_mesa)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Lola apila la lima y usa la mesa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Lola apila la lima y usa la mesa.» Duración 3.02 s. Antes: «Lola apila la lima; usa la mesa.». Imagen sent_l_9 sin cambios."
+  },
+  "10_l_B_s7.mp3": {
+   "grupo": "10 · L · Lola apila la lima y usa la mesa.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Lola apila la lima y usa la mesa.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Lola apila la lima; usa la mesa.» (ora_t235_lola_apila_la_lima_usa_la_mesa)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Lola apila la lima y usa la mesa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Lola apila la lima y usa la mesa.» Duración 3.0 s. Antes: «Lola apila la lima; usa la mesa.». Imagen sent_l_9 sin cambios."
+  },
+  "10_l_C_s1234.mp3": {
+   "grupo": "10 · L · Lola apila la lima y usa la mesa.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Lola apila la lima y usa la mesa.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Lola apila la lima; usa la mesa.» (ora_t235_lola_apila_la_lima_usa_la_mesa)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Lola apila la lima y usa la mesa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Lola apila la lima y usa la mesa.» Duración 2.92 s. Antes: «Lola apila la lima; usa la mesa.». Imagen sent_l_9 sin cambios."
+  },
+  "11_l_A_s42.mp3": {
+   "grupo": "11 · L · Pamela, pasa la lima y usa la mesa.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Pamela, pasa la lima y usa la mesa.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Pamela, pasa la lima; usa la mesa.» (ora_t235_pamela_pasa_la_lima_usa_la_mesa)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Pamela, pasa la lima y usa la mesa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Pamela, pasa la lima y usa la mesa.» Duración 2.94 s. Antes: «Pamela, pasa la lima; usa la mesa.». Imagen sent_l_13 sin cambios."
+  },
+  "11_l_B_s7.mp3": {
+   "grupo": "11 · L · Pamela, pasa la lima y usa la mesa.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Pamela, pasa la lima y usa la mesa.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Pamela, pasa la lima; usa la mesa.» (ora_t235_pamela_pasa_la_lima_usa_la_mesa)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Pamela, pasa la lima y usa la mesa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Pamela, pasa la lima y usa la mesa.» Duración 2.91 s. Antes: «Pamela, pasa la lima; usa la mesa.». Imagen sent_l_13 sin cambios."
+  },
+  "11_l_C_s1234.mp3": {
+   "grupo": "11 · L · Pamela, pasa la lima y usa la mesa.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Pamela, pasa la lima y usa la mesa.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Pamela, pasa la lima; usa la mesa.» (ora_t235_pamela_pasa_la_lima_usa_la_mesa)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Pamela, pasa la lima y usa la mesa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Pamela, pasa la lima y usa la mesa.» Duración 2.91 s. Antes: «Pamela, pasa la lima; usa la mesa.». Imagen sent_l_13 sin cambios."
+  },
+  "12_l_B_s7.mp3": {
+   "grupo": "12 · L · Papá pule ese palo y mamá asea la sala.",
+   "etiqueta": "PROPUESTA · toma B",
+   "texto": "Papá pule ese palo y mamá asea la sala.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Papá pule ese palo; mamá asea la sala.» (ora_l_13_papa_tilde_pule_ese_palo_mama_tilde_asea_77027a)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Papá pule ese palo y mamá asea la sala. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Papá pule ese palo y mamá asea la sala.» Duración 3.55 s. Antes: «Papá pule ese palo; mamá asea la sala.». Imagen sent_l_10 sin cambios."
+  },
+  "12_l_A_s42.mp3": {
+   "grupo": "12 · L · Papá pule ese palo y mamá asea la sala.",
+   "etiqueta": "alternativa · toma A",
+   "texto": "Papá pule ese palo y mamá asea la sala.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Papá pule ese palo; mamá asea la sala.» (ora_l_13_papa_tilde_pule_ese_palo_mama_tilde_asea_77027a)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Papá pule ese palo y mamá asea la sala. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_medium_escribio_igual_sonido_con_otra_separacion) Whisper medium escribió los mismos sonidos con otra separación («asea» → «hace a»); se trata como REVISAR: escúchala con atención Whisper medium: «Papá pule ese palo y mamá hace a la sala.» Duración 3.65 s. Antes: «Papá pule ese palo; mamá asea la sala.». Imagen sent_l_10 sin cambios."
+  },
+  "12_l_C_s1234.mp3": {
+   "grupo": "12 · L · Papá pule ese palo y mamá asea la sala.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Papá pule ese palo y mamá asea la sala.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Papá pule ese palo; mamá asea la sala.» (ora_l_13_papa_tilde_pule_ese_palo_mama_tilde_asea_77027a)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Papá pule ese palo y mamá asea la sala. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_medium_escribio_igual_sonido_con_otra_separacion) Whisper medium escribió los mismos sonidos con otra separación («asea» → «hace a»); se trata como REVISAR: escúchala con atención Whisper medium: «Papá pule ese palo y mamá hace a la sala.» Duración 3.57 s. Antes: «Papá pule ese palo; mamá asea la sala.». Imagen sent_l_10 sin cambios."
+  },
+  "13_l_A_s42.mp3": {
+   "grupo": "13 · L · Lulú usa la lupa y Lola pela su pomelo.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Lulú usa la lupa y Lola pela su pomelo.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Lulú usa la lupa; Lola pela su pomelo.» (ora_l_14_lulu_tilde_usa_la_lupa_lola_pela_su_0f85c9)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Lulú usa la lupa y Lola pela su pomelo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Lulu usa la lupa y Lola pela su pomelo.» Duración 3.441 s. Antes: «Lulú usa la lupa; Lola pela su pomelo.». Imagen sent_l_11 sin cambios."
+  },
+  "13_l_B_s7.mp3": {
+   "grupo": "13 · L · Lulú usa la lupa y Lola pela su pomelo.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Lulú usa la lupa y Lola pela su pomelo.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Lulú usa la lupa; Lola pela su pomelo.» (ora_l_14_lulu_tilde_usa_la_lupa_lola_pela_su_0f85c9)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Lulú usa la lupa y Lola pela su pomelo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Lulú usa la lupa y Lola pela su pomelo.» Duración 3.5 s. Antes: «Lulú usa la lupa; Lola pela su pomelo.». Imagen sent_l_11 sin cambios."
+  },
+  "13_l_C_s1234.mp3": {
+   "grupo": "13 · L · Lulú usa la lupa y Lola pela su pomelo.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Lulú usa la lupa y Lola pela su pomelo.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Lulú usa la lupa; Lola pela su pomelo.» (ora_l_14_lulu_tilde_usa_la_lupa_lola_pela_su_0f85c9)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Lulú usa la lupa y Lola pela su pomelo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Lulú usa la lupa y Lola pela su pomelo.» Duración 3.329 s. Antes: «Lulú usa la lupa; Lola pela su pomelo.». Imagen sent_l_11 sin cambios."
+  },
+  "14_l_B_s7.mp3": {
+   "grupo": "14 · L · Pepe apila la pala y papá pule la mesa lisa.",
+   "etiqueta": "PROPUESTA · toma B",
+   "texto": "Pepe apila la pala y papá pule la mesa lisa.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Pepe apila la pala; papá pule la mesa lisa.» (ora_l_15_pepe_apila_la_pala_papa_tilde_pule_195622)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Pepe apila la pala y papá pule la mesa lisa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Pepe apila la pala y papá pule la mesa lisa.» Duración 3.66 s. Antes: «Pepe apila la pala; papá pule la mesa lisa.». Imagen sent_l_15 sin cambios."
+  },
+  "14_l_C_s1234.mp3": {
+   "grupo": "14 · L · Pepe apila la pala y papá pule la mesa lisa.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Pepe apila la pala y papá pule la mesa lisa.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Pepe apila la pala; papá pule la mesa lisa.» (ora_l_15_pepe_apila_la_pala_papa_tilde_pule_195622)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Pepe apila la pala y papá pule la mesa lisa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Pepe apila la pala y papá pule la mesa lisa.» Duración 3.64 s. Antes: «Pepe apila la pala; papá pule la mesa lisa.». Imagen sent_l_15 sin cambios."
+  },
+  "14_l_A_s42.mp3": {
+   "grupo": "14 · L · Pepe apila la pala y papá pule la mesa lisa.",
+   "etiqueta": "alternativa · toma A",
+   "texto": "Pepe apila la pala y papá pule la mesa lisa.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Pepe apila la pala; papá pule la mesa lisa.» (ora_l_15_pepe_apila_la_pala_papa_tilde_pule_195622)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Pepe apila la pala y papá pule la mesa lisa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Tete apila la pala y papá pule la mesa lisa.» Duración 3.81 s. Antes: «Pepe apila la pala; papá pule la mesa lisa.». Imagen sent_l_15 sin cambios."
+  },
+  "15_l_A_s42.mp3": {
+   "grupo": "15 · L · La mula pasa la loma sola y esa paloma sale.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "La mula pasa la loma sola y esa paloma sale.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «La mula pasa la loma sola; esa paloma sale.» (ora_l_16_la_mula_pasa_la_loma_sola_esa_44c72e)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] La mula pasa la loma sola y esa paloma sale. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La mula pasa la loma sola y esa paloma sale.» Duración 3.76 s. Antes: «La mula pasa la loma sola; esa paloma sale.». Imagen sent_l_16 sin cambios."
+  },
+  "15_l_B_s7.mp3": {
+   "grupo": "15 · L · La mula pasa la loma sola y esa paloma sale.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "La mula pasa la loma sola y esa paloma sale.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «La mula pasa la loma sola; esa paloma sale.» (ora_l_16_la_mula_pasa_la_loma_sola_esa_44c72e)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] La mula pasa la loma sola y esa paloma sale. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La mula pasa la loma sola y esa paloma sale.» Duración 3.86 s. Antes: «La mula pasa la loma sola; esa paloma sale.». Imagen sent_l_16 sin cambios."
+  },
+  "15_l_C_s1234.mp3": {
+   "grupo": "15 · L · La mula pasa la loma sola y esa paloma sale.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "La mula pasa la loma sola y esa paloma sale.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «La mula pasa la loma sola; esa paloma sale.» (ora_l_16_la_mula_pasa_la_loma_sola_esa_44c72e)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] La mula pasa la loma sola y esa paloma sale. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La mula pasa la loma sola y esa paloma sale.» Duración 3.72 s. Antes: «La mula pasa la loma sola; esa paloma sale.». Imagen sent_l_16 sin cambios."
+  },
+  "16_l_A_s42.mp3": {
+   "grupo": "16 · L · Mamá alisa su pelo y Lulú se asolea sola.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Mamá alisa su pelo y Lulú se asolea sola.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Mamá alisa su pelo; Lulú se asolea sola.» (ora_t235_mam_alisa_su_pelo_lul_se_asolea_sola)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Mamá alisa su pelo y Lulú se asolea sola. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «mamá aliza su pelo y lulú se asolea sola» Duración 3.58 s. Antes: «Mamá alisa su pelo; Lulú se asolea sola.». Imagen sent_l_14 sin cambios."
+  },
+  "16_l_B_s7.mp3": {
+   "grupo": "16 · L · Mamá alisa su pelo y Lulú se asolea sola.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Mamá alisa su pelo y Lulú se asolea sola.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Mamá alisa su pelo; Lulú se asolea sola.» (ora_t235_mam_alisa_su_pelo_lul_se_asolea_sola)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Mamá alisa su pelo y Lulú se asolea sola. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «mamá alisa su pelo y lulú se asolea sola» Duración 3.66 s. Antes: «Mamá alisa su pelo; Lulú se asolea sola.». Imagen sent_l_14 sin cambios."
+  },
+  "16_l_C_s1234.mp3": {
+   "grupo": "16 · L · Mamá alisa su pelo y Lulú se asolea sola.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Mamá alisa su pelo y Lulú se asolea sola.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Mamá alisa su pelo; Lulú se asolea sola.» (ora_t235_mam_alisa_su_pelo_lul_se_asolea_sola)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Mamá alisa su pelo y Lulú se asolea sola. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mamá aliza su pelo y Lulu se asolea sola.» Duración 3.44 s. Antes: «Mamá alisa su pelo; Lulú se asolea sola.». Imagen sent_l_14 sin cambios."
+  },
+  "17_l_C_s1234.mp3": {
+   "grupo": "17 · L · Susi lee sola y Lola le pasa su lupa.",
+   "etiqueta": "PROPUESTA · toma C",
+   "texto": "Susi lee sola y Lola le pasa su lupa.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Susi lee sola; Lola le pasa su lupa.» (ora_t235_susi_lee_sola_lola_le_pasa_su_lupa)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Susi lee sola y Lola le pasa su lupa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Susy lee sola y Lola le pasa su lupa.» Duración 3.11 s. Antes: «Susi lee sola; Lola le pasa su lupa.». Imagen sent_l_17 sin cambios."
+  },
+  "18_l_A_s42.mp3": {
+   "grupo": "18 · L · Pamela pule la pala y Lola alisa la mesa sola.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Pamela pule la pala y Lola alisa la mesa sola.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Pamela pule la pala; Lola alisa la mesa sola.» (ora_t235_pamela_pule_la_pala_lola_alisa_la_mesa_sola)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Pamela pule la pala y Lola alisa la mesa sola. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Pamela pule la pala y Lola aliza la mesa sola.» Duración 3.88 s. Antes: «Pamela pule la pala; Lola alisa la mesa sola.». Imagen sent_l_18 sin cambios."
+  },
+  "18_l_B_s7.mp3": {
+   "grupo": "18 · L · Pamela pule la pala y Lola alisa la mesa sola.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Pamela pule la pala y Lola alisa la mesa sola.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Pamela pule la pala; Lola alisa la mesa sola.» (ora_t235_pamela_pule_la_pala_lola_alisa_la_mesa_sola)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Pamela pule la pala y Lola alisa la mesa sola. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Pamela pule la pala y Lola aliza la mesa sola.» Duración 3.8 s. Antes: «Pamela pule la pala; Lola alisa la mesa sola.». Imagen sent_l_18 sin cambios."
+  },
+  "18_l_C_s1234.mp3": {
+   "grupo": "18 · L · Pamela pule la pala y Lola alisa la mesa sola.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Pamela pule la pala y Lola alisa la mesa sola.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Pamela pule la pala; Lola alisa la mesa sola.» (ora_t235_pamela_pule_la_pala_lola_alisa_la_mesa_sola)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Pamela pule la pala y Lola alisa la mesa sola. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Pamela pule la pala y Lola aliza la mesa sola.» Duración 3.86 s. Antes: «Pamela pule la pala; Lola alisa la mesa sola.». Imagen sent_l_18 sin cambios."
+  },
+  "19_l_A_s42.mp3": {
+   "grupo": "19 · L · Lulú, esa paloma pasea sola y mamá pela su pomelo.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Lulú, esa paloma pasea sola y mamá pela su pomelo.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Lulú, esa paloma pasea sola; mamá pela su pomelo.» (ora_t235_lul_esa_paloma_pasea_sola_mam_pela_su_pomelo)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Lulú, esa paloma pasea sola y mamá pela su pomelo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Lulú, esa paloma pasea sola y mamá pela su pomelo.» Duración 4.52 s. Antes: «Lulú, esa paloma pasea sola; mamá pela su pomelo.». Imagen sent_l_19 sin cambios."
+  },
+  "19_l_B_s7.mp3": {
+   "grupo": "19 · L · Lulú, esa paloma pasea sola y mamá pela su pomelo.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Lulú, esa paloma pasea sola y mamá pela su pomelo.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Lulú, esa paloma pasea sola; mamá pela su pomelo.» (ora_t235_lul_esa_paloma_pasea_sola_mam_pela_su_pomelo)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Lulú, esa paloma pasea sola y mamá pela su pomelo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Lulú, esa paloma pasea sola y mamá pela su pomelo.» Duración 4.639 s. Antes: «Lulú, esa paloma pasea sola; mamá pela su pomelo.». Imagen sent_l_19 sin cambios."
+  },
+  "19_l_C_s1234.mp3": {
+   "grupo": "19 · L · Lulú, esa paloma pasea sola y mamá pela su pomelo.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Lulú, esa paloma pasea sola y mamá pela su pomelo.",
+   "uso": "Oración reescrita con «y» de la lección L; reemplazaría a «Lulú, esa paloma pasea sola; mamá pela su pomelo.» (ora_t235_lul_esa_paloma_pasea_sola_mam_pela_su_pomelo)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Lulú, esa paloma pasea sola y mamá pela su pomelo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Lulú, esa paloma pasea sola y mamá pela su pomelo.» Duración 4.5 s. Antes: «Lulú, esa paloma pasea sola; mamá pela su pomelo.». Imagen sent_l_19 sin cambios."
+  },
+  "20_n_A_s42.mp3": {
+   "grupo": "20 · N · Nono pela maní y usa la mesa.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Nono pela maní y usa la mesa.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «Nono pela maní; usa la mesa.» (ora_t235_nono_pela_man_usa_la_mesa)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Nono pela maní y usa la mesa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Nono pela maní y usa la mesa.» Duración 2.539 s. Antes: «Nono pela maní; usa la mesa.». Imagen sent_n_9 sin cambios."
+  },
+  "20_n_B_s7.mp3": {
+   "grupo": "20 · N · Nono pela maní y usa la mesa.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Nono pela maní y usa la mesa.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «Nono pela maní; usa la mesa.» (ora_t235_nono_pela_man_usa_la_mesa)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Nono pela maní y usa la mesa. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_medium_escribio_igual_sonido_con_otra_separacion) Whisper medium escribió los mismos sonidos con otra separación («asea» → «hace a»); se trata como REVISAR: escúchala con atención Whisper medium: «No nope la maní y usa la mesa.» Duración 2.459 s. Antes: «Nono pela maní; usa la mesa.». Imagen sent_n_9 sin cambios."
+  },
+  "20_n_C_s1234.mp3": {
+   "grupo": "20 · N · Nono pela maní y usa la mesa.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Nono pela maní y usa la mesa.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «Nono pela maní; usa la mesa.» (ora_t235_nono_pela_man_usa_la_mesa)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Nono pela maní y usa la mesa. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_medium_escribio_igual_sonido_con_otra_separacion) Whisper medium escribió los mismos sonidos con otra separación («asea» → «hace a»); se trata como REVISAR: escúchala con atención Whisper medium: «No nope la maní y usa la mesa.» Duración 2.57 s. Antes: «Nono pela maní; usa la mesa.». Imagen sent_n_9 sin cambios."
+  },
+  "21_n_A_s42.mp3": {
+   "grupo": "21 · N · Nina une la lana y Nono alisa la lona.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Nina une la lana y Nono alisa la lona.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «Nina une la lana; Nono alisa la lona.» (ora_n_12_nina_une_la_lana_nono_alisa_l_89c221)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Nina une la lana y Nono alisa la lona. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Nina une la lana y Nono aliza la lona.» Duración 3.57 s. Antes: «Nina une la lana; Nono alisa la lona.». Imagen sent_n_10 sin cambios."
+  },
+  "21_n_B_s7.mp3": {
+   "grupo": "21 · N · Nina une la lana y Nono alisa la lona.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Nina une la lana y Nono alisa la lona.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «Nina une la lana; Nono alisa la lona.» (ora_n_12_nina_une_la_lana_nono_alisa_l_89c221)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Nina une la lana y Nono alisa la lona. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Nina une la lana y Nono aliza la lona.» Duración 3.58 s. Antes: «Nina une la lana; Nono alisa la lona.». Imagen sent_n_10 sin cambios."
+  },
+  "21_n_C_s1234.mp3": {
+   "grupo": "21 · N · Nina une la lana y Nono alisa la lona.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Nina une la lana y Nono alisa la lona.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «Nina une la lana; Nono alisa la lona.» (ora_n_12_nina_une_la_lana_nono_alisa_l_89c221)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Nina une la lana y Nono alisa la lona. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Nina une la lana y Nono aliza la lona.» Duración 3.62 s. Antes: «Nina une la lana; Nono alisa la lona.». Imagen sent_n_10 sin cambios."
+  },
+  "22_n_A_s42.mp3": {
+   "grupo": "22 · N · La mona pone su maní y ese mono se asoma.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "La mona pone su maní y ese mono se asoma.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «La mona pone su maní; ese mono se asoma.» (ora_n_13_la_mona_pone_su_mani_tilde_ese_mono_98ff99)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] La mona pone su maní y ese mono se asoma. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La mona pone su maní y ese mono se asoma.» Duración 3.459 s. Antes: «La mona pone su maní; ese mono se asoma.». Imagen sent_n_11 sin cambios."
+  },
+  "22_n_B_s7.mp3": {
+   "grupo": "22 · N · La mona pone su maní y ese mono se asoma.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "La mona pone su maní y ese mono se asoma.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «La mona pone su maní; ese mono se asoma.» (ora_n_13_la_mona_pone_su_mani_tilde_ese_mono_98ff99)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] La mona pone su maní y ese mono se asoma. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La mona pone su maní y ese mono se asoma.» Duración 3.571 s. Antes: «La mona pone su maní; ese mono se asoma.». Imagen sent_n_11 sin cambios."
+  },
+  "22_n_C_s1234.mp3": {
+   "grupo": "22 · N · La mona pone su maní y ese mono se asoma.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "La mona pone su maní y ese mono se asoma.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «La mona pone su maní; ese mono se asoma.» (ora_n_13_la_mona_pone_su_mani_tilde_ese_mono_98ff99)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] La mona pone su maní y ese mono se asoma. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La mona pone su maní y ese mono se asoma.» Duración 3.43 s. Antes: «La mona pone su maní; ese mono se asoma.». Imagen sent_n_11 sin cambios."
+  },
+  "23_n_A_s42.mp3": {
+   "grupo": "23 · N · Mamá no usa ese molino y papá amasa la masa.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Mamá no usa ese molino y papá amasa la masa.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «Mamá no usa ese molino; papá amasa la masa.» (ora_n_15_mama_tilde_no_usa_ese_molino_papa_tilde_a_68a1ef)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Mamá no usa ese molino y papá amasa la masa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «mamá no usa ese molino y papá amasa la masa» Duración 3.81 s. Antes: «Mamá no usa ese molino; papá amasa la masa.». Imagen sent_n_14 sin cambios."
+  },
+  "23_n_B_s7.mp3": {
+   "grupo": "23 · N · Mamá no usa ese molino y papá amasa la masa.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Mamá no usa ese molino y papá amasa la masa.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «Mamá no usa ese molino; papá amasa la masa.» (ora_n_15_mama_tilde_no_usa_ese_molino_papa_tilde_a_68a1ef)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Mamá no usa ese molino y papá amasa la masa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «mamá no usa ese molino y papá amasa la masa» Duración 4.09 s. Antes: «Mamá no usa ese molino; papá amasa la masa.». Imagen sent_n_14 sin cambios."
+  },
+  "23_n_C_s1234.mp3": {
+   "grupo": "23 · N · Mamá no usa ese molino y papá amasa la masa.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Mamá no usa ese molino y papá amasa la masa.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «Mamá no usa ese molino; papá amasa la masa.» (ora_n_15_mama_tilde_no_usa_ese_molino_papa_tilde_a_68a1ef)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Mamá no usa ese molino y papá amasa la masa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «mamá no usa ese molino y papá amasa la masa» Duración 3.88 s. Antes: «Mamá no usa ese molino; papá amasa la masa.». Imagen sent_n_14 sin cambios."
+  },
+  "24_n_B_s7.mp3": {
+   "grupo": "24 · N · Una nena sana pasea sola y su mamá la anima.",
+   "etiqueta": "PROPUESTA · toma B",
+   "texto": "Una nena sana pasea sola y su mamá la anima.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «Una nena sana pasea sola; su mamá la anima.» (ora_t235_una_nena_sana_pasea_sola_su_mam_la_anima)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Una nena sana pasea sola y su mamá la anima. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Una nena sana pasea sola y su mamá la anima.» Duración 3.77 s. Antes: «Una nena sana pasea sola; su mamá la anima.». Imagen sent_n_16 sin cambios."
+  },
+  "24_n_C_s1234.mp3": {
+   "grupo": "24 · N · Una nena sana pasea sola y su mamá la anima.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Una nena sana pasea sola y su mamá la anima.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «Una nena sana pasea sola; su mamá la anima.» (ora_t235_una_nena_sana_pasea_sola_su_mam_la_anima)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Una nena sana pasea sola y su mamá la anima. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Una nena sana pasea sola y su mamá la anima.» Duración 3.71 s. Antes: «Una nena sana pasea sola; su mamá la anima.». Imagen sent_n_16 sin cambios."
+  },
+  "24_n_A_s42.mp3": {
+   "grupo": "24 · N · Una nena sana pasea sola y su mamá la anima.",
+   "etiqueta": "alternativa · toma A",
+   "texto": "Una nena sana pasea sola y su mamá la anima.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «Una nena sana pasea sola; su mamá la anima.» (ora_t235_una_nena_sana_pasea_sola_su_mam_la_anima)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Una nena sana pasea sola y su mamá la anima. [long pause] Fin.",
+   "notas": "QA medium: REVISAR (idioma_ingles_probable:p_en=0.556) Whisper medium: «Una nena sana pasea sola y su mamá la anima.» Duración 3.721 s. Antes: «Una nena sana pasea sola; su mamá la anima.». Imagen sent_n_16 sin cambios."
+  },
+  "25_n_A_s42.mp3": {
+   "grupo": "25 · N · Nono pela ese pepino y Nina pasa una lima.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Nono pela ese pepino y Nina pasa una lima.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «Nono pela ese pepino; Nina pasa una lima.» (ora_t235_nono_pela_ese_pepino_nina_pasa_una_lima)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Nono pela ese pepino y Nina pasa una lima. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Nono pela ese pepino y Nina pasa una lima.» Duración 3.51 s. Antes: «Nono pela ese pepino; Nina pasa una lima.». Imagen sent_n_17 sin cambios."
+  },
+  "25_n_C_s1234.mp3": {
+   "grupo": "25 · N · Nono pela ese pepino y Nina pasa una lima.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Nono pela ese pepino y Nina pasa una lima.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «Nono pela ese pepino; Nina pasa una lima.» (ora_t235_nono_pela_ese_pepino_nina_pasa_una_lima)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Nono pela ese pepino y Nina pasa una lima. [long pause] Fin.",
+   "notas": "QA medium: REVISAR (idioma_ingles_probable:p_en=0.532) Whisper medium: «Nono pela ese pepino y Nina pasa una lima.» Duración 3.49 s. Antes: «Nono pela ese pepino; Nina pasa una lima.». Imagen sent_n_17 sin cambios."
+  },
+  "26_n_A_s42.mp3": {
+   "grupo": "26 · N · Ese mono no pisa la lona y Nina anima a su nene.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Ese mono no pisa la lona y Nina anima a su nene.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «Ese mono no pisa la lona; Nina anima a su nene.» (ora_n_19_ese_mono_no_pisa_la_lona_nina_b9ab4e)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Ese mono no pisa la lona y Nina anima a su nene. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese mono no pisa la lona y Nina anima a su nene.» Duración 4.289 s. Antes: «Ese mono no pisa la lona; Nina anima a su nene.». Imagen sent_n_18 sin cambios."
+  },
+  "26_n_C_s1234.mp3": {
+   "grupo": "26 · N · Ese mono no pisa la lona y Nina anima a su nene.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Ese mono no pisa la lona y Nina anima a su nene.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «Ese mono no pisa la lona; Nina anima a su nene.» (ora_n_19_ese_mono_no_pisa_la_lona_nina_b9ab4e)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Ese mono no pisa la lona y Nina anima a su nene. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese mono no pisa la lona y Nina anima a su nene.» Duración 4.06 s. Antes: «Ese mono no pisa la lona; Nina anima a su nene.». Imagen sent_n_18 sin cambios."
+  },
+  "26_n_B_s7.mp3": {
+   "grupo": "26 · N · Ese mono no pisa la lona y Nina anima a su nene.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Ese mono no pisa la lona y Nina anima a su nene.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «Ese mono no pisa la lona; Nina anima a su nene.» (ora_n_19_ese_mono_no_pisa_la_lona_nina_b9ab4e)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Ese mono no pisa la lona y Nina anima a su nene. [long pause] Fin.",
+   "notas": "QA medium: REVISAR (idioma_ingles_probable:p_en=0.553) Whisper medium: «Ese mono no pisa la lona y Nina anima a su nene.» Duración 4.14 s. Antes: «Ese mono no pisa la lona; Nina anima a su nene.». Imagen sent_n_18 sin cambios."
+  },
+  "27_n_A_s42.mp3": {
+   "grupo": "27 · N · La luna ilumina ese molino y mamá pone maní.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "La luna ilumina ese molino y mamá pone maní.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «La luna ilumina ese molino; mamá pone maní.» (ora_t235_la_luna_ilumina_ese_molino_mam_pone_man)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] La luna ilumina ese molino y mamá pone maní. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La luna ilumina ese molino y mamá pone maní.» Duración 3.56 s. Antes: «La luna ilumina ese molino; mamá pone maní.». Imagen sent_n_19 sin cambios."
+  },
+  "27_n_B_s7.mp3": {
+   "grupo": "27 · N · La luna ilumina ese molino y mamá pone maní.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "La luna ilumina ese molino y mamá pone maní.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «La luna ilumina ese molino; mamá pone maní.» (ora_t235_la_luna_ilumina_ese_molino_mam_pone_man)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] La luna ilumina ese molino y mamá pone maní. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La luna ilumina ese molino y mamá pone maní.» Duración 3.76 s. Antes: «La luna ilumina ese molino; mamá pone maní.». Imagen sent_n_19 sin cambios."
+  },
+  "27_n_C_s1234.mp3": {
+   "grupo": "27 · N · La luna ilumina ese molino y mamá pone maní.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "La luna ilumina ese molino y mamá pone maní.",
+   "uso": "Oración reescrita con «y» de la lección N; reemplazaría a «La luna ilumina ese molino; mamá pone maní.» (ora_t235_la_luna_ilumina_ese_molino_mam_pone_man)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] La luna ilumina ese molino y mamá pone maní. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La luna ilumina ese molino y mamá pone maní.» Duración 3.58 s. Antes: «La luna ilumina ese molino; mamá pone maní.». Imagen sent_n_19 sin cambios."
+  },
+  "28_t_A_s42.mp3": {
+   "grupo": "28 · T · Papá pone la lata y usa la mesa.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Papá pone la lata y usa la mesa.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Papá pone la lata; usa la mesa.» (ora_t235_pap_pone_la_lata_usa_la_mesa)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Papá pone la lata y usa la mesa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Papá pone la lata y usa la mesa.» Duración 2.559 s. Antes: «Papá pone la lata; usa la mesa.». Imagen sent_t_5 sin cambios."
+  },
+  "28_t_B_s7.mp3": {
+   "grupo": "28 · T · Papá pone la lata y usa la mesa.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Papá pone la lata y usa la mesa.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Papá pone la lata; usa la mesa.» (ora_t235_pap_pone_la_lata_usa_la_mesa)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Papá pone la lata y usa la mesa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Papá pone la lata y usa la mesa.» Duración 2.759 s. Antes: «Papá pone la lata; usa la mesa.». Imagen sent_t_5 sin cambios."
+  },
+  "28_t_C_s1234.mp3": {
+   "grupo": "28 · T · Papá pone la lata y usa la mesa.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Papá pone la lata y usa la mesa.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Papá pone la lata; usa la mesa.» (ora_t235_pap_pone_la_lata_usa_la_mesa)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Papá pone la lata y usa la mesa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Papá pone la lata y usa la mesa.» Duración 2.569 s. Antes: «Papá pone la lata; usa la mesa.». Imagen sent_t_5 sin cambios."
+  },
+  "29_t_A_s42.mp3": {
+   "grupo": "29 · T · Tito patea la pelota y Nono toma su pito.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Tito patea la pelota y Nono toma su pito.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Tito patea la pelota; Nono toma su pito.» (ora_t_13_tito_patea_la_pelota_nono_tom_aa73fd)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Tito patea la pelota y Nono toma su pito. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Tito patea la pelota y Nono toma su pito.» Duración 3.251 s. Antes: «Tito patea la pelota; Nono toma su pito.». Imagen sent_t_10 sin cambios."
+  },
+  "29_t_B_s7.mp3": {
+   "grupo": "29 · T · Tito patea la pelota y Nono toma su pito.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Tito patea la pelota y Nono toma su pito.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Tito patea la pelota; Nono toma su pito.» (ora_t_13_tito_patea_la_pelota_nono_tom_aa73fd)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Tito patea la pelota y Nono toma su pito. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Tito patea la pelota y Nono toma su pito.» Duración 3.35 s. Antes: «Tito patea la pelota; Nono toma su pito.». Imagen sent_t_10 sin cambios."
+  },
+  "29_t_C_s1234.mp3": {
+   "grupo": "29 · T · Tito patea la pelota y Nono toma su pito.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Tito patea la pelota y Nono toma su pito.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Tito patea la pelota; Nono toma su pito.» (ora_t_13_tito_patea_la_pelota_nono_tom_aa73fd)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Tito patea la pelota y Nono toma su pito. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Tito patea la pelota y Nono toma su pito.» Duración 3.27 s. Antes: «Tito patea la pelota; Nono toma su pito.». Imagen sent_t_10 sin cambios."
+  },
+  "30_t_A_s42.mp3": {
+   "grupo": "30 · T · Mamita tapa la tina y su nene toma la pelota.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Mamita tapa la tina y su nene toma la pelota.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Mamita tapa la tina; su nene toma la pelota.» (ora_t_14_mamita_tapa_la_tina_su_nene_t_e0f462)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Mamita tapa la tina y su nene toma la pelota. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mamita tapa la tina y su nene toma la pelota.» Duración 3.72 s. Antes: «Mamita tapa la tina; su nene toma la pelota.». Imagen sent_t_14 sin cambios."
+  },
+  "30_t_B_s7.mp3": {
+   "grupo": "30 · T · Mamita tapa la tina y su nene toma la pelota.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Mamita tapa la tina y su nene toma la pelota.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Mamita tapa la tina; su nene toma la pelota.» (ora_t_14_mamita_tapa_la_tina_su_nene_t_e0f462)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Mamita tapa la tina y su nene toma la pelota. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mamita tapa latina y su nene toma la pelota.» Duración 3.57 s. Antes: «Mamita tapa la tina; su nene toma la pelota.». Imagen sent_t_14 sin cambios."
+  },
+  "30_t_C_s1234.mp3": {
+   "grupo": "30 · T · Mamita tapa la tina y su nene toma la pelota.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Mamita tapa la tina y su nene toma la pelota.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Mamita tapa la tina; su nene toma la pelota.» (ora_t_14_mamita_tapa_la_tina_su_nene_t_e0f462)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Mamita tapa la tina y su nene toma la pelota. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mamita tapa la tina y su nene toma la pelota.» Duración 3.53 s. Antes: «Mamita tapa la tina; su nene toma la pelota.». Imagen sent_t_14 sin cambios."
+  },
+  "31_t_A_s42.mp3": {
+   "grupo": "31 · T · Mi tío alisa la lona y Tito mete su moto.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Mi tío alisa la lona y Tito mete su moto.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Mi tío alisa la lona; Tito mete su moto.» (ora_t_15_mi_ti_tildeo_alisa_la_lona_tito_met_b84c0c)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Mi tío alisa la lona y Tito mete su moto. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mi tío aliza la lona y Tito mete su moto.» Duración 3.55 s. Antes: «Mi tío alisa la lona; Tito mete su moto.». Imagen sent_t_15 sin cambios."
+  },
+  "31_t_B_s7.mp3": {
+   "grupo": "31 · T · Mi tío alisa la lona y Tito mete su moto.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Mi tío alisa la lona y Tito mete su moto.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Mi tío alisa la lona; Tito mete su moto.» (ora_t_15_mi_ti_tildeo_alisa_la_lona_tito_met_b84c0c)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Mi tío alisa la lona y Tito mete su moto. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mi tío alisa la lona y Tito mete su moto.» Duración 3.57 s. Antes: «Mi tío alisa la lona; Tito mete su moto.». Imagen sent_t_15 sin cambios."
+  },
+  "31_t_C_s1234.mp3": {
+   "grupo": "31 · T · Mi tío alisa la lona y Tito mete su moto.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Mi tío alisa la lona y Tito mete su moto.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Mi tío alisa la lona; Tito mete su moto.» (ora_t_15_mi_ti_tildeo_alisa_la_lona_tito_met_b84c0c)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Mi tío alisa la lona y Tito mete su moto. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mi tío aliza la lona y Tito mete su moto.» Duración 3.379 s. Antes: «Mi tío alisa la lona; Tito mete su moto.». Imagen sent_t_15 sin cambios."
+  },
+  "32_t_A_s42.mp3": {
+   "grupo": "32 · T · Mi tío usa su moto y mi tía toma su maleta.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Mi tío usa su moto y mi tía toma su maleta.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Mi tío usa su moto; mi tía toma su maleta.» (ora_t_16_mi_ti_tildeo_usa_su_moto_mi_ti_tildea_tom_b56d1a)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Mi tío usa su moto y mi tía toma su maleta. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mi tío usa su moto y mi tía toma su maleta.» Duración 3.69 s. Antes: «Mi tío usa su moto; mi tía toma su maleta.». Imagen sent_t_11 sin cambios."
+  },
+  "32_t_B_s7.mp3": {
+   "grupo": "32 · T · Mi tío usa su moto y mi tía toma su maleta.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Mi tío usa su moto y mi tía toma su maleta.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Mi tío usa su moto; mi tía toma su maleta.» (ora_t_16_mi_ti_tildeo_usa_su_moto_mi_ti_tildea_tom_b56d1a)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Mi tío usa su moto y mi tía toma su maleta. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mi tío usa su moto y mi tía toma su maleta.» Duración 3.749 s. Antes: «Mi tío usa su moto; mi tía toma su maleta.». Imagen sent_t_11 sin cambios."
+  },
+  "32_t_C_s1234.mp3": {
+   "grupo": "32 · T · Mi tío usa su moto y mi tía toma su maleta.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Mi tío usa su moto y mi tía toma su maleta.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Mi tío usa su moto; mi tía toma su maleta.» (ora_t_16_mi_ti_tildeo_usa_su_moto_mi_ti_tildea_tom_b56d1a)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Mi tío usa su moto y mi tía toma su maleta. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mi tío usa su moto y mi tía toma su maleta.» Duración 3.57 s. Antes: «Mi tío usa su moto; mi tía toma su maleta.». Imagen sent_t_11 sin cambios."
+  },
+  "33_t_A_s42.mp3": {
+   "grupo": "33 · T · Mamita pela ese tomate y tapa la lata.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Mamita pela ese tomate y tapa la lata.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Mamita pela ese tomate; tapa la lata.» (ora_t235_mamita_pela_ese_tomate_tapa_la_lata)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Mamita pela ese tomate y tapa la lata. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mamita pela ese tomate y tapa la lata.» Duración 3.138 s. Antes: «Mamita pela ese tomate; tapa la lata.». Imagen sent_t_17 sin cambios."
+  },
+  "33_t_B_s7.mp3": {
+   "grupo": "33 · T · Mamita pela ese tomate y tapa la lata.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Mamita pela ese tomate y tapa la lata.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Mamita pela ese tomate; tapa la lata.» (ora_t235_mamita_pela_ese_tomate_tapa_la_lata)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Mamita pela ese tomate y tapa la lata. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mamita pela ese tomate y tapa la lata.» Duración 3.18 s. Antes: «Mamita pela ese tomate; tapa la lata.». Imagen sent_t_17 sin cambios."
+  },
+  "33_t_C_s1234.mp3": {
+   "grupo": "33 · T · Mamita pela ese tomate y tapa la lata.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Mamita pela ese tomate y tapa la lata.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Mamita pela ese tomate; tapa la lata.» (ora_t235_mamita_pela_ese_tomate_tapa_la_lata)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Mamita pela ese tomate y tapa la lata. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mamita pela ese tomate y tapa la lata.» Duración 3.17 s. Antes: «Mamita pela ese tomate; tapa la lata.». Imagen sent_t_17 sin cambios."
+  },
+  "34_t_A_s42.mp3": {
+   "grupo": "34 · T · Mamita mete la tela a la maleta y Tito toma su moto.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Mamita mete la tela a la maleta y Tito toma su moto.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Mamita mete la tela a la maleta; Tito toma su moto.» (ora_t_18_mamita_mete_la_tela_a_la_malet_328848)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Mamita mete la tela a la maleta y Tito toma su moto. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mamita mete la tela a la maleta y Tito toma su moto.» Duración 3.971 s. Antes: «Mamita mete la tela a la maleta; Tito toma su moto.». Imagen sent_t_18 sin cambios."
+  },
+  "34_t_B_s7.mp3": {
+   "grupo": "34 · T · Mamita mete la tela a la maleta y Tito toma su moto.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Mamita mete la tela a la maleta y Tito toma su moto.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Mamita mete la tela a la maleta; Tito toma su moto.» (ora_t_18_mamita_mete_la_tela_a_la_malet_328848)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Mamita mete la tela a la maleta y Tito toma su moto. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mamita mete la tela a la maleta y Tito toma su moto.» Duración 4.09 s. Antes: «Mamita mete la tela a la maleta; Tito toma su moto.». Imagen sent_t_18 sin cambios."
+  },
+  "34_t_C_s1234.mp3": {
+   "grupo": "34 · T · Mamita mete la tela a la maleta y Tito toma su moto.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Mamita mete la tela a la maleta y Tito toma su moto.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Mamita mete la tela a la maleta; Tito toma su moto.» (ora_t_18_mamita_mete_la_tela_a_la_malet_328848)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Mamita mete la tela a la maleta y Tito toma su moto. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mamita mete la tela a la maleta y Tito toma su moto.» Duración 3.9 s. Antes: «Mamita mete la tela a la maleta; Tito toma su moto.». Imagen sent_t_18 sin cambios."
+  },
+  "35_t_A_s42.mp3": {
+   "grupo": "35 · T · Ese monito toma una tuna y la mona se asoma a la mata.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Ese monito toma una tuna y la mona se asoma a la mata.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Ese monito toma una tuna; la mona se asoma a la mata.» (ora_t_19_ese_monito_toma_una_tuna_la_m_dd59eb)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Ese monito toma una tuna y la mona se asoma a la mata. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese monito toma una tuna y la mona se asoma a la mata.» Duración 4.291 s. Antes: «Ese monito toma una tuna; la mona se asoma a la mata.». Imagen sent_t_16 sin cambios."
+  },
+  "35_t_B_s7.mp3": {
+   "grupo": "35 · T · Ese monito toma una tuna y la mona se asoma a la mata.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Ese monito toma una tuna y la mona se asoma a la mata.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Ese monito toma una tuna; la mona se asoma a la mata.» (ora_t_19_ese_monito_toma_una_tuna_la_m_dd59eb)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Ese monito toma una tuna y la mona se asoma a la mata. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese monito toma una tuna y la mona se asoma a la mata.» Duración 4.4 s. Antes: «Ese monito toma una tuna; la mona se asoma a la mata.». Imagen sent_t_16 sin cambios."
+  },
+  "35_t_C_s1234.mp3": {
+   "grupo": "35 · T · Ese monito toma una tuna y la mona se asoma a la mata.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Ese monito toma una tuna y la mona se asoma a la mata.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Ese monito toma una tuna; la mona se asoma a la mata.» (ora_t_19_ese_monito_toma_una_tuna_la_m_dd59eb)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Ese monito toma una tuna y la mona se asoma a la mata. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese monito toma una tuna y la mona se asoma a la mata.» Duración 4.248 s. Antes: «Ese monito toma una tuna; la mona se asoma a la mata.». Imagen sent_t_16 sin cambios."
+  },
+  "36_t_A_s42.mp3": {
+   "grupo": "36 · T · Tito patea la pelota y mi tío toma su pito.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Tito patea la pelota y mi tío toma su pito.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Tito patea la pelota; mi tío toma su pito.» (ora_t235_tito_patea_la_pelota_mi_to_toma_su_pito)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Tito patea la pelota y mi tío toma su pito. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Tito patea la pelota y mi tío toma su pito.» Duración 3.28 s. Antes: «Tito patea la pelota; mi tío toma su pito.». Imagen sent_t_19 sin cambios."
+  },
+  "36_t_B_s7.mp3": {
+   "grupo": "36 · T · Tito patea la pelota y mi tío toma su pito.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Tito patea la pelota y mi tío toma su pito.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Tito patea la pelota; mi tío toma su pito.» (ora_t235_tito_patea_la_pelota_mi_to_toma_su_pito)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Tito patea la pelota y mi tío toma su pito. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Tito patea la pelota y mi tío toma su pito.» Duración 3.291 s. Antes: «Tito patea la pelota; mi tío toma su pito.». Imagen sent_t_19 sin cambios."
+  },
+  "36_t_C_s1234.mp3": {
+   "grupo": "36 · T · Tito patea la pelota y mi tío toma su pito.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Tito patea la pelota y mi tío toma su pito.",
+   "uso": "Oración reescrita con «y» de la lección T; reemplazaría a «Tito patea la pelota; mi tío toma su pito.» (ora_t235_tito_patea_la_pelota_mi_to_toma_su_pito)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Tito patea la pelota y mi tío toma su pito. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Tito patea la pelota y mi tío toma su pito.» Duración 3.401 s. Antes: «Tito patea la pelota; mi tío toma su pito.». Imagen sent_t_19 sin cambios."
+  },
+  "37_d_A_s42.mp3": {
+   "grupo": "37 · D · Ada pide una dona y Danilo toma limonada.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Ada pide una dona y Danilo toma limonada.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «Ada pide una dona; Danilo toma limonada.» (ora_d_11_ada_pide_una_dona_danilo_toma_519f8b)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Ada pide una dona y Danilo toma limonada. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ada pide una dona y Danilo toma limonada.» Duración 3.34 s. Antes: «Ada pide una dona; Danilo toma limonada.». Imagen sent_d_10 sin cambios."
+  },
+  "37_d_B_s7.mp3": {
+   "grupo": "37 · D · Ada pide una dona y Danilo toma limonada.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Ada pide una dona y Danilo toma limonada.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «Ada pide una dona; Danilo toma limonada.» (ora_d_11_ada_pide_una_dona_danilo_toma_519f8b)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Ada pide una dona y Danilo toma limonada. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ada pide una dona y Danilo toma limonada.» Duración 3.409 s. Antes: «Ada pide una dona; Danilo toma limonada.». Imagen sent_d_10 sin cambios."
+  },
+  "37_d_C_s1234.mp3": {
+   "grupo": "37 · D · Ada pide una dona y Danilo toma limonada.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Ada pide una dona y Danilo toma limonada.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «Ada pide una dona; Danilo toma limonada.» (ora_d_11_ada_pide_una_dona_danilo_toma_519f8b)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Ada pide una dona y Danilo toma limonada. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ada pide una dona y Danilo toma limonada.» Duración 3.401 s. Antes: «Ada pide una dona; Danilo toma limonada.». Imagen sent_d_10 sin cambios."
+  },
+  "38_d_A_s42.mp3": {
+   "grupo": "38 · D · Papá mide la tela y mamá ata ese nudo.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Papá mide la tela y mamá ata ese nudo.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «Papá mide la tela; mamá ata ese nudo.» (ora_d_13_papa_tilde_mide_la_tela_mama_tilde_ata_es_1fb976)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Papá mide la tela y mamá ata ese nudo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Papá mide la tela y mamá ata ese nudo.» Duración 3.201 s. Antes: «Papá mide la tela; mamá ata ese nudo.». Imagen sent_d_11 sin cambios."
+  },
+  "38_d_B_s7.mp3": {
+   "grupo": "38 · D · Papá mide la tela y mamá ata ese nudo.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Papá mide la tela y mamá ata ese nudo.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «Papá mide la tela; mamá ata ese nudo.» (ora_d_13_papa_tilde_mide_la_tela_mama_tilde_ata_es_1fb976)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Papá mide la tela y mamá ata ese nudo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Papá mide la tela y mamá ata ese nudo.» Duración 3.371 s. Antes: «Papá mide la tela; mamá ata ese nudo.». Imagen sent_d_11 sin cambios."
+  },
+  "38_d_C_s1234.mp3": {
+   "grupo": "38 · D · Papá mide la tela y mamá ata ese nudo.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Papá mide la tela y mamá ata ese nudo.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «Papá mide la tela; mamá ata ese nudo.» (ora_d_13_papa_tilde_mide_la_tela_mama_tilde_ata_es_1fb976)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Papá mide la tela y mamá ata ese nudo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Papá mide la tela y mamá ata ese nudo.» Duración 3.19 s. Antes: «Papá mide la tela; mamá ata ese nudo.». Imagen sent_d_11 sin cambios."
+  },
+  "39_d_A_s42.mp3": {
+   "grupo": "39 · D · Danilo pide su dominó y usa toda la mesa.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Danilo pide su dominó y usa toda la mesa.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «Danilo pide su dominó; usa toda la mesa.» (ora_t235_danilo_pide_su_domin_usa_toda_la_mesa)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Danilo pide su dominó y usa toda la mesa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Danilo pide su dominó y usa toda la mesa.» Duración 3.54 s. Antes: «Danilo pide su dominó; usa toda la mesa.». Imagen sent_d_15 sin cambios."
+  },
+  "39_d_B_s7.mp3": {
+   "grupo": "39 · D · Danilo pide su dominó y usa toda la mesa.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Danilo pide su dominó y usa toda la mesa.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «Danilo pide su dominó; usa toda la mesa.» (ora_t235_danilo_pide_su_domin_usa_toda_la_mesa)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Danilo pide su dominó y usa toda la mesa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Danilo pide su dominó y usa toda la mesa.» Duración 3.51 s. Antes: «Danilo pide su dominó; usa toda la mesa.». Imagen sent_d_15 sin cambios."
+  },
+  "39_d_C_s1234.mp3": {
+   "grupo": "39 · D · Danilo pide su dominó y usa toda la mesa.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Danilo pide su dominó y usa toda la mesa.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «Danilo pide su dominó; usa toda la mesa.» (ora_t235_danilo_pide_su_domin_usa_toda_la_mesa)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Danilo pide su dominó y usa toda la mesa. [long pause] Fin.",
+   "notas": "QA medium: REVISAR (idioma_ingles_probable:p_en=0.625) Whisper medium: «Danilo pide su dominó y usa toda la mesa.» Duración 3.381 s. Antes: «Danilo pide su dominó; usa toda la mesa.». Imagen sent_d_15 sin cambios."
+  },
+  "40_d_A_s42.mp3": {
+   "grupo": "40 · D · Danilo saluda a toda la posada y mi tía da limonada.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Danilo saluda a toda la posada y mi tía da limonada.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «Danilo saluda a toda la posada; mi tía da limonada.» (ora_d_17_danilo_saluda_a_toda_la_posada_6cd781)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Danilo saluda a toda la posada y mi tía da limonada. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Danilo saluda a toda la posada y mi tía da limonada.» Duración 4.241 s. Antes: «Danilo saluda a toda la posada; mi tía da limonada.». Imagen sent_d_19 sin cambios."
+  },
+  "40_d_B_s7.mp3": {
+   "grupo": "40 · D · Danilo saluda a toda la posada y mi tía da limonada.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Danilo saluda a toda la posada y mi tía da limonada.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «Danilo saluda a toda la posada; mi tía da limonada.» (ora_d_17_danilo_saluda_a_toda_la_posada_6cd781)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Danilo saluda a toda la posada y mi tía da limonada. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Danilo saluda a toda la posada y mi tía da limonada.» Duración 4.43 s. Antes: «Danilo saluda a toda la posada; mi tía da limonada.». Imagen sent_d_19 sin cambios."
+  },
+  "40_d_C_s1234.mp3": {
+   "grupo": "40 · D · Danilo saluda a toda la posada y mi tía da limonada.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Danilo saluda a toda la posada y mi tía da limonada.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «Danilo saluda a toda la posada; mi tía da limonada.» (ora_d_17_danilo_saluda_a_toda_la_posada_6cd781)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Danilo saluda a toda la posada y mi tía da limonada. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Danilo saluda a toda la posada y mi tía da limonada.» Duración 4.08 s. Antes: «Danilo saluda a toda la posada; mi tía da limonada.». Imagen sent_d_19 sin cambios."
+  },
+  "41_d_A_s42.mp3": {
+   "grupo": "41 · D · Ese patito sale de su nido y nada de lado a lado.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Ese patito sale de su nido y nada de lado a lado.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «Ese patito sale de su nido; nada de lado a lado.» (ora_d_18_ese_patito_sale_de_su_nido_na_db9f1a)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Ese patito sale de su nido y nada de lado a lado. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese patito sale de su nido y nada de lado a lado.» Duración 4.07 s. Antes: «Ese patito sale de su nido; nada de lado a lado.». Imagen sent_d_17 sin cambios."
+  },
+  "41_d_B_s7.mp3": {
+   "grupo": "41 · D · Ese patito sale de su nido y nada de lado a lado.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Ese patito sale de su nido y nada de lado a lado.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «Ese patito sale de su nido; nada de lado a lado.» (ora_d_18_ese_patito_sale_de_su_nido_na_db9f1a)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Ese patito sale de su nido y nada de lado a lado. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese patito sale de su nido y nada de lado a lado.» Duración 4.089 s. Antes: «Ese patito sale de su nido; nada de lado a lado.». Imagen sent_d_17 sin cambios."
+  },
+  "41_d_C_s1234.mp3": {
+   "grupo": "41 · D · Ese patito sale de su nido y nada de lado a lado.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Ese patito sale de su nido y nada de lado a lado.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «Ese patito sale de su nido; nada de lado a lado.» (ora_d_18_ese_patito_sale_de_su_nido_na_db9f1a)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Ese patito sale de su nido y nada de lado a lado. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese patito sale de su nido y nada del lado a lado.» Duración 3.932 s. Antes: «Ese patito sale de su nido; nada de lado a lado.». Imagen sent_d_17 sin cambios."
+  },
+  "42_d_A_s42.mp3": {
+   "grupo": "42 · D · Adela me da su moneda y mamá pone pomada a mi dedito.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Adela me da su moneda y mamá pone pomada a mi dedito.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «Adela me da su moneda; mamá pone pomada a mi dedito.» (ora_d_19_adela_me_da_su_moneda_mama_tilde_po_62826d)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Adela me da su moneda y mamá pone pomada a mi dedito. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Adela me da su moneda y mamá pone pomada a mi dedito.» Duración 3.84 s. Antes: «Adela me da su moneda; mamá pone pomada a mi dedito.». Imagen sent_d_18 sin cambios."
+  },
+  "42_d_B_s7.mp3": {
+   "grupo": "42 · D · Adela me da su moneda y mamá pone pomada a mi dedito.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Adela me da su moneda y mamá pone pomada a mi dedito.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «Adela me da su moneda; mamá pone pomada a mi dedito.» (ora_d_19_adela_me_da_su_moneda_mama_tilde_po_62826d)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Adela me da su moneda y mamá pone pomada a mi dedito. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Adela me da su moneda y mamá pone pomada a mi dedito.» Duración 4.01 s. Antes: «Adela me da su moneda; mamá pone pomada a mi dedito.». Imagen sent_d_18 sin cambios."
+  },
+  "42_d_C_s1234.mp3": {
+   "grupo": "42 · D · Adela me da su moneda y mamá pone pomada a mi dedito.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Adela me da su moneda y mamá pone pomada a mi dedito.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «Adela me da su moneda; mamá pone pomada a mi dedito.» (ora_d_19_adela_me_da_su_moneda_mama_tilde_po_62826d)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Adela me da su moneda y mamá pone pomada a mi dedito. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Adela me da su moneda y mamá pone pomada a mi dedito.» Duración 3.78 s. Antes: «Adela me da su moneda; mamá pone pomada a mi dedito.». Imagen sent_d_18 sin cambios."
+  },
+  "43_d_A_s42.mp3": {
+   "grupo": "43 · D · La dama saluda a mi tía y le da una tela de seda.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "La dama saluda a mi tía y le da una tela de seda.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «La dama saluda a mi tía; le da una tela de seda.» (ora_d_20_la_dama_saluda_a_mi_ti_tildea_le_da_089ce2)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] La dama saluda a mi tía y le da una tela de seda. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La dama saluda a mi tía y le da una tela de seda.» Duración 3.541 s. Antes: «La dama saluda a mi tía; le da una tela de seda.». Imagen sent_d_16 sin cambios."
+  },
+  "43_d_B_s7.mp3": {
+   "grupo": "43 · D · La dama saluda a mi tía y le da una tela de seda.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "La dama saluda a mi tía y le da una tela de seda.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «La dama saluda a mi tía; le da una tela de seda.» (ora_d_20_la_dama_saluda_a_mi_ti_tildea_le_da_089ce2)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] La dama saluda a mi tía y le da una tela de seda. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La dama saluda a mi tía y le da una tela de seda.» Duración 3.619 s. Antes: «La dama saluda a mi tía; le da una tela de seda.». Imagen sent_d_16 sin cambios."
+  },
+  "43_d_C_s1234.mp3": {
+   "grupo": "43 · D · La dama saluda a mi tía y le da una tela de seda.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "La dama saluda a mi tía y le da una tela de seda.",
+   "uso": "Oración reescrita con «y» de la lección D; reemplazaría a «La dama saluda a mi tía; le da una tela de seda.» (ora_d_20_la_dama_saluda_a_mi_ti_tildea_le_da_089ce2)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] La dama saluda a mi tía y le da una tela de seda. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La dama saluda a mi tía y le da una tela de seda.» Duración 3.48 s. Antes: «La dama saluda a mi tía; le da una tela de seda.». Imagen sent_d_16 sin cambios."
+  },
+  "44_r_suave_A_s42.mp3": {
+   "grupo": "44 · R suave · La mariposa mira la mora y ese loro sale.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "La mariposa mira la mora y ese loro sale.",
+   "uso": "Oración reescrita con «y» de la lección R suave; reemplazaría a «La mariposa mira la mora; ese loro sale.» (ora_r_suave_12_la_mariposa_mira_la_mora_ese_17621f)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] La mariposa mira la mora y ese loro sale. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La mariposa mira la mora y ese loro sale.» Duración 3.45 s. Antes: «La mariposa mira la mora; ese loro sale.». Imagen sent_r_suave_11 sin cambios."
+  },
+  "44_r_suave_B_s7.mp3": {
+   "grupo": "44 · R suave · La mariposa mira la mora y ese loro sale.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "La mariposa mira la mora y ese loro sale.",
+   "uso": "Oración reescrita con «y» de la lección R suave; reemplazaría a «La mariposa mira la mora; ese loro sale.» (ora_r_suave_12_la_mariposa_mira_la_mora_ese_17621f)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] La mariposa mira la mora y ese loro sale. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La mariposa mira la mora y ese loro sale.» Duración 3.449 s. Antes: «La mariposa mira la mora; ese loro sale.». Imagen sent_r_suave_11 sin cambios."
+  },
+  "44_r_suave_C_s1234.mp3": {
+   "grupo": "44 · R suave · La mariposa mira la mora y ese loro sale.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "La mariposa mira la mora y ese loro sale.",
+   "uso": "Oración reescrita con «y» de la lección R suave; reemplazaría a «La mariposa mira la mora; ese loro sale.» (ora_r_suave_12_la_mariposa_mira_la_mora_ese_17621f)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] La mariposa mira la mora y ese loro sale. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La mariposa mira la mora y ese loro sale.» Duración 3.47 s. Antes: «La mariposa mira la mora; ese loro sale.». Imagen sent_r_suave_11 sin cambios."
+  },
+  "45_rr_B_s7.mp3": {
+   "grupo": "45 · R fuerte / RR · Mi perrito mira ese morro y la rana nada.",
+   "etiqueta": "PROPUESTA · toma B",
+   "texto": "Mi perrito mira ese morro y la rana nada.",
+   "uso": "Oración reescrita con «y» de la lección R fuerte / RR; reemplazaría a «Mi perrito mira ese morro; la rana nada.» (ora_t235_mi_perrito_mira_ese_morro_la_rana_nada)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Mi perrito mira ese morro y la rana nada. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «mi perrito mira ese morro y la rana nada» Duración 3.22 s. Antes: «Mi perrito mira ese morro; la rana nada.». Imagen sent_rr_11 sin cambios."
+  },
+  "45_rr_C_s1234.mp3": {
+   "grupo": "45 · R fuerte / RR · Mi perrito mira ese morro y la rana nada.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Mi perrito mira ese morro y la rana nada.",
+   "uso": "Oración reescrita con «y» de la lección R fuerte / RR; reemplazaría a «Mi perrito mira ese morro; la rana nada.» (ora_t235_mi_perrito_mira_ese_morro_la_rana_nada)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Mi perrito mira ese morro y la rana nada. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «mi perrito mira ese morro y la rana nada» Duración 3.18 s. Antes: «Mi perrito mira ese morro; la rana nada.». Imagen sent_rr_11 sin cambios."
+  },
+  "46_rr_A_s42.mp3": {
+   "grupo": "46 · R fuerte / RR · Ese río pasa de morro a morro y Ramiro usa su remo.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Ese río pasa de morro a morro y Ramiro usa su remo.",
+   "uso": "Oración reescrita con «y» de la lección R fuerte / RR; reemplazaría a «Ese río pasa de morro a morro; Ramiro usa su remo.» (ora_rr_17_ese_ri_tildeo_pasa_de_morro_a_morro_7bbf4f)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Ese río pasa de morro a morro y Ramiro usa su remo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese río pasa de morro a morro y Ramiro usa su remo.» Duración 4.23 s. Antes: «Ese río pasa de morro a morro; Ramiro usa su remo.». Imagen sent_rr_16 sin cambios."
+  },
+  "46_rr_B_s7.mp3": {
+   "grupo": "46 · R fuerte / RR · Ese río pasa de morro a morro y Ramiro usa su remo.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Ese río pasa de morro a morro y Ramiro usa su remo.",
+   "uso": "Oración reescrita con «y» de la lección R fuerte / RR; reemplazaría a «Ese río pasa de morro a morro; Ramiro usa su remo.» (ora_rr_17_ese_ri_tildeo_pasa_de_morro_a_morro_7bbf4f)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Ese río pasa de morro a morro y Ramiro usa su remo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese río pasa de morro a morro y Ramiro usa su remo.» Duración 4.31 s. Antes: «Ese río pasa de morro a morro; Ramiro usa su remo.». Imagen sent_rr_16 sin cambios."
+  },
+  "46_rr_C_s1234.mp3": {
+   "grupo": "46 · R fuerte / RR · Ese río pasa de morro a morro y Ramiro usa su remo.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Ese río pasa de morro a morro y Ramiro usa su remo.",
+   "uso": "Oración reescrita con «y» de la lección R fuerte / RR; reemplazaría a «Ese río pasa de morro a morro; Ramiro usa su remo.» (ora_rr_17_ese_ri_tildeo_pasa_de_morro_a_morro_7bbf4f)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Ese río pasa de morro a morro y Ramiro usa su remo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese río pasa de morro a morro y Ramiro usa su remo.» Duración 4.039 s. Antes: «Ese río pasa de morro a morro; Ramiro usa su remo.». Imagen sent_rr_16 sin cambios."
+  },
+  "47_rr_A_s42.mp3": {
+   "grupo": "47 · R fuerte / RR · Ramiro mira su ropa y Rita pasea a su perrito.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Ramiro mira su ropa y Rita pasea a su perrito.",
+   "uso": "Oración reescrita con «y» de la lección R fuerte / RR; reemplazaría a «Ramiro mira su ropa; Rita pasea a su perrito.» (ora_t235_ramiro_mira_su_ropa_rita_pasea_a_su_perrito)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Ramiro mira su ropa y Rita pasea a su perrito. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ramiro mira su ropa y Rita pasea a su perrito.» Duración 3.76 s. Antes: «Ramiro mira su ropa; Rita pasea a su perrito.». Imagen sent_rr_19 sin cambios."
+  },
+  "47_rr_B_s7.mp3": {
+   "grupo": "47 · R fuerte / RR · Ramiro mira su ropa y Rita pasea a su perrito.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Ramiro mira su ropa y Rita pasea a su perrito.",
+   "uso": "Oración reescrita con «y» de la lección R fuerte / RR; reemplazaría a «Ramiro mira su ropa; Rita pasea a su perrito.» (ora_t235_ramiro_mira_su_ropa_rita_pasea_a_su_perrito)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Ramiro mira su ropa y Rita pasea a su perrito. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ramiro mira su ropa y Rita pasea a su perrito.» Duración 3.8 s. Antes: «Ramiro mira su ropa; Rita pasea a su perrito.». Imagen sent_rr_19 sin cambios."
+  },
+  "47_rr_C_s1234.mp3": {
+   "grupo": "47 · R fuerte / RR · Ramiro mira su ropa y Rita pasea a su perrito.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Ramiro mira su ropa y Rita pasea a su perrito.",
+   "uso": "Oración reescrita con «y» de la lección R fuerte / RR; reemplazaría a «Ramiro mira su ropa; Rita pasea a su perrito.» (ora_t235_ramiro_mira_su_ropa_rita_pasea_a_su_perrito)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Ramiro mira su ropa y Rita pasea a su perrito. [long pause] Fin.",
+   "notas": "QA medium: REVISAR (idioma_ingles_probable:p_en=0.761) Whisper medium: «Ramiro mira su ropa y Rita pasea a su perrito.» Duración 3.66 s. Antes: «Ramiro mira su ropa; Rita pasea a su perrito.». Imagen sent_rr_19 sin cambios."
+  },
+  "48_c_fuerte_A_s42.mp3": {
+   "grupo": "48 · C fuerte · Mamá pone canela a ese coco y Catalina come.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Mamá pone canela a ese coco y Catalina come.",
+   "uso": "Oración reescrita con «y» de la lección C fuerte; reemplazaría a «Mamá pone canela a ese coco; Catalina come.» (ora_c_fuerte_11_mama_tilde_pone_canela_a_ese_coco_c_a40602)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Mamá pone canela a ese coco y Catalina Cóme. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mamá pone canela a ese coco y Catalina come.» Acústica «come»: F1 primera vocal 1031 Hz, última 753 Hz (informativo) Duración 3.74 s. Antes: «Mamá pone canela a ese coco; Catalina come.». Imagen sent_c_fuerte_11 sin cambios."
+  },
+  "48_c_fuerte_B_s7.mp3": {
+   "grupo": "48 · C fuerte · Mamá pone canela a ese coco y Catalina come.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Mamá pone canela a ese coco y Catalina come.",
+   "uso": "Oración reescrita con «y» de la lección C fuerte; reemplazaría a «Mamá pone canela a ese coco; Catalina come.» (ora_c_fuerte_11_mama_tilde_pone_canela_a_ese_coco_c_a40602)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Mamá pone canela a ese coco y Catalina Cóme. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mamá pone canela a ese coco y Catalina come.» Acústica «come»: F1 primera vocal 609 Hz, última 481 Hz (informativo) Duración 3.83 s. Antes: «Mamá pone canela a ese coco; Catalina come.». Imagen sent_c_fuerte_11 sin cambios."
+  },
+  "48_c_fuerte_C_s1234.mp3": {
+   "grupo": "48 · C fuerte · Mamá pone canela a ese coco y Catalina come.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Mamá pone canela a ese coco y Catalina come.",
+   "uso": "Oración reescrita con «y» de la lección C fuerte; reemplazaría a «Mamá pone canela a ese coco; Catalina come.» (ora_c_fuerte_11_mama_tilde_pone_canela_a_ese_coco_c_a40602)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Mamá pone canela a ese coco y Catalina Cóme. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Mamá pone canela a ese coco y Catalina come.» Acústica «come»: F1 primera vocal 1129 Hz, última 690 Hz (informativo) Duración 3.77 s. Antes: «Mamá pone canela a ese coco; Catalina come.». Imagen sent_c_fuerte_11 sin cambios."
+  },
+  "49_c_fuerte_A_s42.mp3": {
+   "grupo": "49 · C fuerte · Paco camina a la casita y toma su copa de coco.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Paco camina a la casita y toma su copa de coco.",
+   "uso": "Oración reescrita con «y» de la lección C fuerte; reemplazaría a «Paco camina a la casita; toma su copa de coco.» (ora_c_fuerte_17_paco_camina_a_la_casita_toma_539aa6)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Paco camina a la casita y toma su copa de coco. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Paco camina a la casita y toma su copa de coco.» Duración 3.379 s. Antes: «Paco camina a la casita; toma su copa de coco.». Imagen sent_c_fuerte_17 sin cambios."
+  },
+  "49_c_fuerte_B_s7.mp3": {
+   "grupo": "49 · C fuerte · Paco camina a la casita y toma su copa de coco.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Paco camina a la casita y toma su copa de coco.",
+   "uso": "Oración reescrita con «y» de la lección C fuerte; reemplazaría a «Paco camina a la casita; toma su copa de coco.» (ora_c_fuerte_17_paco_camina_a_la_casita_toma_539aa6)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Paco camina a la casita y toma su copa de coco. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Paco camina a la casita y toma su copa de coco.» Duración 3.461 s. Antes: «Paco camina a la casita; toma su copa de coco.». Imagen sent_c_fuerte_17 sin cambios."
+  },
+  "49_c_fuerte_C_s1234.mp3": {
+   "grupo": "49 · C fuerte · Paco camina a la casita y toma su copa de coco.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Paco camina a la casita y toma su copa de coco.",
+   "uso": "Oración reescrita con «y» de la lección C fuerte; reemplazaría a «Paco camina a la casita; toma su copa de coco.» (ora_c_fuerte_17_paco_camina_a_la_casita_toma_539aa6)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Paco camina a la casita y toma su copa de coco. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Paco camina a la casita y toma su copa de coco.» Duración 3.32 s. Antes: «Paco camina a la casita; toma su copa de coco.». Imagen sent_c_fuerte_17 sin cambios."
+  },
+  "50_c_fuerte_A_s42.mp3": {
+   "grupo": "50 · C fuerte · Ese mico come su camote rico y corre de rama a rama.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Ese mico come su camote rico y corre de rama a rama.",
+   "uso": "Oración reescrita con «y» de la lección C fuerte; reemplazaría a «Ese mico come su camote rico; corre de rama a rama.» (ora_c_fuerte_18_ese_mico_come_su_camote_rico_49bd0a)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Ese mico Cóme su camote rico y corre de rama a rama. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese mico come su camote rico y corre de rama a rama.» Acústica «come»: F1 primera vocal 535 Hz, última 422 Hz (informativo) Duración 4.181 s. Antes: «Ese mico come su camote rico; corre de rama a rama.». Imagen sent_c_fuerte_16 sin cambios."
+  },
+  "50_c_fuerte_B_s7.mp3": {
+   "grupo": "50 · C fuerte · Ese mico come su camote rico y corre de rama a rama.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Ese mico come su camote rico y corre de rama a rama.",
+   "uso": "Oración reescrita con «y» de la lección C fuerte; reemplazaría a «Ese mico come su camote rico; corre de rama a rama.» (ora_c_fuerte_18_ese_mico_come_su_camote_rico_49bd0a)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Ese mico Cóme su camote rico y corre de rama a rama. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese mico come su camote rico y corre de rama a rama.» Acústica «come»: F1 primera vocal 559 Hz, última 461 Hz (informativo) Duración 4.37 s. Antes: «Ese mico come su camote rico; corre de rama a rama.». Imagen sent_c_fuerte_16 sin cambios."
+  },
+  "50_c_fuerte_C_s1234.mp3": {
+   "grupo": "50 · C fuerte · Ese mico come su camote rico y corre de rama a rama.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Ese mico come su camote rico y corre de rama a rama.",
+   "uso": "Oración reescrita con «y» de la lección C fuerte; reemplazaría a «Ese mico come su camote rico; corre de rama a rama.» (ora_c_fuerte_18_ese_mico_come_su_camote_rico_49bd0a)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Ese mico Cóme su camote rico y corre de rama a rama. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese mico come su camote rico y corre de rama a rama.» Acústica «come»: F1 primera vocal 640 Hz, última 402 Hz (informativo) Duración 4.259 s. Antes: «Ese mico come su camote rico; corre de rama a rama.». Imagen sent_c_fuerte_16 sin cambios."
+  },
+  "51_c_fuerte_A_s42.mp3": {
+   "grupo": "51 · C fuerte · Catalina cose una capa para Paco y mamá coloca comida rica.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Catalina cose una capa para Paco y mamá coloca comida rica.",
+   "uso": "Oración reescrita con «y» de la lección C fuerte; reemplazaría a «Catalina cose una capa para Paco; mamá coloca comida rica.» (ora_t235_catalina_cose_una_capa_para_paco_mam_coloca_comida_rica)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Catalina cose una capa para Paco y mamá coloca comida rica. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Catalina coce una capa para Paco y mamá coloca comida rica.» Duración 4.72 s. Antes: «Catalina cose una capa para Paco; mamá coloca comida rica.». Imagen sent_c_fuerte_19 sin cambios."
+  },
+  "51_c_fuerte_B_s7.mp3": {
+   "grupo": "51 · C fuerte · Catalina cose una capa para Paco y mamá coloca comida rica.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Catalina cose una capa para Paco y mamá coloca comida rica.",
+   "uso": "Oración reescrita con «y» de la lección C fuerte; reemplazaría a «Catalina cose una capa para Paco; mamá coloca comida rica.» (ora_t235_catalina_cose_una_capa_para_paco_mam_coloca_comida_rica)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Catalina cose una capa para Paco y mamá coloca comida rica. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Catalina coce una capa para Paco y mamá coloca comida rica.» Duración 4.769 s. Antes: «Catalina cose una capa para Paco; mamá coloca comida rica.». Imagen sent_c_fuerte_19 sin cambios."
+  },
+  "51_c_fuerte_C_s1234.mp3": {
+   "grupo": "51 · C fuerte · Catalina cose una capa para Paco y mamá coloca comida rica.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Catalina cose una capa para Paco y mamá coloca comida rica.",
+   "uso": "Oración reescrita con «y» de la lección C fuerte; reemplazaría a «Catalina cose una capa para Paco; mamá coloca comida rica.» (ora_t235_catalina_cose_una_capa_para_paco_mam_coloca_comida_rica)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Catalina cose una capa para Paco y mamá coloca comida rica. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Catalina coce una capa para Paco y mamá coloca comida rica.» Duración 4.682 s. Antes: «Catalina cose una capa para Paco; mamá coloca comida rica.». Imagen sent_c_fuerte_19 sin cambios."
+  },
+  "52_n_tilde_A_s42.mp3": {
+   "grupo": "52 · Ñ · Toño usa ese paño y asea la mesa cada mañana.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Toño usa ese paño y asea la mesa cada mañana.",
+   "uso": "Oración reescrita con «y» de la lección Ñ; reemplazaría a «Toño usa ese paño; asea la mesa cada mañana.» (ora_t235_too_usa_ese_pao_asea_la_mesa_cada_maana)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Toño usa ese paño y asea la mesa cada mañana. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_medium_escribio_igual_sonido_con_otra_separacion) Whisper medium escribió los mismos sonidos con otra separación («asea» → «hace a»); se trata como REVISAR: escúchala con atención Whisper medium: «Toño usa ese paño y hace a la mesa cada mañana.» Duración 3.74 s. Antes: «Toño usa ese paño; asea la mesa cada mañana.». Imagen sent_n_tilde_9 sin cambios."
+  },
+  "52_n_tilde_B_s7.mp3": {
+   "grupo": "52 · Ñ · Toño usa ese paño y asea la mesa cada mañana.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Toño usa ese paño y asea la mesa cada mañana.",
+   "uso": "Oración reescrita con «y» de la lección Ñ; reemplazaría a «Toño usa ese paño; asea la mesa cada mañana.» (ora_t235_too_usa_ese_pao_asea_la_mesa_cada_maana)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Toño usa ese paño y asea la mesa cada mañana. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_medium_escribio_igual_sonido_con_otra_separacion) Whisper medium escribió los mismos sonidos con otra separación («asea» → «hace a»); se trata como REVISAR: escúchala con atención Whisper medium: «Toño usa ese paño y hace a la mesa cada mañana.» Duración 3.77 s. Antes: «Toño usa ese paño; asea la mesa cada mañana.». Imagen sent_n_tilde_9 sin cambios."
+  },
+  "52_n_tilde_C_s1234.mp3": {
+   "grupo": "52 · Ñ · Toño usa ese paño y asea la mesa cada mañana.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Toño usa ese paño y asea la mesa cada mañana.",
+   "uso": "Oración reescrita con «y» de la lección Ñ; reemplazaría a «Toño usa ese paño; asea la mesa cada mañana.» (ora_t235_too_usa_ese_pao_asea_la_mesa_cada_maana)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Toño usa ese paño y asea la mesa cada mañana. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_medium_escribio_igual_sonido_con_otra_separacion) Whisper medium escribió los mismos sonidos con otra separación («asea» → «hace a»); se trata como REVISAR: escúchala con atención Whisper medium: «Toño usa ese paño y hace a la mesa cada mañana.» Duración 3.76 s. Antes: «Toño usa ese paño; asea la mesa cada mañana.». Imagen sent_n_tilde_9 sin cambios."
+  },
+  "53_n_tilde_A_s42.mp3": {
+   "grupo": "53 · Ñ · La señora saca una caña madura y la niña come piña.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "La señora saca una caña madura y la niña come piña.",
+   "uso": "Oración reescrita con «y» de la lección Ñ; reemplazaría a «La señora saca una caña madura; la niña come piña.» (ora_n_tilde_15_la_seenieora_saca_una_caeniea_madura_b076ed)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] La señora saca una caña madura y la niña Cóme piña. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La señora saca una caña madura y la niña come piña.» Acústica «come»: F1 primera vocal 649 Hz, última 486 Hz (informativo) Duración 4.23 s. Antes: «La señora saca una caña madura; la niña come piña.». Imagen sent_n_tilde_17 sin cambios."
+  },
+  "53_n_tilde_B_s7.mp3": {
+   "grupo": "53 · Ñ · La señora saca una caña madura y la niña come piña.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "La señora saca una caña madura y la niña come piña.",
+   "uso": "Oración reescrita con «y» de la lección Ñ; reemplazaría a «La señora saca una caña madura; la niña come piña.» (ora_n_tilde_15_la_seenieora_saca_una_caeniea_madura_b076ed)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] La señora saca una caña madura y la niña Cóme piña. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La señora saca una caña madura y la niña come piña.» Acústica «come»: F1 primera vocal 701 Hz, última 576 Hz (informativo) Duración 4.23 s. Antes: «La señora saca una caña madura; la niña come piña.». Imagen sent_n_tilde_17 sin cambios."
+  },
+  "53_n_tilde_C_s1234.mp3": {
+   "grupo": "53 · Ñ · La señora saca una caña madura y la niña come piña.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "La señora saca una caña madura y la niña come piña.",
+   "uso": "Oración reescrita con «y» de la lección Ñ; reemplazaría a «La señora saca una caña madura; la niña come piña.» (ora_n_tilde_15_la_seenieora_saca_una_caeniea_madura_b076ed)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] La señora saca una caña madura y la niña Cóme piña. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La señora saca una caña madura y la niña come piña.» Acústica «come»: F1 primera vocal 691 Hz, última 453 Hz (informativo) Duración 4.05 s. Antes: «La señora saca una caña madura; la niña come piña.». Imagen sent_n_tilde_17 sin cambios."
+  },
+  "54_n_tilde_A_s42.mp3": {
+   "grupo": "54 · Ñ · Ese niñito mira la peña y Toño lo mima.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Ese niñito mira la peña y Toño lo mima.",
+   "uso": "Oración reescrita con «y» de la lección Ñ; reemplazaría a «Ese niñito mira la peña; Toño lo mima.» (ora_t235_ese_niito_mira_la_pea_too_lo_mima)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Ese niñito mira la peña y Toño lo mima. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese niñito mira la peña y toño lo mima.» Duración 3.27 s. Antes: «Ese niñito mira la peña; Toño lo mima.». Imagen sent_n_tilde_16 sin cambios."
+  },
+  "54_n_tilde_B_s7.mp3": {
+   "grupo": "54 · Ñ · Ese niñito mira la peña y Toño lo mima.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Ese niñito mira la peña y Toño lo mima.",
+   "uso": "Oración reescrita con «y» de la lección Ñ; reemplazaría a «Ese niñito mira la peña; Toño lo mima.» (ora_t235_ese_niito_mira_la_pea_too_lo_mima)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Ese niñito mira la peña y Toño lo mima. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese niñito mira la peña y toño lo mima.» Duración 3.35 s. Antes: «Ese niñito mira la peña; Toño lo mima.». Imagen sent_n_tilde_16 sin cambios."
+  },
+  "54_n_tilde_C_s1234.mp3": {
+   "grupo": "54 · Ñ · Ese niñito mira la peña y Toño lo mima.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Ese niñito mira la peña y Toño lo mima.",
+   "uso": "Oración reescrita con «y» de la lección Ñ; reemplazaría a «Ese niñito mira la peña; Toño lo mima.» (ora_t235_ese_niito_mira_la_pea_too_lo_mima)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Ese niñito mira la peña y Toño lo mima. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese niñito mira la peña y toño lo mima.» Duración 3.32 s. Antes: «Ese niñito mira la peña; Toño lo mima.». Imagen sent_n_tilde_16 sin cambios."
+  },
+  "55_n_tilde_A_s42.mp3": {
+   "grupo": "55 · Ñ · Doña Sara apila la leña seca para su casita y ese niño mira una araña.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Doña Sara apila la leña seca para su casita y ese niño mira una araña.",
+   "uso": "Oración reescrita con «y» de la lección Ñ; reemplazaría a «Doña Sara apila la leña seca para su casita; ese niño mira una araña.» (ora_t235_doa_sara_apila_la_lea_seca_para_su_casita_ese_nio_mira_una_araa)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Doña Sara apila la leña seca para su casita y ese niño mira una araña. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Doña Sara apila la leña seca para su casita y ese niño mira una araña.» Duración 5.48 s. Antes: «Doña Sara apila la leña seca para su casita; ese niño mira una araña.». Imagen sent_n_tilde_19 sin cambios."
+  },
+  "55_n_tilde_B_s7.mp3": {
+   "grupo": "55 · Ñ · Doña Sara apila la leña seca para su casita y ese niño mira una araña.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Doña Sara apila la leña seca para su casita y ese niño mira una araña.",
+   "uso": "Oración reescrita con «y» de la lección Ñ; reemplazaría a «Doña Sara apila la leña seca para su casita; ese niño mira una araña.» (ora_t235_doa_sara_apila_la_lea_seca_para_su_casita_ese_nio_mira_una_araa)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Doña Sara apila la leña seca para su casita y ese niño mira una araña. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Doña Sara apila la leña seca para su casita y ese niño mira una araña.» Duración 5.38 s. Antes: «Doña Sara apila la leña seca para su casita; ese niño mira una araña.». Imagen sent_n_tilde_19 sin cambios."
+  },
+  "55_n_tilde_C_s1234.mp3": {
+   "grupo": "55 · Ñ · Doña Sara apila la leña seca para su casita y ese niño mira una araña.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Doña Sara apila la leña seca para su casita y ese niño mira una araña.",
+   "uso": "Oración reescrita con «y» de la lección Ñ; reemplazaría a «Doña Sara apila la leña seca para su casita; ese niño mira una araña.» (ora_t235_doa_sara_apila_la_lea_seca_para_su_casita_ese_nio_mira_una_araa)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Doña Sara apila la leña seca para su casita y ese niño mira una araña. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Doña Sara apila la leña seca para su casita y ese niño mira una araña.» Duración 5.549 s. Antes: «Doña Sara apila la leña seca para su casita; ese niño mira una araña.». Imagen sent_n_tilde_19 sin cambios."
+  },
+  "56_v_A_s42.mp3": {
+   "grupo": "56 · V · Ese venado corre a la peña y la pava se asoma.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Ese venado corre a la peña y la pava se asoma.",
+   "uso": "Oración reescrita con «y» de la lección V; reemplazaría a «Ese venado corre a la peña; la pava se asoma.» (ora_v_13_ese_venado_corre_a_la_peeniea_la_925d06)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Ese venado corre a la peña y la pava se asoma. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese venado corre a la peña y la pava se asoma.» Duración 3.53 s. Antes: «Ese venado corre a la peña; la pava se asoma.». Imagen sent_v_11 sin cambios."
+  },
+  "56_v_B_s7.mp3": {
+   "grupo": "56 · V · Ese venado corre a la peña y la pava se asoma.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Ese venado corre a la peña y la pava se asoma.",
+   "uso": "Oración reescrita con «y» de la lección V; reemplazaría a «Ese venado corre a la peña; la pava se asoma.» (ora_v_13_ese_venado_corre_a_la_peeniea_la_925d06)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Ese venado corre a la peña y la pava se asoma. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese venado corre a la peña y la pava se asoma.» Duración 3.57 s. Antes: «Ese venado corre a la peña; la pava se asoma.». Imagen sent_v_11 sin cambios."
+  },
+  "56_v_C_s1234.mp3": {
+   "grupo": "56 · V · Ese venado corre a la peña y la pava se asoma.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Ese venado corre a la peña y la pava se asoma.",
+   "uso": "Oración reescrita con «y» de la lección V; reemplazaría a «Ese venado corre a la peña; la pava se asoma.» (ora_v_13_ese_venado_corre_a_la_peeniea_la_925d06)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Ese venado corre a la peña y la pava se asoma. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese venado corre a la peña y la pava se asoma.» Duración 3.5 s. Antes: «Ese venado corre a la peña; la pava se asoma.». Imagen sent_v_11 sin cambios."
+  },
+  "57_v_A_s42.mp3": {
+   "grupo": "57 · V · Ese velero va de ola a ola y papá ve la nave.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Ese velero va de ola a ola y papá ve la nave.",
+   "uso": "Oración reescrita con «y» de la lección V; reemplazaría a «Ese velero va de ola a ola; papá ve la nave.» (ora_v_17_ese_velero_va_de_ola_a_ola_pa_dccd5f)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Ese velero va de ola a ola y papá ve la nave. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese velero va de hola a hola y papá ve la nave.» Duración 3.81 s. Antes: «Ese velero va de ola a ola; papá ve la nave.». Imagen sent_v_16 sin cambios."
+  },
+  "57_v_B_s7.mp3": {
+   "grupo": "57 · V · Ese velero va de ola a ola y papá ve la nave.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Ese velero va de ola a ola y papá ve la nave.",
+   "uso": "Oración reescrita con «y» de la lección V; reemplazaría a «Ese velero va de ola a ola; papá ve la nave.» (ora_v_17_ese_velero_va_de_ola_a_ola_pa_dccd5f)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Ese velero va de ola a ola y papá ve la nave. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese velero va de hola a hola y papá ve la nave.» Duración 3.83 s. Antes: «Ese velero va de ola a ola; papá ve la nave.». Imagen sent_v_16 sin cambios."
+  },
+  "57_v_C_s1234.mp3": {
+   "grupo": "57 · V · Ese velero va de ola a ola y papá ve la nave.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Ese velero va de ola a ola y papá ve la nave.",
+   "uso": "Oración reescrita con «y» de la lección V; reemplazaría a «Ese velero va de ola a ola; papá ve la nave.» (ora_v_17_ese_velero_va_de_ola_a_ola_pa_dccd5f)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Ese velero va de ola a ola y papá ve la nave. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese velero va de hola a hola y papá ve la nave.» Duración 3.761 s. Antes: «Ese velero va de ola a ola; papá ve la nave.». Imagen sent_v_16 sin cambios."
+  },
+  "58_v_A_s42.mp3": {
+   "grupo": "58 · V · La vaca vive sana y come avena cada mañana.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "La vaca vive sana y come avena cada mañana.",
+   "uso": "Oración reescrita con «y» de la lección V; reemplazaría a «La vaca vive sana; come avena cada mañana.» (ora_t235_la_vaca_vive_sana_come_avena_cada_maana)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] La vaca vive sana y Cóme avena cada mañana. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La vaca vive sana y come avena cada mañana.» Acústica «come»: F1 primera vocal 755 Hz, última 909 Hz (informativo) Duración 3.73 s. Antes: «La vaca vive sana; come avena cada mañana.». Imagen sent_v_17 sin cambios."
+  },
+  "58_v_B_s7.mp3": {
+   "grupo": "58 · V · La vaca vive sana y come avena cada mañana.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "La vaca vive sana y come avena cada mañana.",
+   "uso": "Oración reescrita con «y» de la lección V; reemplazaría a «La vaca vive sana; come avena cada mañana.» (ora_t235_la_vaca_vive_sana_come_avena_cada_maana)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] La vaca vive sana y Cóme avena cada mañana. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La vaca vive sana y come avena cada mañana.» Acústica «come»: F1 primera vocal 506 Hz, última 988 Hz (informativo) Duración 3.73 s. Antes: «La vaca vive sana; come avena cada mañana.». Imagen sent_v_17 sin cambios."
+  },
+  "58_v_C_s1234.mp3": {
+   "grupo": "58 · V · La vaca vive sana y come avena cada mañana.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "La vaca vive sana y come avena cada mañana.",
+   "uso": "Oración reescrita con «y» de la lección V; reemplazaría a «La vaca vive sana; come avena cada mañana.» (ora_t235_la_vaca_vive_sana_come_avena_cada_maana)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] La vaca vive sana y Cóme avena cada mañana. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La vaca vive sana y come avena cada mañana.» Acústica «come»: F1 primera vocal 512 Hz, última 992 Hz (informativo) Duración 3.73 s. Antes: «La vaca vive sana; come avena cada mañana.». Imagen sent_v_17 sin cambios."
+  },
+  "59_v_A_s42.mp3": {
+   "grupo": "59 · V · Vanesa ve ese venado de la peña y papá lava su vaso.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Vanesa ve ese venado de la peña y papá lava su vaso.",
+   "uso": "Oración reescrita con «y» de la lección V; reemplazaría a «Vanesa ve ese venado de la peña; papá lava su vaso.» (ora_t235_vanesa_ve_ese_venado_de_la_pea_pap_lava_su_vaso)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Vanesa ve ese venado de la peña y papá lava su vaso. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Vanessa ve ese venado de la peña y papá lava su vaso.» Duración 4.17 s. Antes: «Vanesa ve ese venado de la peña; papá lava su vaso.». Imagen sent_v_19 sin cambios."
+  },
+  "59_v_B_s7.mp3": {
+   "grupo": "59 · V · Vanesa ve ese venado de la peña y papá lava su vaso.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Vanesa ve ese venado de la peña y papá lava su vaso.",
+   "uso": "Oración reescrita con «y» de la lección V; reemplazaría a «Vanesa ve ese venado de la peña; papá lava su vaso.» (ora_t235_vanesa_ve_ese_venado_de_la_pea_pap_lava_su_vaso)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Vanesa ve ese venado de la peña y papá lava su vaso. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Vanessa ve ese venado de la peña y papá lava su vaso.» Duración 4.25 s. Antes: «Vanesa ve ese venado de la peña; papá lava su vaso.». Imagen sent_v_19 sin cambios."
+  },
+  "59_v_C_s1234.mp3": {
+   "grupo": "59 · V · Vanesa ve ese venado de la peña y papá lava su vaso.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Vanesa ve ese venado de la peña y papá lava su vaso.",
+   "uso": "Oración reescrita con «y» de la lección V; reemplazaría a «Vanesa ve ese venado de la peña; papá lava su vaso.» (ora_t235_vanesa_ve_ese_venado_de_la_pea_pap_lava_su_vaso)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Vanesa ve ese venado de la peña y papá lava su vaso. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Vanessa ve ese venado de la peña y papá lava su vaso.» Duración 4.15 s. Antes: «Vanesa ve ese venado de la peña; papá lava su vaso.». Imagen sent_v_19 sin cambios."
+  },
+  "60_b_A_s42.mp3": {
+   "grupo": "60 · B · Ese lobo sube a la peña y mi burro camina.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Ese lobo sube a la peña y mi burro camina.",
+   "uso": "Oración reescrita con «y» de la lección B; reemplazaría a «Ese lobo sube a la peña; mi burro camina.» (ora_b_14_ese_lobo_sube_a_la_peeniea_mi_bu_428a81)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Ese lobo sube a la peña y mi burro camina. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese lobo sube a la peña y mi burro camina.» Duración 3.43 s. Antes: «Ese lobo sube a la peña; mi burro camina.». Imagen sent_b_11 sin cambios."
+  },
+  "60_b_B_s7.mp3": {
+   "grupo": "60 · B · Ese lobo sube a la peña y mi burro camina.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Ese lobo sube a la peña y mi burro camina.",
+   "uso": "Oración reescrita con «y» de la lección B; reemplazaría a «Ese lobo sube a la peña; mi burro camina.» (ora_b_14_ese_lobo_sube_a_la_peeniea_mi_bu_428a81)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Ese lobo sube a la peña y mi burro camina. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese lobo sube a la peña y mi burro camina.» Duración 3.29 s. Antes: «Ese lobo sube a la peña; mi burro camina.». Imagen sent_b_11 sin cambios."
+  },
+  "60_b_C_s1234.mp3": {
+   "grupo": "60 · B · Ese lobo sube a la peña y mi burro camina.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Ese lobo sube a la peña y mi burro camina.",
+   "uso": "Oración reescrita con «y» de la lección B; reemplazaría a «Ese lobo sube a la peña; mi burro camina.» (ora_b_14_ese_lobo_sube_a_la_peeniea_mi_bu_428a81)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Ese lobo sube a la peña y mi burro camina. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese lobo sube a la peña y mi burro camina.» Duración 3.26 s. Antes: «Ese lobo sube a la peña; mi burro camina.». Imagen sent_b_11 sin cambios."
+  },
+  "61_b_A_s42.mp3": {
+   "grupo": "61 · B · La niña besa a su bebé y le pone una bata bonita.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "La niña besa a su bebé y le pone una bata bonita.",
+   "uso": "Oración reescrita con «y» de la lección B; reemplazaría a «La niña besa a su bebé; le pone una bata bonita.» (ora_b_16_la_nieniea_besa_a_su_bebe_tilde_le_pon_590c2f)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] La niña besa a su bebé y le pone una bata bonita. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La niña besa a su bebé y le pone una bata bonita.» Duración 3.749 s. Antes: «La niña besa a su bebé; le pone una bata bonita.». Imagen sent_b_16 sin cambios."
+  },
+  "61_b_B_s7.mp3": {
+   "grupo": "61 · B · La niña besa a su bebé y le pone una bata bonita.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "La niña besa a su bebé y le pone una bata bonita.",
+   "uso": "Oración reescrita con «y» de la lección B; reemplazaría a «La niña besa a su bebé; le pone una bata bonita.» (ora_b_16_la_nieniea_besa_a_su_bebe_tilde_le_pon_590c2f)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] La niña besa a su bebé y le pone una bata bonita. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La niña besa a su bebé y le pone una bata bonita.» Duración 3.7 s. Antes: «La niña besa a su bebé; le pone una bata bonita.». Imagen sent_b_16 sin cambios."
+  },
+  "61_b_C_s1234.mp3": {
+   "grupo": "61 · B · La niña besa a su bebé y le pone una bata bonita.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "La niña besa a su bebé y le pone una bata bonita.",
+   "uso": "Oración reescrita con «y» de la lección B; reemplazaría a «La niña besa a su bebé; le pone una bata bonita.» (ora_b_16_la_nieniea_besa_a_su_bebe_tilde_le_pon_590c2f)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] La niña besa a su bebé y le pone una bata bonita. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La niña besa a su bebé y le pone una bata bonita.» Duración 3.659 s. Antes: «La niña besa a su bebé; le pone una bata bonita.». Imagen sent_b_16 sin cambios."
+  },
+  "62_b_A_s42.mp3": {
+   "grupo": "62 · B · Beto patea la bola y esa bola pasa de lado a lado.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Beto patea la bola y esa bola pasa de lado a lado.",
+   "uso": "Oración reescrita con «y» de la lección B; reemplazaría a «Beto patea la bola; esa bola pasa de lado a lado.» (ora_b_17_beto_patea_la_bola_esa_bola_p_9ba1dd)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Beto patea la bola y esa bola pasa de lado a lado. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Betópate a la bola y esa bola pasa de lado a lado.» Duración 4.03 s. Antes: «Beto patea la bola; esa bola pasa de lado a lado.». Imagen sent_b_17 sin cambios."
+  },
+  "62_b_B_s7.mp3": {
+   "grupo": "62 · B · Beto patea la bola y esa bola pasa de lado a lado.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Beto patea la bola y esa bola pasa de lado a lado.",
+   "uso": "Oración reescrita con «y» de la lección B; reemplazaría a «Beto patea la bola; esa bola pasa de lado a lado.» (ora_b_17_beto_patea_la_bola_esa_bola_p_9ba1dd)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Beto patea la bola y esa bola pasa de lado a lado. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Beto patea la bola y esa bola pasa de lado a lado.» Duración 4.141 s. Antes: «Beto patea la bola; esa bola pasa de lado a lado.». Imagen sent_b_17 sin cambios."
+  },
+  "63_b_A_s42.mp3": {
+   "grupo": "63 · B · La nube sube a la loma y Benito mira su bote bonito.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "La nube sube a la loma y Benito mira su bote bonito.",
+   "uso": "Oración reescrita con «y» de la lección B; reemplazaría a «La nube sube a la loma; Benito mira su bote bonito.» (ora_t235_la_nube_sube_a_la_loma_benito_mira_su_bote_bonito)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] La nube sube a la loma y Benito mira su bote bonito. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La nube sube a la loma y Benito mira su bote bonito.» Duración 3.9 s. Antes: «La nube sube a la loma; Benito mira su bote bonito.». Imagen sent_b_18 sin cambios."
+  },
+  "63_b_B_s7.mp3": {
+   "grupo": "63 · B · La nube sube a la loma y Benito mira su bote bonito.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "La nube sube a la loma y Benito mira su bote bonito.",
+   "uso": "Oración reescrita con «y» de la lección B; reemplazaría a «La nube sube a la loma; Benito mira su bote bonito.» (ora_t235_la_nube_sube_a_la_loma_benito_mira_su_bote_bonito)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] La nube sube a la loma y Benito mira su bote bonito. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La nube sube a la loma y Benito mira su bote bonito.» Duración 4.15 s. Antes: «La nube sube a la loma; Benito mira su bote bonito.». Imagen sent_b_18 sin cambios."
+  },
+  "63_b_C_s1234.mp3": {
+   "grupo": "63 · B · La nube sube a la loma y Benito mira su bote bonito.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "La nube sube a la loma y Benito mira su bote bonito.",
+   "uso": "Oración reescrita con «y» de la lección B; reemplazaría a «La nube sube a la loma; Benito mira su bote bonito.» (ora_t235_la_nube_sube_a_la_loma_benito_mira_su_bote_bonito)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] La nube sube a la loma y Benito mira su bote bonito. [long pause] Fin.",
+   "notas": "QA medium: REVISAR (idioma_ingles_probable:p_en=0.708) Whisper medium: «La nube sube a la loma y Benito mira su bote bonito.» Duración 4.001 s. Antes: «La nube sube a la loma; Benito mira su bote bonito.». Imagen sent_b_18 sin cambios."
+  },
+  "64_g_suave_A_s42.mp3": {
+   "grupo": "64 · G suave · Ese gorila come banano maduro y va a la laguna.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Ese gorila come banano maduro y va a la laguna.",
+   "uso": "Oración reescrita con «y» de la lección G suave; reemplazaría a «Ese gorila come banano maduro; va a la laguna.» (ora_t235_ese_gorila_come_banano_maduro_va_a_la_laguna)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Ese gorila Cóme banano maduro y va a la laguna. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese gorila come banano maduro y va a la laguna.» Acústica «come»: F1 primera vocal 708 Hz, última 757 Hz (informativo) Duración 3.88 s. Antes: «Ese gorila come banano maduro; va a la laguna.». Imagen sent_g_suave_16 sin cambios."
+  },
+  "64_g_suave_B_s7.mp3": {
+   "grupo": "64 · G suave · Ese gorila come banano maduro y va a la laguna.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Ese gorila come banano maduro y va a la laguna.",
+   "uso": "Oración reescrita con «y» de la lección G suave; reemplazaría a «Ese gorila come banano maduro; va a la laguna.» (ora_t235_ese_gorila_come_banano_maduro_va_a_la_laguna)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Ese gorila Cóme banano maduro y va a la laguna. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese gorila come banano maduro y va a la laguna.» Acústica «come»: F1 primera vocal 614 Hz, última 691 Hz (informativo) Duración 3.85 s. Antes: «Ese gorila come banano maduro; va a la laguna.». Imagen sent_g_suave_16 sin cambios."
+  },
+  "64_g_suave_C_s1234.mp3": {
+   "grupo": "64 · G suave · Ese gorila come banano maduro y va a la laguna.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Ese gorila come banano maduro y va a la laguna.",
+   "uso": "Oración reescrita con «y» de la lección G suave; reemplazaría a «Ese gorila come banano maduro; va a la laguna.» (ora_t235_ese_gorila_come_banano_maduro_va_a_la_laguna)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Ese gorila Cóme banano maduro y va a la laguna. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese gorila come banano maduro y va a la laguna.» Acústica «come»: F1 primera vocal 623 Hz, última 676 Hz (informativo) Duración 3.81 s. Antes: «Ese gorila come banano maduro; va a la laguna.». Imagen sent_g_suave_16 sin cambios."
+  },
+  "65_g_suave_A_s42.mp3": {
+   "grupo": "65 · G suave · La gata lame su bigote y mira la miga de la mesa.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "La gata lame su bigote y mira la miga de la mesa.",
+   "uso": "Oración reescrita con «y» de la lección G suave; reemplazaría a «La gata lame su bigote; mira la miga de la mesa.» (ora_g_suave_17_la_gata_lame_su_bigote_mira_l_16d786)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] La gata La-me su bigote y mira la miga de la mesa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La gata lame su bigote y mira la miga de la mesa.» Acústica «lame»: F1 de la primera vocal 1214 Hz (≥ 780 = /a/ española) → pasa Duración 3.9 s. Antes: «La gata lame su bigote; mira la miga de la mesa.». Imagen sent_g_suave_17 sin cambios."
+  },
+  "65_g_suave_B_s7.mp3": {
+   "grupo": "65 · G suave · La gata lame su bigote y mira la miga de la mesa.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "La gata lame su bigote y mira la miga de la mesa.",
+   "uso": "Oración reescrita con «y» de la lección G suave; reemplazaría a «La gata lame su bigote; mira la miga de la mesa.» (ora_g_suave_17_la_gata_lame_su_bigote_mira_l_16d786)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] La gata La-me su bigote y mira la miga de la mesa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La gata lame su bigote y mira la amiga de la mesa.» Acústica «lame»: F1 de la primera vocal 1077 Hz (≥ 780 = /a/ española) → pasa Duración 3.92 s. Antes: «La gata lame su bigote; mira la miga de la mesa.». Imagen sent_g_suave_17 sin cambios."
+  },
+  "65_g_suave_C_s1234.mp3": {
+   "grupo": "65 · G suave · La gata lame su bigote y mira la miga de la mesa.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "La gata lame su bigote y mira la miga de la mesa.",
+   "uso": "Oración reescrita con «y» de la lección G suave; reemplazaría a «La gata lame su bigote; mira la miga de la mesa.» (ora_g_suave_17_la_gata_lame_su_bigote_mira_l_16d786)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] La gata La-me su bigote y mira la miga de la mesa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La gata lame su bigote y mira la amiga de la mesa.» Acústica «lame»: F1 de la primera vocal 916 Hz (≥ 780 = /a/ española) → pasa Duración 3.77 s. Antes: «La gata lame su bigote; mira la miga de la mesa.». Imagen sent_g_suave_17 sin cambios."
+  },
+  "66_y_A_s42.mp3": {
+   "grupo": "66 · Y consonántica · Yo barro la sala y mi tío me da su apoyo.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Yo barro la sala y mi tío me da su apoyo.",
+   "uso": "Oración reescrita con «y» de la lección Y consonántica; reemplazaría a «Yo barro la sala; mi tío me da su apoyo.» (ora_y_16_yo_barro_la_sala_mi_ti_tildeo_me_da_2ef3cf) · opcional (sección y)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Yo barro la sala y mi tío me da su apoyo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Yo barro la sala y mi tío me da su apoyo.» Duración 3.15 s. Antes: «Yo barro la sala; mi tío me da su apoyo.». Imagen sent_y_11 sin cambios."
+  },
+  "66_y_B_s7.mp3": {
+   "grupo": "66 · Y consonántica · Yo barro la sala y mi tío me da su apoyo.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Yo barro la sala y mi tío me da su apoyo.",
+   "uso": "Oración reescrita con «y» de la lección Y consonántica; reemplazaría a «Yo barro la sala; mi tío me da su apoyo.» (ora_y_16_yo_barro_la_sala_mi_ti_tildeo_me_da_2ef3cf) · opcional (sección y)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Yo barro la sala y mi tío me da su apoyo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Yo barro la sala y mi tío me da su apoyo.» Duración 3.03 s. Antes: «Yo barro la sala; mi tío me da su apoyo.». Imagen sent_y_11 sin cambios."
+  },
+  "66_y_C_s1234.mp3": {
+   "grupo": "66 · Y consonántica · Yo barro la sala y mi tío me da su apoyo.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Yo barro la sala y mi tío me da su apoyo.",
+   "uso": "Oración reescrita con «y» de la lección Y consonántica; reemplazaría a «Yo barro la sala; mi tío me da su apoyo.» (ora_y_16_yo_barro_la_sala_mi_ti_tildeo_me_da_2ef3cf) · opcional (sección y)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Yo barro la sala y mi tío me da su apoyo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Yo barro la sala y mi tío me da su apoyo.» Duración 3.03 s. Antes: «Yo barro la sala; mi tío me da su apoyo.». Imagen sent_y_11 sin cambios."
+  },
+  "67_y_A_s42.mp3": {
+   "grupo": "67 · Y consonántica · La yola va a ese arroyo y papá toma su remo.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "La yola va a ese arroyo y papá toma su remo.",
+   "uso": "Oración reescrita con «y» de la lección Y consonántica; reemplazaría a «La yola va a ese arroyo; papá toma su remo.» (ora_y_17_la_yola_va_a_ese_arroyo_papa_tilde_e42993) · opcional (sección y)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] La yola va a ese arroyo y papá toma su remo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La yola va a ese arroyo y papá toma su remo.» Duración 3.54 s. Antes: «La yola va a ese arroyo; papá toma su remo.». Imagen sent_y_17 sin cambios."
+  },
+  "67_y_B_s7.mp3": {
+   "grupo": "67 · Y consonántica · La yola va a ese arroyo y papá toma su remo.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "La yola va a ese arroyo y papá toma su remo.",
+   "uso": "Oración reescrita con «y» de la lección Y consonántica; reemplazaría a «La yola va a ese arroyo; papá toma su remo.» (ora_y_17_la_yola_va_a_ese_arroyo_papa_tilde_e42993) · opcional (sección y)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] La yola va a ese arroyo y papá toma su remo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La yola va a ese arroyo y papá toma su remo.» Duración 3.58 s. Antes: «La yola va a ese arroyo; papá toma su remo.». Imagen sent_y_17 sin cambios."
+  },
+  "67_y_C_s1234.mp3": {
+   "grupo": "67 · Y consonántica · La yola va a ese arroyo y papá toma su remo.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "La yola va a ese arroyo y papá toma su remo.",
+   "uso": "Oración reescrita con «y» de la lección Y consonántica; reemplazaría a «La yola va a ese arroyo; papá toma su remo.» (ora_y_17_la_yola_va_a_ese_arroyo_papa_tilde_e42993) · opcional (sección y)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] La yola va a ese arroyo y papá toma su remo. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «La yola va a ese arroyo y papá toma su remo.» Duración 3.48 s. Antes: «La yola va a ese arroyo; papá toma su remo.». Imagen sent_y_17 sin cambios."
+  },
+  "68_y_A_s42.mp3": {
+   "grupo": "68 · Y consonántica · Ese payaso saluda a toda la sala y la niña oye su risa.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Ese payaso saluda a toda la sala y la niña oye su risa.",
+   "uso": "Oración reescrita con «y» de la lección Y consonántica; reemplazaría a «Ese payaso saluda a toda la sala; la niña oye su risa.» (ora_y_18_ese_payaso_saluda_a_toda_la_sa_417335) · opcional (sección y)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Ese payaso saluda a toda la sala y la niña oye su risa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese payaso saluda a toda la sala y la niña oye su risa.» Duración 4.53 s. Antes: «Ese payaso saluda a toda la sala; la niña oye su risa.». Imagen sent_y_16 sin cambios."
+  },
+  "68_y_B_s7.mp3": {
+   "grupo": "68 · Y consonántica · Ese payaso saluda a toda la sala y la niña oye su risa.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Ese payaso saluda a toda la sala y la niña oye su risa.",
+   "uso": "Oración reescrita con «y» de la lección Y consonántica; reemplazaría a «Ese payaso saluda a toda la sala; la niña oye su risa.» (ora_y_18_ese_payaso_saluda_a_toda_la_sa_417335) · opcional (sección y)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Ese payaso saluda a toda la sala y la niña oye su risa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese payaso saluda a toda la sala y la niña oye su risa.» Duración 4.36 s. Antes: «Ese payaso saluda a toda la sala; la niña oye su risa.». Imagen sent_y_16 sin cambios."
+  },
+  "68_y_C_s1234.mp3": {
+   "grupo": "68 · Y consonántica · Ese payaso saluda a toda la sala y la niña oye su risa.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Ese payaso saluda a toda la sala y la niña oye su risa.",
+   "uso": "Oración reescrita con «y» de la lección Y consonántica; reemplazaría a «Ese payaso saluda a toda la sala; la niña oye su risa.» (ora_y_18_ese_payaso_saluda_a_toda_la_sa_417335) · opcional (sección y)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Ese payaso saluda a toda la sala y la niña oye su risa. [long pause] Fin.",
+   "notas": "QA medium: OK Whisper medium: «Ese payaso saluda a toda la sala y la niña oye su risa.» Duración 4.28 s. Antes: «Ese payaso saluda a toda la sala; la niña oye su risa.». Imagen sent_y_16 sin cambios."
+  },
+  "69_y_A_s42.mp3": {
+   "grupo": "69 · Y consonántica · Yo ayudo a mi mamá cada mañana y Yoli pone papaya madura para su desayuno.",
+   "etiqueta": "PROPUESTA · toma A",
+   "texto": "Yo ayudo a mi mamá cada mañana y Yoli pone papaya madura para su desayuno.",
+   "uso": "Oración reescrita con «y» de la lección Y consonántica; reemplazaría a «Yo ayudo a mi mamá cada mañana; Yoli pone papaya madura para su desayuno.» (ora_y_20_yo_ayudo_a_mi_mama_tilde_cada_maenieana_0117b2) · opcional (sección y)",
+   "prompt": "[warm, cheerful, kind teacher voice] Leemos juntos... [long pause] Yo ayudo a mi mamá cada mañana y Yoli pone papaya madura para su desayuno. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_no_coincide) ATENCIÓN: las 3 tomas salen RECHAZO porque Whisper medium oye «yo le pone» en vez de «Yoli pone»; confirmar de oído si dice «Yoli» Whisper medium: «Yo ayudo a mi mamá cada mañana y yo le pone papaya madura para su desayuno.» Duración 5.28 s. Antes: «Yo ayudo a mi mamá cada mañana; Yoli pone papaya madura para su desayuno.». Imagen sent_y_19 sin cambios."
+  },
+  "69_y_B_s7.mp3": {
+   "grupo": "69 · Y consonántica · Yo ayudo a mi mamá cada mañana y Yoli pone papaya madura para su desayuno.",
+   "etiqueta": "alternativa · toma B",
+   "texto": "Yo ayudo a mi mamá cada mañana y Yoli pone papaya madura para su desayuno.",
+   "uso": "Oración reescrita con «y» de la lección Y consonántica; reemplazaría a «Yo ayudo a mi mamá cada mañana; Yoli pone papaya madura para su desayuno.» (ora_y_20_yo_ayudo_a_mi_mama_tilde_cada_maenieana_0117b2) · opcional (sección y)",
+   "prompt": "[warm, smiling, kind teacher voice, gentle pace] Leemos juntos... [long pause] Yo ayudo a mi mamá cada mañana y Yoli pone papaya madura para su desayuno. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_no_coincide) ATENCIÓN: las 3 tomas salen RECHAZO porque Whisper medium oye «yo le pone» en vez de «Yoli pone»; confirmar de oído si dice «Yoli» Whisper medium: «Yo ayudo a mi mamá cada mañana y yo le pone papá llamadura para su desayuno.» Duración 5.23 s. Antes: «Yo ayudo a mi mamá cada mañana; Yoli pone papaya madura para su desayuno.». Imagen sent_y_19 sin cambios."
+  },
+  "69_y_C_s1234.mp3": {
+   "grupo": "69 · Y consonántica · Yo ayudo a mi mamá cada mañana y Yoli pone papaya madura para su desayuno.",
+   "etiqueta": "alternativa · toma C",
+   "texto": "Yo ayudo a mi mamá cada mañana y Yoli pone papaya madura para su desayuno.",
+   "uso": "Oración reescrita con «y» de la lección Y consonántica; reemplazaría a «Yo ayudo a mi mamá cada mañana; Yoli pone papaya madura para su desayuno.» (ora_y_20_yo_ayudo_a_mi_mama_tilde_cada_maenieana_0117b2) · opcional (sección y)",
+   "prompt": "[warm, cheerful, kind teacher voice, lively but calm] Leemos juntos... [long pause] Yo ayudo a mi mamá cada mañana y Yoli pone papaya madura para su desayuno. [long pause] Fin.",
+   "notas": "QA medium: RECHAZO (whisper_no_coincide) ATENCIÓN: las 3 tomas salen RECHAZO porque Whisper medium oye «yo le pone» en vez de «Yoli pone»; confirmar de oído si dice «Yoli» Whisper medium: «Yo ayudo a mi mamá cada mañana y yo le pone papaya madura para su desayuno.» Duración 5.08 s. Antes: «Yo ayudo a mi mamá cada mañana; Yoli pone papaya madura para su desayuno.». Imagen sent_y_19 sin cambios."
+  }
+ }
+}
