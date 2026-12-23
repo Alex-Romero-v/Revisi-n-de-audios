@@ -1,0 +1,1331 @@
+{
+  "titulo": "82 audios cortos: codas, TL y nombres de sección (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "descripcion": "Los 82 audios cortos que faltaban para las secciones nuevas de codas y TL: 5 nombres de sección/microcápsula («inversas con de», «inversas con be», «inversas con pe», «codas especiales», «te ele») y 77 sílabas (26 de fichas de sílabas y 51 internas de palabras). Cada ítem trae dos tomas con prompt distinto (la A con la etiqueta base alegre, lenta y clara; la B con voz cálida y sonriente, «Decimos despacio...») y otra semilla; voz Susana Elizabeth es-MX, siempre alegre y amable. «ud», «cap» y «ped» se reintentaron porque las primeras tomas leían otra cosa o fueron rechazadas. «ns», «bs» y «obs» son grupos sin vocal que la voz leía como abreviaturas; se ofrecen recortes sacados de palabras («mons», «cons», «abstracto», «subsuelo», «obstáculo»). Las tarjetas marcadas «⚠ REVISAR CON ATENCIÓN» no pasaron la verificación automática: Whisper suele completar o confundir sílabas sueltas, así que eso no prueba que el audio esté mal, pero tampoco está verificado. En las sílabas con tl, Whisper suele escribir «cl» o «gl». El veredicto del QA (Whisper small + medium y revisión de la señal) va en cada tarjeta. Marca Bien o Mal, comenta y pulsa «Copiar Markdown». Todavía no se ha cambiado nada en la app.",
+  "predeterminado": {
+    "voz": "cAvMBIZ0VNTU8XdsUpEq",
+    "modelo": "eleven_v4"
+  },
+  "audios": {
+    "01_nom_inversas_con_de_tA_s42.mp3": {
+      "grupo": "01 · inversas con de",
+      "etiqueta": "toma A · grafía «Inversas con de.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "inversas con de",
+      "uso": "Nombre de sección/microcápsula «inversas con de» que la app necesita para no quedar muda. Debe decirse completo, con final descendente.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Inversas con de. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «inversas con D» · medium: «inversas con D». Duración 1.70 s."
+    },
+    "01_nom_inversas_con_de_tB_s7.mp3": {
+      "grupo": "01 · inversas con de",
+      "etiqueta": "toma B · grafía «Inversas con de.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "inversas con de",
+      "uso": "Nombre de sección/microcápsula «inversas con de» que la app necesita para no quedar muda. Debe decirse completo, con final descendente.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Inversas con de. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¿Qué tal? ¿Qué tal? ¿Qué tal? ¿Qué tal? ¿Qué tal?» · medium: «inversas con D». Duración 1.88 s."
+    },
+    "02_nom_inversas_con_be_tA_s42.mp3": {
+      "grupo": "02 · inversas con be",
+      "etiqueta": "toma A · grafía «Inversas con be.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "inversas con be",
+      "uso": "Nombre de sección/microcápsula «inversas con be» que la app necesita para no quedar muda. Debe decirse completo, con final descendente.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Inversas con be. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «inversas con B» · medium: «Inversas con B». Duración 1.65 s."
+    },
+    "02_nom_inversas_con_be_tB_s7.mp3": {
+      "grupo": "02 · inversas con be",
+      "etiqueta": "toma B · grafía «Inversas con be.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "inversas con be",
+      "uso": "Nombre de sección/microcápsula «inversas con be» que la app necesita para no quedar muda. Debe decirse completo, con final descendente.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Inversas con be. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «» · medium: «inversas con V». Duración 1.91 s."
+    },
+    "03_nom_inversas_con_pe_tA_s42.mp3": {
+      "grupo": "03 · inversas con pe",
+      "etiqueta": "toma A · grafía «Inversas con pe.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "inversas con pe",
+      "uso": "Nombre de sección/microcápsula «inversas con pe» que la app necesita para no quedar muda. Debe decirse completo, con final descendente.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Inversas con pe. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «inversas con P» · medium: «inversas con P». Duración 1.75 s."
+    },
+    "03_nom_inversas_con_pe_tB_s7.mp3": {
+      "grupo": "03 · inversas con pe",
+      "etiqueta": "toma B · grafía «Inversas con pe.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "inversas con pe",
+      "uso": "Nombre de sección/microcápsula «inversas con pe» que la app necesita para no quedar muda. Debe decirse completo, con final descendente.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Inversas con pe. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «inversas con P» · medium: «inversas con P». Duración 1.93 s."
+    },
+    "04_nom_codas_especiales_tA_s42.mp3": {
+      "grupo": "04 · codas especiales",
+      "etiqueta": "toma A · grafía «Codas especiales.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "codas especiales",
+      "uso": "Nombre de sección/microcápsula «codas especiales» que la app necesita para no quedar muda. Debe decirse completo, con final descendente.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Codas especiales. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Codas especiales» · medium: «Codas especiales». Duración 1.57 s."
+    },
+    "04_nom_codas_especiales_tB_s7.mp3": {
+      "grupo": "04 · codas especiales",
+      "etiqueta": "toma B · grafía «Codas especiales.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "codas especiales",
+      "uso": "Nombre de sección/microcápsula «codas especiales» que la app necesita para no quedar muda. Debe decirse completo, con final descendente.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Codas especiales. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Codas especiales» · medium: «CODAS ESPECIALES». Duración 1.88 s."
+    },
+    "05_nom_te_ele_tA_s42.mp3": {
+      "grupo": "05 · te ele",
+      "etiqueta": "toma A · grafía «Te ele.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "te ele",
+      "uso": "Nombre de sección/microcápsula «te ele» que la app necesita para no quedar muda. Debe decirse completo, con final descendente.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Te ele. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡Te he le!» · medium: «tele». Duración 0.86 s."
+    },
+    "05_nom_te_ele_tB_s7.mp3": {
+      "grupo": "05 · te ele",
+      "etiqueta": "toma B · grafía «Te ele.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "te ele",
+      "uso": "Nombre de sección/microcápsula «te ele» que la app necesita para no quedar muda. Debe decirse completo, con final descendente.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Te ele. [long pause] Fin.",
+      "notas": "QA: RECHAZO. Whisper small: «de él» · medium: «T.L.». Duración 1.18 s."
+    },
+    "06_sil_ad_tA_s42.mp3": {
+      "grupo": "06 · ad",
+      "etiqueta": "toma A · grafía «Ad.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "ad",
+      "uso": "Sílaba «ad» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Ad. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «AD» · medium: «AD». Duración 0.73 s."
+    },
+    "06_sil_ad_tB_s7.mp3": {
+      "grupo": "06 · ad",
+      "etiqueta": "toma B · grafía «Ad.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "ad",
+      "uso": "Sílaba «ad» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Ad. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡Ad!» · medium: «Ad». Duración 0.60 s."
+    },
+    "07_sil_ed_tA_s42.mp3": {
+      "grupo": "07 · ed",
+      "etiqueta": "toma A · grafía «Ed.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "ed",
+      "uso": "Sílaba «ed» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Ed. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Ed» · medium: «Ed». Duración 0.81 s."
+    },
+    "07_sil_ed_tB_s7.mp3": {
+      "grupo": "07 · ed",
+      "etiqueta": "toma B · grafía «Ed.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "ed",
+      "uso": "Sílaba «ed» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Ed. [long pause] Fin.",
+      "notas": "QA: RECHAZO. Whisper small: «Ip» · medium: «eb». Duración 0.78 s."
+    },
+    "08_sil_id_tA_s42.mp3": {
+      "grupo": "08 · id",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Id.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "id",
+      "uso": "Sílaba «id» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Id. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper no reconoce «id» en ninguna toma (oye «Yp»/«Y»); la señal muestra una sola sílaba con cierre final, sin sonidos de más. QA: RECHAZO. Whisper small: «Yp» · medium: «Y...». Duración 0.68 s."
+    },
+    "08_sil_id_tB_s7.mp3": {
+      "grupo": "08 · id",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Id.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "id",
+      "uso": "Sílaba «id» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Id. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper no reconoce «id» en ninguna toma (oye «Yp»/«Y»); la señal muestra una sola sílaba con cierre final, sin sonidos de más. QA: RECHAZO. Whisper small: «Y» · medium: «Bien.». Duración 0.71 s."
+    },
+    "09_sil_od_tA_s42.mp3": {
+      "grupo": "09 · od",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Od.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA REVISAR",
+      "texto": "od",
+      "uso": "Sílaba «od» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Od. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper medium oye «Ot» en la mejor toma y «Os» en la otra; puede ser la d final poco audible. QA: REVISAR. Whisper small: «¡Od!» · medium: «¡Ot!». Duración 0.71 s."
+    },
+    "09_sil_od_tB_s7.mp3": {
+      "grupo": "09 · od",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Od.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "od",
+      "uso": "Sílaba «od» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Od. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper medium oye «Ot» en la mejor toma y «Os» en la otra; puede ser la d final poco audible. QA: RECHAZO. Whisper small: «¡Oz!» · medium: «Os». Duración 0.84 s."
+    },
+    "10_sil_ud_rC_s1234.mp3": {
+      "grupo": "10 · ud",
+      "etiqueta": "toma A · reintento: grafía «Uud.» y «Decimos la sílaba...», semilla 1234 · QA OK",
+      "texto": "ud",
+      "uso": "Sílaba «ud» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos la sílaba... [long pause] Uud. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡Od!» · medium: «¡Ud!». Duración 0.97 s. Las tomas iniciales leían la abreviatura («usted») y no se incluyen."
+    },
+    "10_sil_ud_rD_s2026.mp3": {
+      "grupo": "10 · ud",
+      "etiqueta": "toma B · reintento: grafía «Uud.», voz sonriente, «es una sílaba», semilla 2026 · QA REVISAR",
+      "texto": "ud",
+      "uso": "Sílaba «ud» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio, es una sílaba... [long pause] Uud. [long pause] Fin.",
+      "notas": "QA: REVISAR. Whisper small: «Ud» · medium: «Uod». Duración 1.18 s. Las tomas iniciales leían la abreviatura («usted») y no se incluyen."
+    },
+    "11_sil_ab_tA_s42.mp3": {
+      "grupo": "11 · ab",
+      "etiqueta": "toma A · grafía «Ab.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "ab",
+      "uso": "Sílaba «ab» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Ab. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Ab» · medium: «AB». Duración 0.71 s."
+    },
+    "11_sil_ab_tB_s7.mp3": {
+      "grupo": "11 · ab",
+      "etiqueta": "toma B · grafía «Ab.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "ab",
+      "uso": "Sílaba «ab» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Ab. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «ab» · medium: «Ab». Duración 0.91 s."
+    },
+    "12_sil_eb_tB_s7.mp3": {
+      "grupo": "12 · eb",
+      "etiqueta": "toma A · grafía «Eb.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "eb",
+      "uso": "Sílaba «eb» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Eb. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «A, B» · medium: «E, B». Duración 1.07 s."
+    },
+    "12_sil_eb_tA_s42.mp3": {
+      "grupo": "12 · eb",
+      "etiqueta": "toma B · grafía «Eb.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "eb",
+      "uso": "Sílaba «eb» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Eb. [long pause] Fin.",
+      "notas": "QA: RECHAZO. Whisper small: «¡E-B-M-O-R-I!» · medium: «ebemol». Duración 1.02 s."
+    },
+    "13_sil_ib_tA_s42.mp3": {
+      "grupo": "13 · ib",
+      "etiqueta": "toma A · grafía «Ib.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "ib",
+      "uso": "Sílaba «ib» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Ib. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Ip» · medium: «Ib». Duración 0.65 s."
+    },
+    "13_sil_ib_tB_s7.mp3": {
+      "grupo": "13 · ib",
+      "etiqueta": "toma B · grafía «Ib.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "ib",
+      "uso": "Sílaba «ib» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Ib. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «yb» · medium: «yb». Duración 0.86 s."
+    },
+    "14_sil_ob_tA_s42.mp3": {
+      "grupo": "14 · ob",
+      "etiqueta": "toma A · grafía «Ob.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "ob",
+      "uso": "Sílaba «ob» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Ob. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «ob» · medium: «OB». Duración 0.68 s."
+    },
+    "14_sil_ob_tB_s7.mp3": {
+      "grupo": "14 · ob",
+      "etiqueta": "toma B · grafía «Ob.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "ob",
+      "uso": "Sílaba «ob» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Ob. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡Hop!» · medium: «ob». Duración 0.73 s."
+    },
+    "15_sil_ub_tA_s42.mp3": {
+      "grupo": "15 · ub",
+      "etiqueta": "toma A · grafía «Ub.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "ub",
+      "uso": "Sílaba «ub» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Ub. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «hub» · medium: «¡UB!». Duración 0.73 s."
+    },
+    "15_sil_ub_tB_s7.mp3": {
+      "grupo": "15 · ub",
+      "etiqueta": "toma B · grafía «Ub.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "ub",
+      "uso": "Sílaba «ub» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Ub. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «UB» · medium: «UB». Duración 0.73 s."
+    },
+    "16_sil_ep_tA_s42.mp3": {
+      "grupo": "16 · ep",
+      "etiqueta": "toma A · grafía «Epp.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "ep",
+      "uso": "Sílaba «ep» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Epp. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡EP!» · medium: «Ep.». Duración 0.68 s."
+    },
+    "16_sil_ep_tB_s7.mp3": {
+      "grupo": "16 · ep",
+      "etiqueta": "toma B · grafía «Ehp.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "ep",
+      "uso": "Sílaba «ep» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Ehp. [long pause] Fin.",
+      "notas": "QA: RECHAZO. Whisper small: «Ip» · medium: «IP». Duración 1.02 s."
+    },
+    "17_sil_ip_tA_s42.mp3": {
+      "grupo": "17 · ip",
+      "etiqueta": "toma A · grafía «Ipp.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "ip",
+      "uso": "Sílaba «ip» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Ipp. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Ip» · medium: «¡HIP!». Duración 0.65 s."
+    },
+    "17_sil_ip_tB_s7.mp3": {
+      "grupo": "17 · ip",
+      "etiqueta": "toma B · grafía «Ihp.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA REVISAR",
+      "texto": "ip",
+      "uso": "Sílaba «ip» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Ihp. [long pause] Fin.",
+      "notas": "QA: REVISAR. Whisper small: «Yp» · medium: «YIP». Duración 0.97 s."
+    },
+    "18_sil_op_tA_s42.mp3": {
+      "grupo": "18 · op",
+      "etiqueta": "toma A · grafía «Opp.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "op",
+      "uso": "Sílaba «op» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Opp. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡Oh!» · medium: «¡OP!». Duración 0.65 s."
+    },
+    "18_sil_op_tB_s7.mp3": {
+      "grupo": "18 · op",
+      "etiqueta": "toma B · grafía «Ohp.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA REVISAR",
+      "texto": "op",
+      "uso": "Sílaba «op» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Ohp. [long pause] Fin.",
+      "notas": "QA: REVISAR. Whisper small: «¡Op!» · medium: «Up». Duración 1.31 s."
+    },
+    "19_sil_up_tA_s42.mp3": {
+      "grupo": "19 · up",
+      "etiqueta": "toma A · grafía «Upp.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "up",
+      "uso": "Sílaba «up» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Upp. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡Up!» · medium: «Up!». Duración 0.73 s."
+    },
+    "19_sil_up_tB_s7.mp3": {
+      "grupo": "19 · up",
+      "etiqueta": "toma B · grafía «Uhp.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA REVISAR",
+      "texto": "up",
+      "uso": "Sílaba «up» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Uhp. [long pause] Fin.",
+      "notas": "QA: REVISAR. Whisper small: «Up.» · medium: «Up». Duración 0.94 s. Hay una islita de sonido separada: revisar si se oye algo de más."
+    },
+    "20_sil_oj_tA_s42.mp3": {
+      "grupo": "20 · oj",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Oj.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "oj",
+      "uso": "Sílaba «oj» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Oj. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper oye «¡Oh!» y no escribe la j; la señal sí muestra una fricativa larga al final, compatible con la j. QA: RECHAZO. Whisper small: «¡Oh!» · medium: «¡Oh!». Duración 0.76 s."
+    },
+    "20_sil_oj_tB_s7.mp3": {
+      "grupo": "20 · oj",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Oj.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "oj",
+      "uso": "Sílaba «oj» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Oj. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper oye «¡Oh!» y no escribe la j; la señal sí muestra una fricativa larga al final, compatible con la j. QA: RECHAZO. Whisper small: «¡Oh!» · medium: «¡Oh!». Duración 0.89 s."
+    },
+    "21_sil_ot_tA_s42.mp3": {
+      "grupo": "21 · ot",
+      "etiqueta": "toma A · grafía «Ot.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "ot",
+      "uso": "Sílaba «ot» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Ot. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Ot» · medium: «¡Ot!». Duración 0.68 s."
+    },
+    "21_sil_ot_tB_s7.mp3": {
+      "grupo": "21 · ot",
+      "etiqueta": "toma B · grafía «Ot.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "ot",
+      "uso": "Sílaba «ot» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Ot. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Ot» · medium: «¡Ot!». Duración 0.78 s."
+    },
+    "22_sil_ig_tB_s7.mp3": {
+      "grupo": "22 · ig",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Ig.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA REVISAR",
+      "texto": "ig",
+      "uso": "Sílaba «ig» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Ig. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper oye «Y»/«Ir»; la g final puede ser débil. QA: REVISAR. Whisper small: «IG» · medium: «Y». Duración 0.76 s."
+    },
+    "22_sil_ig_tA_s42.mp3": {
+      "grupo": "22 · ig",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Ig.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "ig",
+      "uso": "Sílaba «ig» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Ig. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper oye «Y»/«Ir»; la g final puede ser débil. QA: RECHAZO. Whisper small: «¡Ir!» · medium: «Y». Duración 0.71 s."
+    },
+    "23_sil_ef_tA_s42.mp3": {
+      "grupo": "23 · ef",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Ef.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "ef",
+      "uso": "Sílaba «ef» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Ef. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «if» (nombre inglés de la letra); la señal muestra vocal + fricativa final, compatible con «ef». QA: RECHAZO. Whisper small: «if» · medium: «If». Duración 0.86 s."
+    },
+    "23_sil_ef_tB_s7.mp3": {
+      "grupo": "23 · ef",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Ef.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "ef",
+      "uso": "Sílaba «ef» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Ef. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «if» (nombre inglés de la letra); la señal muestra vocal + fricativa final, compatible con «ef». QA: RECHAZO. Whisper small: «if» · medium: «IF». Duración 0.89 s."
+    },
+    "24_sil_ns_cA_mons.mp3": {
+      "grupo": "24 · ns",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · recorte de la nasal + s final de «mons», semilla 7 · QA RECHAZO",
+      "texto": "ns",
+      "uso": "Sílaba «ns» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Mons. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. «ns» es un grupo sin vocal. Las tomas directas salieron como un zumbido «mmm». Se ofrecen recortes de «mons» y «cons» (nasal + s) sacados de las pruebas; Whisper no los reconoce. QA: RECHAZO. Whisper small: «¡Haz!» · medium: «¡Gracias!». Duración 0.57 s."
+    },
+    "24_sil_ns_cB_cons.mp3": {
+      "grupo": "24 · ns",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · recorte de la nasal + s final de «cons», semilla 42 · QA RECHAZO",
+      "texto": "ns",
+      "uso": "Sílaba «ns» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Cons. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. «ns» es un grupo sin vocal. Las tomas directas salieron como un zumbido «mmm». Se ofrecen recortes de «mons» y «cons» (nasal + s) sacados de las pruebas; Whisper no los reconoce. QA: RECHAZO. Whisper small: «¡Muchas gracias!» · medium: «». Duración 0.55 s."
+    },
+    "24_sil_ns_tC_s42.mp3": {
+      "grupo": "24 · ns",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma C · directa, grafía «Nnns.», etiqueta base alegre · QA RECHAZO",
+      "texto": "ns",
+      "uso": "Sílaba «ns» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Nnns. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. «ns» es un grupo sin vocal. Las tomas directas salieron como un zumbido «mmm». Se ofrecen recortes de «mons» y «cons» (nasal + s) sacados de las pruebas; Whisper no los reconoce. QA: RECHAZO. Whisper small: «mmm» · medium: «¡Mmms!». Duración 1.15 s."
+    },
+    "25_sil_bs_cA_abstracto.mp3": {
+      "grupo": "25 · bs",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · recorte de «bs» dentro de «abstracto» (portadora), semilla 42 · QA RECHAZO",
+      "texto": "bs",
+      "uso": "Sílaba «bs» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Decimos la palabra... [long pause] Abstracto. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. «bs» suelto se leía como abreviatura («bolivianos»). Se ofrecen recortes de «bs» sacados de «abstracto» y «subsuelo»; Whisper no reconoce grupos sin vocal. QA: RECHAZO. Whisper small: «¡Suscríbete!» · medium: «¡Gracias!». Duración 0.42 s. Recorte hecho desde el crudo de la palabra portadora; queda solo el grupo consonántico."
+    },
+    "25_sil_bs_cB_subsuelo.mp3": {
+      "grupo": "25 · bs",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · recorte de «bs» dentro de «subsuelo» (portadora), semilla 42 · QA RECHAZO",
+      "texto": "bs",
+      "uso": "Sílaba «bs» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Decimos la palabra... [long pause] Subsuelo. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. «bs» suelto se leía como abreviatura («bolivianos»). Se ofrecen recortes de «bs» sacados de «abstracto» y «subsuelo»; Whisper no reconoce grupos sin vocal. QA: RECHAZO. Whisper small: «Subtítulos por la comunidad de Amara.org» · medium: «¡SUSCRÍBETE!». Duración 0.39 s. Recorte hecho desde el crudo de la palabra portadora; queda solo el grupo consonántico."
+    },
+    "26_sil_st_tA_s42.mp3": {
+      "grupo": "26 · st",
+      "etiqueta": "toma A · grafía «Sst.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "st",
+      "uso": "Sílaba «st» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Sst. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «S-Ten» · medium: «Ssst!». Duración 1.23 s."
+    },
+    "26_sil_st_tB_s7.mp3": {
+      "grupo": "26 · st",
+      "etiqueta": "toma B · grafía «Ssst.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "st",
+      "uso": "Sílaba «st» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Ssst. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡Shhhht!» · medium: «Shhhht!». Duración 1.10 s."
+    },
+    "27_sil_tla_tA_s42.mp3": {
+      "grupo": "27 · tla",
+      "etiqueta": "toma A · grafía «Tla.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "tla",
+      "uso": "Sílaba «tla» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Tla. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Tla» · medium: «TLA». Duración 0.68 s."
+    },
+    "27_sil_tla_tB_s7.mp3": {
+      "grupo": "27 · tla",
+      "etiqueta": "toma B · grafía «Tla.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "tla",
+      "uso": "Sílaba «tla» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Tla. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡Cla!» · medium: «TLA». Duración 0.73 s."
+    },
+    "28_sil_tle_tA_s42.mp3": {
+      "grupo": "28 · tle",
+      "etiqueta": "toma A · grafía «Tle.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "tle",
+      "uso": "Sílaba «tle» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Tle. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Tle» · medium: «TLE». Duración 0.68 s."
+    },
+    "28_sil_tle_tB_s7.mp3": {
+      "grupo": "28 · tle",
+      "etiqueta": "toma B · grafía «Tle.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "tle",
+      "uso": "Sílaba «tle» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Tle. [long pause] Fin.",
+      "notas": "QA: RECHAZO. Whisper small: «¡Clea!» · medium: «CLE». Duración 0.71 s."
+    },
+    "29_sil_tli_tA_s42.mp3": {
+      "grupo": "29 · tli",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Tli.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "tli",
+      "uso": "Sílaba «tli» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Tli. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «clí»/«Glee»; puede ser «tli» o que la tl suene a cl. QA: RECHAZO. Whisper small: «Gli» · medium: «clí». Duración 0.68 s."
+    },
+    "29_sil_tli_tB_s7.mp3": {
+      "grupo": "29 · tli",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Tli.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "tli",
+      "uso": "Sílaba «tli» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Tli. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «clí»/«Glee»; puede ser «tli» o que la tl suene a cl. QA: RECHAZO. Whisper small: «Dli» · medium: «Glee». Duración 0.76 s."
+    },
+    "30_sil_tlo_tA_s42.mp3": {
+      "grupo": "30 · tlo",
+      "etiqueta": "toma A · grafía «Tlo.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "tlo",
+      "uso": "Sílaba «tlo» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Tlo. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «tló» · medium: «TLO». Duración 0.71 s."
+    },
+    "30_sil_tlo_tB_s7.mp3": {
+      "grupo": "30 · tlo",
+      "etiqueta": "toma B · grafía «Tlo.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "tlo",
+      "uso": "Sílaba «tlo» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Tlo. [long pause] Fin.",
+      "notas": "QA: RECHAZO. Whisper small: «...clo.» · medium: «clor». Duración 0.78 s."
+    },
+    "31_sil_tlu_tA_s42.mp3": {
+      "grupo": "31 · tlu",
+      "etiqueta": "toma A · grafía «Tlu.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "tlu",
+      "uso": "Sílaba «tlu» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Tlu. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡Tlu!» · medium: «Tlu». Duración 0.65 s."
+    },
+    "31_sil_tlu_tB_s7.mp3": {
+      "grupo": "31 · tlu",
+      "etiqueta": "toma B · grafía «Tlu.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "tlu",
+      "uso": "Sílaba «tlu» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Tlu. [long pause] Fin.",
+      "notas": "QA: RECHAZO. Whisper small: «Te loo» · medium: «de lujo». Duración 0.68 s."
+    },
+    "32_sil_bab_tA_s42.mp3": {
+      "grupo": "32 · bab",
+      "etiqueta": "toma A · grafía «Bab.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "bab",
+      "uso": "Sílaba «bab» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Bab. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «BAB» · medium: «BAB». Duración 0.86 s."
+    },
+    "32_sil_bab_tB_s7.mp3": {
+      "grupo": "32 · bab",
+      "etiqueta": "toma B · grafía «Bab.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "bab",
+      "uso": "Sílaba «bab» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Bab. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «BAB» · medium: «BAB». Duración 0.97 s."
+    },
+    "33_sil_bon_tB_s7.mp3": {
+      "grupo": "33 · bon",
+      "etiqueta": "toma A · grafía «Bon.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "bon",
+      "uso": "Sílaba «bon» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Bon. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡Bon!» · medium: «¡BON!». Duración 1.02 s."
+    },
+    "33_sil_bon_tA_s42.mp3": {
+      "grupo": "33 · bon",
+      "etiqueta": "toma B · grafía «Bon.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "bon",
+      "uso": "Sílaba «bon» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Bon. [long pause] Fin.",
+      "notas": "QA: RECHAZO. Whisper small: «¡Bum!» · medium: «¡BOM!». Duración 0.71 s."
+    },
+    "34_sil_bot_tA_s42.mp3": {
+      "grupo": "34 · bot",
+      "etiqueta": "toma A · grafía «Bot.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "bot",
+      "uso": "Sílaba «bot» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Bot. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡Bot!» · medium: «¡Bot!». Duración 0.84 s."
+    },
+    "34_sil_bot_tB_s7.mp3": {
+      "grupo": "34 · bot",
+      "etiqueta": "toma B · grafía «Bot.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "bot",
+      "uso": "Sílaba «bot» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Bot. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡Bot!» · medium: «bot». Duración 0.86 s."
+    },
+    "35_sil_bum_tA_s42.mp3": {
+      "grupo": "35 · bum",
+      "etiqueta": "toma A · grafía «Bum.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "bum",
+      "uso": "Sílaba «bum» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Bum. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡Bum!» · medium: «¡Bum!». Duración 0.78 s."
+    },
+    "35_sil_bum_tB_s7.mp3": {
+      "grupo": "35 · bum",
+      "etiqueta": "toma B · grafía «Bum.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "bum",
+      "uso": "Sílaba «bum» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Bum. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡Bum!» · medium: «¡Bum!». Duración 0.89 s."
+    },
+    "36_sil_cap_rC_s1234.mp3": {
+      "grupo": "36 · cap",
+      "etiqueta": "toma A · reintento: grafía «Cáp.» y «Decimos la sílaba...», semilla 1234 · QA OK",
+      "texto": "cap",
+      "uso": "Sílaba «cap» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos la sílaba... [long pause] Cáp. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Gap» · medium: «cap». Duración 0.73 s. Las tomas iniciales leían la abreviatura («capítulo») y no se incluyen."
+    },
+    "36_sil_cap_rD_s2026.mp3": {
+      "grupo": "36 · cap",
+      "etiqueta": "toma B · reintento: grafía «Kapp.», voz sonriente, semilla 2026 · QA OK",
+      "texto": "cap",
+      "uso": "Sílaba «cap» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio, es una sílaba... [long pause] Kapp. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «cup» · medium: «cap». Duración 0.78 s. Las tomas iniciales leían la abreviatura («capítulo») y no se incluyen."
+    },
+    "37_sil_cob_tA_s42.mp3": {
+      "grupo": "37 · cob",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Cob.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "cob",
+      "uso": "Sílaba «cob» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Cob. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «cop»/«COOP» (b final ensordecida); una sola sílaba, sin sonidos de más. QA: RECHAZO. Whisper small: «Cop» · medium: «cop». Duración 0.68 s."
+    },
+    "37_sil_cob_tB_s7.mp3": {
+      "grupo": "37 · cob",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Cob.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "cob",
+      "uso": "Sílaba «cob» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Cob. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «cop»/«COOP» (b final ensordecida); una sola sílaba, sin sonidos de más. QA: RECHAZO. Whisper small: «Cop.» · medium: «COOP». Duración 0.76 s."
+    },
+    "38_sil_cons_tA_s42.mp3": {
+      "grupo": "38 · cons",
+      "etiqueta": "toma A · grafía «Cons.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "cons",
+      "uso": "Sílaba «cons» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Cons. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¿Conz?» · medium: «cons». Duración 0.89 s."
+    },
+    "38_sil_cons_tB_s7.mp3": {
+      "grupo": "38 · cons",
+      "etiqueta": "toma B · grafía «Cons.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "cons",
+      "uso": "Sílaba «cons» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Cons. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «cons» · medium: «Coins». Duración 0.99 s."
+    },
+    "39_sil_cop_tA_s42.mp3": {
+      "grupo": "39 · cop",
+      "etiqueta": "toma A · grafía «Cop.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "cop",
+      "uso": "Sílaba «cop» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Cop. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Cop» · medium: «cop». Duración 0.63 s."
+    },
+    "39_sil_cop_tB_s7.mp3": {
+      "grupo": "39 · cop",
+      "etiqueta": "toma B · grafía «Cop.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "cop",
+      "uso": "Sílaba «cop» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Cop. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «cop» · medium: «cop». Duración 0.78 s."
+    },
+    "40_sil_crip_tA_s42.mp3": {
+      "grupo": "40 · crip",
+      "etiqueta": "toma A · grafía «Crip.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "crip",
+      "uso": "Sílaba «crip» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Crip. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Crip» · medium: «CRIP». Duración 0.71 s."
+    },
+    "40_sil_crip_tB_s7.mp3": {
+      "grupo": "40 · crip",
+      "etiqueta": "toma B · grafía «Crip.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "crip",
+      "uso": "Sílaba «crip» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Crip. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Crip» · medium: «CRIP». Duración 0.91 s."
+    },
+    "41_sil_dap_tA_s42.mp3": {
+      "grupo": "41 · dap",
+      "etiqueta": "toma A · grafía «Dap.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "dap",
+      "uso": "Sílaba «dap» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Dap. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «DAP» · medium: «Dap». Duración 0.84 s."
+    },
+    "41_sil_dap_tB_s7.mp3": {
+      "grupo": "41 · dap",
+      "etiqueta": "toma B · grafía «Dap.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "dap",
+      "uso": "Sílaba «dap» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Dap. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «DAP» · medium: «DAP». Duración 0.94 s."
+    },
+    "42_sil_dig_tA_s42.mp3": {
+      "grupo": "42 · dig",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Dig.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "dig",
+      "uso": "Sílaba «dig» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Dig. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «Dic»/«Dick»; la g final puede sonar como k. QA: RECHAZO. Whisper small: «¡Dic!» · medium: «¡Veig!». Duración 0.84 s."
+    },
+    "42_sil_dig_tB_s7.mp3": {
+      "grupo": "42 · dig",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Dig.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "dig",
+      "uso": "Sílaba «dig» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Dig. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «Dic»/«Dick»; la g final puede sonar como k. QA: RECHAZO. Whisper small: «¡Dic!» · medium: «Dick». Duración 0.86 s."
+    },
+    "43_sil_dop_tA_s42.mp3": {
+      "grupo": "43 · dop",
+      "etiqueta": "toma A · grafía «Dop.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "dop",
+      "uso": "Sílaba «dop» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Dop. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «DOP» · medium: «DOP». Duración 0.84 s."
+    },
+    "43_sil_dop_tB_s7.mp3": {
+      "grupo": "43 · dop",
+      "etiqueta": "toma B · grafía «Dop.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA REVISAR",
+      "texto": "dop",
+      "uso": "Sílaba «dop» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Dop. [long pause] Fin.",
+      "notas": "QA: REVISAR. Whisper small: «DOP» · medium: «DOPE». Duración 0.86 s."
+    },
+    "44_sil_fut_tA_s42.mp3": {
+      "grupo": "44 · fut",
+      "etiqueta": "toma A · grafía «Fut.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "fut",
+      "uso": "Sílaba «fut» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Fut. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «FUT» · medium: «FUT». Duración 0.91 s."
+    },
+    "44_sil_fut_tB_s7.mp3": {
+      "grupo": "44 · fut",
+      "etiqueta": "toma B · grafía «Fut.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "fut",
+      "uso": "Sílaba «fut» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Fut. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «FUT» · medium: «FUT». Duración 1.07 s."
+    },
+    "45_sil_gim_tA_s42.mp3": {
+      "grupo": "45 · gim",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Jimm.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA REVISAR",
+      "texto": "gim",
+      "uso": "Sílaba «gim» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Jimm. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. La mejor toma: small oye «Jim» (correcto) y medium «gym»; la otra toma suena a «Sin»/«Xim». QA: REVISAR. Whisper small: «Jim» · medium: «gym». Duración 0.91 s."
+    },
+    "45_sil_gim_tB_s7.mp3": {
+      "grupo": "45 · gim",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Jímm.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "gim",
+      "uso": "Sílaba «gim» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Jímm. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. La mejor toma: small oye «Jim» (correcto) y medium «gym»; la otra toma suena a «Sin»/«Xim». QA: RECHAZO. Whisper small: «¡Sin!» · medium: «¡Xim!». Duración 1.10 s."
+    },
+    "46_sil_gip_tA_s42.mp3": {
+      "grupo": "46 · gip",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Jipp.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "gip",
+      "uso": "Sílaba «gip» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Jipp. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper oye «Dip»/«Hip» en todas las tomas, también en el reintento; la g de «gi» podría no sonar como j. QA: RECHAZO. Whisper small: «¡Dip!» · medium: «¡DIP!». Duración 0.78 s."
+    },
+    "46_sil_gip_tB_s7.mp3": {
+      "grupo": "46 · gip",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Jípp.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "gip",
+      "uso": "Sílaba «gip» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Jípp. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper oye «Dip»/«Hip» en todas las tomas, también en el reintento; la g de «gi» podría no sonar como j. QA: RECHAZO. Whisper small: «Hip» · medium: «hip». Duración 0.94 s."
+    },
+    "46_sil_gip_rC_s1234.mp3": {
+      "grupo": "46 · gip",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma C · reintento: grafía «Jip.» y «Decimos la sílaba...», semilla 1234 · QA RECHAZO",
+      "texto": "gip",
+      "uso": "Sílaba «gip» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos la sílaba... [long pause] Jip. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper oye «Dip»/«Hip» en todas las tomas, también en el reintento; la g de «gi» podría no sonar como j. QA: RECHAZO. Whisper small: «Hip» · medium: «Hip». Duración 0.94 s."
+    },
+    "47_sil_ist_tA_s42.mp3": {
+      "grupo": "47 · ist",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Ist.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA REVISAR",
+      "texto": "ist",
+      "uso": "Sílaba «ist» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Ist. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Small oye «IST»; medium oye «es». QA: REVISAR. Whisper small: «IST» · medium: «es». Duración 0.84 s."
+    },
+    "47_sil_ist_tB_s7.mp3": {
+      "grupo": "47 · ist",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Ist.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "ist",
+      "uso": "Sílaba «ist» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Ist. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Small oye «IST»; medium oye «es». QA: RECHAZO. Whisper small: «EST» · medium: «es». Duración 0.97 s."
+    },
+    "48_sil_lap_tA_s42.mp3": {
+      "grupo": "48 · lap",
+      "etiqueta": "toma A · grafía «Lap.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "lap",
+      "uso": "Sílaba «lap» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Lap. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «LAP» · medium: «lap». Duración 0.84 s."
+    },
+    "48_sil_lap_tB_s7.mp3": {
+      "grupo": "48 · lap",
+      "etiqueta": "toma B · grafía «Lap.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "lap",
+      "uso": "Sílaba «lap» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Lap. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «LAP» · medium: «lap». Duración 1.02 s."
+    },
+    "49_sil_leb_tA_s42.mp3": {
+      "grupo": "49 · leb",
+      "etiqueta": "toma A · grafía «Leb.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "leb",
+      "uso": "Sílaba «leb» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Leb. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «lip» · medium: «LEB». Duración 0.86 s."
+    },
+    "49_sil_leb_tB_s7.mp3": {
+      "grupo": "49 · leb",
+      "etiqueta": "toma B · grafía «Leb.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "leb",
+      "uso": "Sílaba «leb» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Leb. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Lebe» · medium: «LEB». Duración 1.07 s."
+    },
+    "50_sil_lip_tA_s42.mp3": {
+      "grupo": "50 · lip",
+      "etiqueta": "toma A · grafía «Lip.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "lip",
+      "uso": "Sílaba «lip» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Lip. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «lip» · medium: «Lip». Duración 0.81 s."
+    },
+    "50_sil_lip_tB_s7.mp3": {
+      "grupo": "50 · lip",
+      "etiqueta": "toma B · grafía «Lip.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "lip",
+      "uso": "Sílaba «lip» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Lip. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «lip» · medium: «Lip». Duración 0.91 s."
+    },
+    "51_sil_loj_tA_s42.mp3": {
+      "grupo": "51 · loj",
+      "etiqueta": "toma A · grafía «Loj.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "loj",
+      "uso": "Sílaba «loj» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Loj. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «LOKH» · medium: «LOJ». Duración 0.86 s."
+    },
+    "51_sil_loj_tB_s7.mp3": {
+      "grupo": "51 · loj",
+      "etiqueta": "toma B · grafía «Loj.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA REVISAR",
+      "texto": "loj",
+      "uso": "Sílaba «loj» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Loj. [long pause] Fin.",
+      "notas": "QA: REVISAR. Whisper small: «¡LOJ!» · medium: «¡Loch!». Duración 1.07 s."
+    },
+    "52_sil_lud_tB_s7.mp3": {
+      "grupo": "52 · lud",
+      "etiqueta": "toma A · grafía «Lud.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "lud",
+      "uso": "Sílaba «lud» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Lud. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «LUD» · medium: «LUD». Duración 0.94 s."
+    },
+    "52_sil_lud_tA_s42.mp3": {
+      "grupo": "52 · lud",
+      "etiqueta": "toma B · grafía «Lud.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "lud",
+      "uso": "Sílaba «lud» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Lud. [long pause] Fin.",
+      "notas": "QA: RECHAZO. Whisper small: «¡Lot!» · medium: «LUT». Duración 0.81 s."
+    },
+    "53_sil_mag_tA_s42.mp3": {
+      "grupo": "53 · mag",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Mag.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "mag",
+      "uso": "Sílaba «mag» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Mag. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «Mac» en las dos tomas; la g final puede sonar como k. QA: RECHAZO. Whisper small: «Mac» · medium: «Mac». Duración 0.89 s."
+    },
+    "53_sil_mag_tB_s7.mp3": {
+      "grupo": "53 · mag",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Mag.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "mag",
+      "uso": "Sílaba «mag» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Mag. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «Mac» en las dos tomas; la g final puede sonar como k. QA: RECHAZO. Whisper small: «Mac» · medium: «Mac». Duración 0.97 s."
+    },
+    "54_sil_mons_tA_s42.mp3": {
+      "grupo": "54 · mons",
+      "etiqueta": "toma A · grafía «Mons.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "mons",
+      "uso": "Sílaba «mons» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Mons. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Mons» · medium: «Mons». Duración 0.94 s."
+    },
+    "54_sil_mons_tB_s7.mp3": {
+      "grupo": "54 · mons",
+      "etiqueta": "toma B · grafía «Mons.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "mons",
+      "uso": "Sílaba «mons» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Mons. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Monts» · medium: «months». Duración 1.23 s."
+    },
+    "55_sil_mut_tA_s42.mp3": {
+      "grupo": "55 · mut",
+      "etiqueta": "toma A · grafía «Mut.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "mut",
+      "uso": "Sílaba «mut» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Mut. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡Mut!» · medium: «MUT». Duración 0.76 s."
+    },
+    "55_sil_mut_tB_s7.mp3": {
+      "grupo": "55 · mut",
+      "etiqueta": "toma B · grafía «Mut.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "mut",
+      "uso": "Sílaba «mut» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Mut. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡Mut!» · medium: «MUT». Duración 0.86 s."
+    },
+    "56_sil_nep_tA_s42.mp3": {
+      "grupo": "56 · nep",
+      "etiqueta": "toma A · grafía «Nep.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "nep",
+      "uso": "Sílaba «nep» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Nep. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Nip» · medium: «NEP». Duración 0.78 s."
+    },
+    "56_sil_nep_tB_s7.mp3": {
+      "grupo": "56 · nep",
+      "etiqueta": "toma B · grafía «Nep.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA REVISAR",
+      "texto": "nep",
+      "uso": "Sílaba «nep» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Nep. [long pause] Fin.",
+      "notas": "QA: REVISAR. Whisper small: «¡Nep!» · medium: «Nip». Duración 0.99 s."
+    },
+    "57_sil_ner_tB_s7.mp3": {
+      "grupo": "57 · ner",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Ner.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA REVISAR",
+      "texto": "ner",
+      "uso": "Sílaba «ner» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Ner. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper oye «Nee»/«NIV»; la r final puede ser débil. QA: REVISAR. Whisper small: «NERR» · medium: «NIV». Duración 1.02 s."
+    },
+    "57_sil_ner_tA_s42.mp3": {
+      "grupo": "57 · ner",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Ner.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "ner",
+      "uso": "Sílaba «ner» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Ner. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper oye «Nee»/«NIV»; la r final puede ser débil. QA: RECHAZO. Whisper small: «¡Nee!» · medium: «¿Nee?». Duración 0.89 s."
+    },
+    "58_sil_net_tA_s42.mp3": {
+      "grupo": "58 · net",
+      "etiqueta": "toma A · grafía «Net.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "net",
+      "uso": "Sílaba «net» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Net. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «net» · medium: «net». Duración 0.89 s."
+    },
+    "58_sil_net_tB_s7.mp3": {
+      "grupo": "58 · net",
+      "etiqueta": "toma B · grafía «Net.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "net",
+      "uso": "Sílaba «net» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Net. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «net» · medium: «net». Duración 0.97 s."
+    },
+    "59_sil_nig_tA_s42.mp3": {
+      "grupo": "59 · nig",
+      "etiqueta": "toma A · grafía «Nig.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "nig",
+      "uso": "Sílaba «nig» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Nig. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «NIG» · medium: «NIG». Duración 0.86 s."
+    },
+    "59_sil_nig_tB_s7.mp3": {
+      "grupo": "59 · nig",
+      "etiqueta": "toma B · grafía «Nig.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "nig",
+      "uso": "Sílaba «nig» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Nig. [long pause] Fin.",
+      "notas": "QA: RECHAZO. Whisper small: «¡Mig!» · medium: «MIG». Duración 0.97 s."
+    },
+    "60_sil_obs_cA_obstaculo.mp3": {
+      "grupo": "60 · obs",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · recorte de «obs» dentro de «obstáculo» (portadora), semilla 42 · QA RECHAZO",
+      "texto": "obs",
+      "uso": "Sílaba «obs» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Decimos la palabra... [long pause] Obstáculo. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. «obs» suelto se leía «ops» u «observación». Se ofrecen recortes de «obs» sacados de «obstáculo»; Whisper escribe «Ops». QA: RECHAZO. Whisper small: «¡Ops!» · medium: «¡Ops!». Duración 0.52 s. Recorte hecho desde el crudo de la palabra portadora; queda solo el grupo consonántico."
+    },
+    "60_sil_obs_cB_obstaculo.mp3": {
+      "grupo": "60 · obs",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · recorte de «obs» dentro de «obstáculo» (portadora), semilla 7 · QA RECHAZO",
+      "texto": "obs",
+      "uso": "Sílaba «obs» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Decimos la palabra... [long pause] Obstáculo. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. «obs» suelto se leía «ops» u «observación». Se ofrecen recortes de «obs» sacados de «obstáculo»; Whisper escribe «Ops». QA: RECHAZO. Whisper small: «¡Ops!» · medium: «Ops!». Duración 0.52 s. Recorte hecho desde el crudo de la palabra portadora; queda solo el grupo consonántico."
+    },
+    "61_sil_ped_rC_s1234.mp3": {
+      "grupo": "61 · ped",
+      "etiqueta": "toma A · reintento: grafía «Pedd.» y «Decimos la sílaba...», semilla 1234 · QA OK",
+      "texto": "ped",
+      "uso": "Sílaba «ped» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos la sílaba... [long pause] Pedd. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡Bed!» · medium: «¡PED!». Duración 0.81 s. Las tomas iniciales fueron rechazadas por Whisper («Beb»)."
+    },
+    "62_sil_pig_tA_s42.mp3": {
+      "grupo": "62 · pig",
+      "etiqueta": "toma A · grafía «Pig.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "pig",
+      "uso": "Sílaba «pig» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Pig. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «pig» · medium: «pig». Duración 0.81 s."
+    },
+    "62_sil_pig_tB_s7.mp3": {
+      "grupo": "62 · pig",
+      "etiqueta": "toma B · grafía «Pig.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "pig",
+      "uso": "Sílaba «pig» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Pig. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «PIG» · medium: «pig». Duración 0.91 s."
+    },
+    "63_sil_quiar_tB_s7.mp3": {
+      "grupo": "63 · quiar",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Quiar.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA REVISAR",
+      "texto": "quiar",
+      "uso": "Sílaba «quiar» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Quiar. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper oye «Quiere»/«Quiet»; puede faltar la r final. QA: REVISAR. Whisper small: «¡Quier!» · medium: «¡Quiere!». Duración 0.89 s."
+    },
+    "63_sil_quiar_tA_s42.mp3": {
+      "grupo": "63 · quiar",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Quiar.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "quiar",
+      "uso": "Sílaba «quiar» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Quiar. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper oye «Quiere»/«Quiet»; puede faltar la r final. QA: RECHAZO. Whisper small: «¡Quiet!» · medium: «¡Quiere!». Duración 0.73 s."
+    },
+    "64_sil_quio_tB_s7.mp3": {
+      "grupo": "64 · quio",
+      "etiqueta": "toma A · grafía «Quio.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "quio",
+      "uso": "Sílaba «quio» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Quio. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Kiyo» · medium: «¡Ki-O!». Duración 0.76 s."
+    },
+    "64_sil_quio_tA_s42.mp3": {
+      "grupo": "64 · quio",
+      "etiqueta": "toma B · grafía «Quio.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA REVISAR",
+      "texto": "quio",
+      "uso": "Sílaba «quio» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Quio. [long pause] Fin.",
+      "notas": "QA: REVISAR. Whisper small: «¿Quió?» · medium: «¡Que o!». Duración 0.68 s."
+    },
+    "65_sil_rar_tA_s42.mp3": {
+      "grupo": "65 · rar",
+      "etiqueta": "toma A · grafía «Rar.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "rar",
+      "uso": "Sílaba «rar» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Rar. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «RAS» · medium: «¡RAR!». Duración 0.89 s."
+    },
+    "65_sil_rar_tB_s7.mp3": {
+      "grupo": "65 · rar",
+      "etiqueta": "toma B · grafía «Rar.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "rar",
+      "uso": "Sílaba «rar» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Rar. [long pause] Fin.",
+      "notas": "QA: RECHAZO. Whisper small: «¡Rash!» · medium: «¡Raj!». Duración 1.02 s."
+    },
+    "66_sil_rep_tA_s42.mp3": {
+      "grupo": "66 · rep",
+      "etiqueta": "toma A · grafía «Rep.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "rep",
+      "uso": "Sílaba «rep» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Rep. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Rep» · medium: «¡REP!». Duración 0.63 s."
+    },
+    "66_sil_rep_tB_s7.mp3": {
+      "grupo": "66 · rep",
+      "etiqueta": "toma B · grafía «Rep.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "rep",
+      "uso": "Sílaba «rep» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Rep. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Rep» · medium: «Rep». Duración 0.68 s."
+    },
+    "67_sil_rup_tB_s7.mp3": {
+      "grupo": "67 · rup",
+      "etiqueta": "toma A · grafía «Rup.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "rup",
+      "uso": "Sílaba «rup» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Rup. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «RUP» · medium: «RUP». Duración 0.89 s."
+    },
+    "67_sil_rup_tA_s42.mp3": {
+      "grupo": "67 · rup",
+      "etiqueta": "toma B · grafía «Rup.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA REVISAR",
+      "texto": "rup",
+      "uso": "Sílaba «rup» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Rup. [long pause] Fin.",
+      "notas": "QA: REVISAR. Whisper small: «RUP» · medium: «RUPE». Duración 0.81 s."
+    },
+    "68_sil_sep_tA_s42.mp3": {
+      "grupo": "68 · sep",
+      "etiqueta": "toma A · grafía «Sep.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "sep",
+      "uso": "Sílaba «sep» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Sep. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «SEP» · medium: «CEP». Duración 0.86 s."
+    },
+    "68_sil_sep_tB_s7.mp3": {
+      "grupo": "68 · sep",
+      "etiqueta": "toma B · grafía «Sep.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "sep",
+      "uso": "Sílaba «sep» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Sep. [long pause] Fin.",
+      "notas": "QA: RECHAZO. Whisper small: «» · medium: «Sip.». Duración 0.97 s."
+    },
+    "69_sil_sig_tA_s42.mp3": {
+      "grupo": "69 · sig",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Sig.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "sig",
+      "uso": "Sílaba «sig» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Sig. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «Seek»/«SIC»; la g final puede sonar como k. QA: RECHAZO. Whisper small: «¡Seek!» · medium: «SIC». Duración 0.81 s."
+    },
+    "69_sil_sig_tB_s7.mp3": {
+      "grupo": "69 · sig",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Sig.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "sig",
+      "uso": "Sílaba «sig» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Sig. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «Seek»/«SIC»; la g final puede sonar como k. QA: RECHAZO. Whisper small: «¡Seek!» · medium: «Seek». Duración 0.84 s."
+    },
+    "70_sil_sub_tA_s42.mp3": {
+      "grupo": "70 · sub",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Sub.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "sub",
+      "uso": "Sílaba «sub» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Sub. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «Sup»/«Soap»; la b final puede sonar como p. QA: RECHAZO. Whisper small: «¡Sup!» · medium: «Soap». Duración 0.76 s."
+    },
+    "70_sil_sub_tB_s7.mp3": {
+      "grupo": "70 · sub",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Sub.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "sub",
+      "uso": "Sílaba «sub» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Sub. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «Sup»/«Soap»; la b final puede sonar como p. QA: RECHAZO. Whisper small: «¡Sup!» · medium: «SUP». Duración 0.84 s."
+    },
+    "71_sil_tad_tA_s42.mp3": {
+      "grupo": "71 · tad",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Tad.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "tad",
+      "uso": "Sílaba «tad» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Tad. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «That»/«DAD»; la d final puede sonar como t. QA: RECHAZO. Whisper small: «That» · medium: «That». Duración 0.73 s."
+    },
+    "71_sil_tad_tB_s7.mp3": {
+      "grupo": "71 · tad",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Tad.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "tad",
+      "uso": "Sílaba «tad» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Tad. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «That»/«DAD»; la d final puede sonar como t. QA: RECHAZO. Whisper small: «DAD» · medium: «DAD». Duración 0.91 s."
+    },
+    "72_sil_tat_tA_s42.mp3": {
+      "grupo": "72 · tat",
+      "etiqueta": "toma A · grafía «Tat.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "tat",
+      "uso": "Sílaba «tat» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Tat. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡That!» · medium: «That». Duración 0.76 s."
+    },
+    "72_sil_tat_tB_s7.mp3": {
+      "grupo": "72 · tat",
+      "etiqueta": "toma B · grafía «Tat.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "tat",
+      "uso": "Sílaba «tat» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Tat. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «That» · medium: «That». Duración 0.84 s."
+    },
+    "73_sil_ted_tB_s7.mp3": {
+      "grupo": "73 · ted",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Ted.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA REVISAR",
+      "texto": "ted",
+      "uso": "Sílaba «ted» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Ted. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «Dead»; la mejor toma es REVISAR (small «TED»). QA: REVISAR. Whisper small: «¡TED!» · medium: «Dead». Duración 0.86 s."
+    },
+    "73_sil_ted_tA_s42.mp3": {
+      "grupo": "73 · ted",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Ted.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "ted",
+      "uso": "Sílaba «ted» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Ted. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «Dead»; la mejor toma es REVISAR (small «TED»). QA: RECHAZO. Whisper small: «DEAD» · medium: «Dead». Duración 0.71 s."
+    },
+    "74_sil_tlan_tA_s42.mp3": {
+      "grupo": "74 · tlan",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Tlan.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "tlan",
+      "uso": "Sílaba «tlan» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Tlan. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «clan»/«plan»/«glan»; puede ser «tlan» o que la tl suene a cl. QA: RECHAZO. Whisper small: «glan» · medium: «clan». Duración 0.78 s."
+    },
+    "74_sil_tlan_tB_s7.mp3": {
+      "grupo": "74 · tlan",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Tlan.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "tlan",
+      "uso": "Sílaba «tlan» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Tlan. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «clan»/«plan»/«glan»; puede ser «tlan» o que la tl suene a cl. QA: RECHAZO. Whisper small: «glan» · medium: «plan». Duración 0.89 s."
+    },
+    "75_sil_tlas_tA_s42.mp3": {
+      "grupo": "75 · tlas",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Tlas.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "tlas",
+      "uso": "Sílaba «tlas» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Tlas. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «clas»/«CLASS»; puede ser «tlas» o que la tl suene a cl. QA: RECHAZO. Whisper small: «¡Class!» · medium: «clas». Duración 0.86 s."
+    },
+    "75_sil_tlas_tB_s7.mp3": {
+      "grupo": "75 · tlas",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Tlas.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "tlas",
+      "uso": "Sílaba «tlas» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Tlas. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «clas»/«CLASS»; puede ser «tlas» o que la tl suene a cl. QA: RECHAZO. Whisper small: «¡Glas!» · medium: «CLASS». Duración 0.97 s."
+    },
+    "76_sil_tlon_tA_s42.mp3": {
+      "grupo": "76 · tlon",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Tlon.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "tlon",
+      "uso": "Sílaba «tlon» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Tlon. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «clon»/«glón»; puede ser «tlon» o que la tl suene a cl. QA: RECHAZO. Whisper small: «glón» · medium: «clon». Duración 0.78 s."
+    },
+    "76_sil_tlon_tB_s7.mp3": {
+      "grupo": "76 · tlon",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Tlon.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "tlon",
+      "uso": "Sílaba «tlon» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Tlon. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «clon»/«glón»; puede ser «tlon» o que la tl suene a cl. QA: RECHAZO. Whisper small: «glón» · medium: «clon». Duración 0.89 s."
+    },
+    "77_sil_top_tA_s42.mp3": {
+      "grupo": "77 · top",
+      "etiqueta": "toma A · grafía «Top.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "top",
+      "uso": "Sílaba «top» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Top. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Top» · medium: «¡Top!». Duración 0.68 s."
+    },
+    "77_sil_top_tB_s7.mp3": {
+      "grupo": "77 · top",
+      "etiqueta": "toma B · grafía «Top.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "top",
+      "uso": "Sílaba «top» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Top. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «Top» · medium: «Top!». Duración 0.71 s."
+    },
+    "78_sil_trans_tA_s42.mp3": {
+      "grupo": "78 · trans",
+      "etiqueta": "toma A · grafía «Trans.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "trans",
+      "uso": "Sílaba «trans» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Trans. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «trans» · medium: «Trans». Duración 0.89 s."
+    },
+    "78_sil_trans_tB_s7.mp3": {
+      "grupo": "78 · trans",
+      "etiqueta": "toma B · grafía «Trans.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "trans",
+      "uso": "Sílaba «trans» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Trans. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «trans» · medium: «Trans». Duración 0.97 s."
+    },
+    "79_sil_trip_tA_s42.mp3": {
+      "grupo": "79 · trip",
+      "etiqueta": "toma A · grafía «Trip.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "trip",
+      "uso": "Sílaba «trip» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Trip. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «¡TRIP!» · medium: «TRIP». Duración 0.73 s."
+    },
+    "79_sil_trip_tB_s7.mp3": {
+      "grupo": "79 · trip",
+      "etiqueta": "toma B · grafía «Trip.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "trip",
+      "uso": "Sílaba «trip» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Trip. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «TRIP» · medium: «TRIP». Duración 0.81 s."
+    },
+    "80_sil_truir_tA_s42.mp3": {
+      "grupo": "80 · truir",
+      "etiqueta": "toma A · grafía «Truir.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "truir",
+      "uso": "Sílaba «truir» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Truir. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «truí» · medium: «¡Truí!». Duración 0.86 s."
+    },
+    "80_sil_truir_tB_s7.mp3": {
+      "grupo": "80 · truir",
+      "etiqueta": "toma B · grafía «Truir.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA REVISAR",
+      "texto": "truir",
+      "uso": "Sílaba «truir» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Truir. [long pause] Fin.",
+      "notas": "QA: REVISAR. Whisper small: «truí» · medium: «Trujif». Duración 1.02 s."
+    },
+    "81_sil_truo_tA_s42.mp3": {
+      "grupo": "81 · truo",
+      "etiqueta": "toma A · grafía «Truo.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA OK",
+      "texto": "truo",
+      "uso": "Sílaba «truo» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Truo. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «truó» · medium: «¡Truo!». Duración 0.76 s."
+    },
+    "81_sil_truo_tB_s7.mp3": {
+      "grupo": "81 · truo",
+      "etiqueta": "toma B · grafía «Truo.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA OK",
+      "texto": "truo",
+      "uso": "Sílaba «truo» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Truo. [long pause] Fin.",
+      "notas": "QA: OK. Whisper small: «DRO» · medium: «TRUO». Duración 0.84 s."
+    },
+    "82_sil_tud_tA_s42.mp3": {
+      "grupo": "82 · tud",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma A · grafía «Tud.», etiqueta base alegre, lenta y clara («Decimos...»), semilla 42 · QA RECHAZO",
+      "texto": "tud",
+      "uso": "Sílaba «tud» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos... [long pause] Tud. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «todo»/«Tut»; puede ser «tud» con d final suave o una vocal cambiada. QA: RECHAZO. Whisper small: «todo» · medium: «todo.». Duración 0.73 s."
+    },
+    "82_sil_tud_tB_s7.mp3": {
+      "grupo": "82 · tud",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma B · grafía «Tud.», voz cálida y sonriente, «Decimos despacio...», semilla 7 · QA RECHAZO",
+      "texto": "tud",
+      "uso": "Sílaba «tud» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Tud. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper escribe «todo»/«Tut»; puede ser «tud» con d final suave o una vocal cambiada. QA: RECHAZO. Whisper small: «¡Tut!» · medium: «¡TODO!». Duración 0.84 s."
+    }
+  }
+}
