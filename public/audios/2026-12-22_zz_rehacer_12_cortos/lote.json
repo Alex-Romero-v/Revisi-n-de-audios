@@ -1,0 +1,275 @@
+{
+  "titulo": "Rehacer 12 audios cortos (22 dic 2026)",
+  "fecha": "2026-12-22",
+  "descripcion": "Nuevas tomas de los 12 audios cortos que Alex marcó para rehacer en la ronda «82 audios cortos»: eb, up, ns, bs, st, crip, dig, gim, lip, obs, pig y rar. Las 70 tomas aprobadas no se tocaron. Cada ítem trae tomas nuevas con prompts distintos entre sí y distintos de los rechazados; misma voz (Susana Elizabeth es-MX) y mismo modelo, siempre alegre. En «ns», «bs» y «st» hay dos tomas con los sonidos separados por una pausa corta y una con los nombres de las letras; la etiqueta de cada toma lo dice. «crip», «lip», «pig» y «gim» buscan vocales y consonantes del español de México (tilde de apoyo, contexto en español o recorte de una palabra española). «gim» incluye además la toma B anterior con el volumen igualado al de las aprobadas. Todas las tomas están igualadas en sonoridad a las aprobadas. Las tarjetas marcadas «⚠ REVISAR CON ATENCIÓN» no quedaron verificadas del todo: Whisper suele confundir sílabas sueltas. Marca Bien o Mal, comenta y pulsa «Copiar Markdown». Todavía no se ha cambiado nada en la app.",
+  "predeterminado": {
+    "voz": "cAvMBIZ0VNTU8XdsUpEq",
+    "modelo": "eleven_v4"
+  },
+  "audios": {
+    "12_sil_eb_rC_s1234.mp3": {
+      "grupo": "12 · eb",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma C · grafía «Ebb.», etiqueta base alegre, lenta y clara, «Decimos la sílaba...», semilla 1234 · QA OK",
+      "texto": "eb",
+      "uso": "Sílaba «eb» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos la sílaba... [long pause] Ebb. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper small «eb» y medium «¡Eb!». La señal termina con un golpecito suave de la b (unos 25 dB bajo la vocal) tras una bajada; no hay corte brusco. Puede sonar parecida a las rechazadas. QA: OK. Duración 0.86 s."
+    },
+    "12_sil_eb_rD_s2026.mp3": {
+      "grupo": "12 · eb",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma D · grafía «Éb.» con tilde de apoyo, voz cálida y sonriente, «Decimos despacio, con cariño...», semilla 2026 · QA REVISAR",
+      "texto": "eb",
+      "uso": "Sílaba «eb» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio, con cariño... [long pause] Éb. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper small «eb»; medium «EVE». Final suave, sin corte. La b final se realiza como una cola sonora débil. QA: REVISAR. Duración 0.83 s."
+    },
+    "19_sil_up_rC_s1234.mp3": {
+      "grupo": "19 · up",
+      "etiqueta": "toma C · grafía «Úp.» con tilde, etiqueta base alegre, lenta y clara, «Decimos la sílaba...», semilla 1234 · QA OK",
+      "texto": "up",
+      "uso": "Sílaba «up» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos la sílaba... [long pause] Úp. [long pause] Fin.",
+      "notas": "Whisper medium «¡Up!» (small «¡Oop!»). La p final se oye como una pequeña explosión separada, parecida a la de las sílabas con p final aprobadas («ep», «ip»); final sin corte. QA: OK. Duración 0.65 s."
+    },
+    "19_sil_up_rD_s555.mp3": {
+      "grupo": "19 · up",
+      "etiqueta": "toma D · grafía «Uup.», voz cálida, alegre y amable, ritmo suave, «Escucha y repite...», semilla 555 · QA OK",
+      "texto": "up",
+      "uso": "Sílaba «up» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL.",
+      "prompt": "[warm, cheerful, kind teacher voice, gentle pace] Escucha y repite... [long pause] Uup. [long pause] Fin.",
+      "notas": "Whisper medium «¡Up!» (small «Oop»). Explosión final de la p suave; final sin corte. QA: OK. Duración 0.68 s."
+    },
+    "24_sil_ns_rC_s42.mp3": {
+      "grupo": "24 · ns",
+      "etiqueta": "toma C · SONIDOS SEPARADOS «nnn… sss» · grafía «Nnnn... Ssss.», etiqueta base alegre, lenta y clara, «Decimos despacio, separando los sonidos...», semilla 42 · QA RECHAZO",
+      "texto": "ns",
+      "uso": "Sílaba «ns» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL. Alex pidió los dos sonidos separados por una pausa corta; la etiqueta indica si la toma trae los sonidos separados o los nombres de las letras.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos despacio, separando los sonidos... [long pause] Nnnn... Ssss. [long pause] Fin.",
+      "notas": "La señal muestra la nnn (aprox. 1 s), una pausa de unos 0,25 s y la sss (aprox. 0,7 s). Whisper small «mmm ssssssss»; medium no transcribe sonidos aislados. Final de la s suave, sin corte. QA: RECHAZO. Duración 2.23 s."
+    },
+    "24_sil_ns_rD_s7.mp3": {
+      "grupo": "24 · ns",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma D · SONIDOS SEPARADOS «nnn… sss» · grafía «Nnnn, ssss.», voz cálida y sonriente, «Decimos despacio, un sonido y luego el otro...», semilla 7 · QA RECHAZO",
+      "texto": "ns",
+      "uso": "Sílaba «ns» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL. Alex pidió los dos sonidos separados por una pausa corta; la etiqueta indica si la toma trae los sonidos separados o los nombres de las letras.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio, un sonido y luego el otro... [long pause] Nnnn, ssss. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Señal: nnn, pausa corta y sss, final suave. Whisper small «¡Mmmm!» no recoge la s, aunque la s está en la señal (energía aguda sostenida). QA: RECHAZO. Duración 2.10 s."
+    },
+    "24_sil_ns_rE_s1234.mp3": {
+      "grupo": "24 · ns",
+      "etiqueta": "toma E · NOMBRES DE LAS LETRAS «ene, ese» · grafía «Ene, ese.», voz cálida, alegre y amable, ritmo suave, «Decimos los nombres de las letras...», semilla 1234 · QA OK",
+      "texto": "ns",
+      "uso": "Sílaba «ns» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL. Alex pidió los dos sonidos separados por una pausa corta; la etiqueta indica si la toma trae los sonidos separados o los nombres de las letras.",
+      "prompt": "[warm, cheerful, kind teacher voice, gentle pace] Decimos los nombres de las letras... [long pause] Ene, ese. [long pause] Fin.",
+      "notas": "Whisper small y medium «N. S.». Dos palabras separadas por pausa. QA: OK. Duración 1.71 s."
+    },
+    "25_sil_bs_rC_s42.mp3": {
+      "grupo": "25 · bs",
+      "etiqueta": "toma C · SONIDOS SEPARADOS «b… sss» · grafía «Bbb... Ssss.», etiqueta base alegre, lenta y clara, «Decimos despacio, separando los sonidos...», semilla 42 · recortada de nuevo para conservar la s · QA OK",
+      "texto": "bs",
+      "uso": "Sílaba «bs» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL. Alex pidió los dos sonidos separados por una pausa corta; la etiqueta indica si la toma trae los sonidos separados o los nombres de las letras.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos despacio, separando los sonidos... [long pause] Bbb... Ssss. [long pause] Fin.",
+      "notas": "El recorte automático había dejado solo la b; se recortó otra vez desde el crudo para incluir la s. Señal: b sonora (aprox. 0,6 s), pausa de unos 0,6 s y sss (aprox. 0,8 s). Whisper medium «B S». QA: OK. Duración 2.35 s."
+    },
+    "25_sil_bs_rD_s7.mp3": {
+      "grupo": "25 · bs",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma D · SONIDOS SEPARADOS «b… sss» · grafía «B, ssss.», voz cálida y sonriente, «Decimos despacio, un sonido y luego el otro...», semilla 7 · QA RECHAZO",
+      "texto": "bs",
+      "uso": "Sílaba «bs» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL. Alex pidió los dos sonidos separados por una pausa corta; la etiqueta indica si la toma trae los sonidos separados o los nombres de las letras.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio, un sonido y luego el otro... [long pause] B, ssss. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper «bus» / «¡Busss!»: la b parece llevar una vocal detrás («bu»/«be») antes de la pausa y la s. Señal: primer sonido, pausa y sss larga. QA: RECHAZO. Duración 1.76 s."
+    },
+    "25_sil_bs_rE_s1234.mp3": {
+      "grupo": "25 · bs",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma E · NOMBRES DE LAS LETRAS «be, ese» · grafía «Be, ese.», voz cálida, alegre y amable, ritmo suave, «Decimos los nombres de las letras...», semilla 1234 · QA RECHAZO",
+      "texto": "bs",
+      "uso": "Sílaba «bs» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL. Alex pidió los dos sonidos separados por una pausa corta; la etiqueta indica si la toma trae los sonidos separados o los nombres de las letras.",
+      "prompt": "[warm, cheerful, kind teacher voice, gentle pace] Decimos los nombres de las letras... [long pause] Be, ese. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper medium «B. Ese.», small no transcribe. Dos nombres separados por pausa. QA: RECHAZO. Duración 1.60 s."
+    },
+    "26_sil_st_rC_s42.mp3": {
+      "grupo": "26 · st",
+      "etiqueta": "toma C · SONIDOS SEPARADOS «sss… t» · grafía «Ssss... Te.», etiqueta base alegre, lenta y clara, «Decimos despacio, separando los sonidos...», semilla 42 · recortada de nuevo para conservar la t · QA REVISAR",
+      "texto": "st",
+      "uso": "Sílaba «st» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL. Alex pidió los dos sonidos separados por una pausa corta; la etiqueta indica si la toma trae los sonidos separados o los nombres de las letras.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos despacio, separando los sonidos... [long pause] Ssss... Te. [long pause] Fin.",
+      "notas": "El recorte automático había dejado solo la s; se recortó otra vez desde el crudo para incluir la t. Señal: sss (aprox. 0,85 s), pausa de unos 0,6 s y «te». Whisper medium «Ssss... T». QA: REVISAR. Duración 2.06 s."
+    },
+    "26_sil_st_rD_s7.mp3": {
+      "grupo": "26 · st",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma D · SONIDOS SEPARADOS «sss… t» · grafía «Ssss, t.», voz cálida y sonriente, «Decimos despacio, un sonido y luego el otro...», semilla 7 · QA REVISAR",
+      "texto": "st",
+      "uso": "Sílaba «st» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL. Alex pidió los dos sonidos separados por una pausa corta; la etiqueta indica si la toma trae los sonidos separados o los nombres de las letras.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio, un sonido y luego el otro... [long pause] Ssss, t. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Señal: sss larga, pausa y t breve. Whisper medium «Ssssssttt…»; el QA marca posible cola, pero el final decae suave y no hay otro sonido después. QA: REVISAR. Duración 1.93 s."
+    },
+    "26_sil_st_rE_s1234.mp3": {
+      "grupo": "26 · st",
+      "etiqueta": "toma E · NOMBRES DE LAS LETRAS «ese, te» · grafía «Ese, te.», voz cálida, alegre y amable, ritmo suave, «Decimos los nombres de las letras...», semilla 1234 · recortada de nuevo para conservar «te» · QA REVISAR",
+      "texto": "st",
+      "uso": "Sílaba «st» de una ficha de sílabas (phonemes) de las secciones nuevas de codas/TL. Alex pidió los dos sonidos separados por una pausa corta; la etiqueta indica si la toma trae los sonidos separados o los nombres de las letras.",
+      "prompt": "[warm, cheerful, kind teacher voice, gentle pace] Decimos los nombres de las letras... [long pause] Ese, te. [long pause] Fin.",
+      "notas": "El recorte automático había dejado solo «ese»; se recortó otra vez desde el crudo. Whisper small «S.T.». «ese», pausa y «te». QA: REVISAR. Duración 1.71 s."
+    },
+    "40_sil_crip_rC_s1234.mp3": {
+      "grupo": "40 · crip",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma C · grafía «Críp.» con tilde, para vocal española, etiqueta base alegre, lenta y clara, «Decimos la sílaba, en español...», semilla 1234 · QA OK",
+      "texto": "crip",
+      "uso": "Sílaba «crip» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos la sílaba, en español... [long pause] Críp. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper «CRIP». La vocal i mide formantes de i española (F2 alta, ~2600 Hz), frente a la i abierta de la toma rechazada (~2000 Hz). Aun así no se puede descartar que suene inglesa. QA: OK. Duración 0.74 s."
+    },
+    "40_sil_crip_rD_s2026.mp3": {
+      "grupo": "40 · crip",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma D · grafía «Kripp.», voz cálida y sonriente, «Decimos despacio, con sonido español...», semilla 2026 · QA REVISAR",
+      "texto": "crip",
+      "uso": "Sílaba «crip» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio, con sonido español... [long pause] Kripp. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper small «CRIP», medium «Creep». Vocal i con F2 alta (~2700 Hz), tipo español. QA: REVISAR. Duración 0.81 s."
+    },
+    "40_sil_crip_rE_s42.mp3": {
+      "grupo": "40 · crip",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma E · recorte de «crip» sacado de la palabra española «Cripta.», etiqueta base alegre, semilla 42 · QA REVISAR",
+      "texto": "crip",
+      "uso": "Sílaba «crip» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos la palabra... [long pause] Cripta. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper small «¡Cripe!», medium «¡Creep!». Puede quedar una vocal mínima tras la p. Vocal con formantes de i española. QA: REVISAR. Duración 0.61 s."
+    },
+    "42_sil_dig_rC_s1234.mp3": {
+      "grupo": "42 · dig",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma C · grafía «Dígu.», etiqueta base alegre, lenta y clara, «Decimos la sílaba...», semilla 1234 · QA REVISAR",
+      "texto": "dig",
+      "uso": "Sílaba «dig» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos la sílaba... [long pause] Dígu. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper small «DIG», medium «diga». La cola final es sonora (no «k»), pero la grafía «Dígu» pudo dejar una vocal breve después de la g. QA: REVISAR. Duración 0.79 s."
+    },
+    "42_sil_dig_rD_s555.mp3": {
+      "grupo": "42 · dig",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma D · grafía «Digh.», voz cálida, alegre y amable, ritmo suave, «Decimos con calma...», semilla 555 · QA OK",
+      "texto": "dig",
+      "uso": "Sílaba «dig» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[warm, cheerful, kind teacher voice, gentle pace] Decimos con calma... [long pause] Digh. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper small y medium «dig». La vocal i se mantiene hasta el final; la cola es más débil, así que conviene comprobar que la g final se oye y suena suave. QA: OK. Duración 0.79 s."
+    },
+    "45_sil_gim_rC_s1234.mp3": {
+      "grupo": "45 · gim",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma C · grafía «Jím.» con tilde, etiqueta base alegre, lenta y clara, «Decimos la sílaba, como en gimnasio...», semilla 1234 · recortada de nuevo para no cortar la j inicial · QA RECHAZO",
+      "texto": "gim",
+      "uso": "Sílaba «gim» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos la sílaba, como en gimnasio... [long pause] Jím. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. El primer recorte se comía el inicio de la j; se recortó otra vez desde el crudo. Empieza con la j («jim») y termina en m. Whisper «¡HIM!» / «Him». QA: RECHAZO. Duración 0.90 s."
+    },
+    "45_sil_gim_rD_s7.mp3": {
+      "grupo": "45 · gim",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma D · recorte de «gim» sacado de la palabra española «Gimnasio.», voz cálida y sonriente, semilla 7 · QA RECHAZO",
+      "texto": "gim",
+      "uso": "Sílaba «gim» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos la palabra despacio... [long pause] Gimnasio. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Recorte de «gimnasio» hasta la m, sin la n siguiente. Whisper small «¡Him!»; en pruebas anteriores medium escribió «Jim». Final con fundido suave. QA: RECHAZO. Duración 0.62 s."
+    },
+    "45_sil_gim_rE_s2026.mp3": {
+      "grupo": "45 · gim",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma E · grafía «Jimm.», voz cálida, alegre y amable, «Decimos con alegría...», semilla 2026 · QA RECHAZO",
+      "texto": "gim",
+      "uso": "Sílaba «gim» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[warm, cheerful, kind teacher voice] Decimos con alegría... [long pause] Jimm. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper «¡Dim!» / «¡DIM!»: puede que la consonante inicial no suene como la j de gimnasio. QA: RECHAZO. Duración 0.90 s."
+    },
+    "45_sil_gim_tB_s7_vol.mp3": {
+      "grupo": "45 · gim",
+      "etiqueta": "toma B de la ronda anterior (la que Alex oyó bien pero muy baja) · mismo audio, solo con el volumen ajustado al de las aprobadas · QA RECHAZO",
+      "texto": "gim",
+      "uso": "Sílaba «gim» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio... [long pause] Jímm. [long pause] Fin.",
+      "notas": "Es la toma B aprobada en sonido por Alex («Suena bien pero muy bajo»). Medición: su sonoridad ya estaba en −21,84 dB, dentro del rango de las aprobadas (mediana −22,06; entre −24,24 y −21,05). Se ajustó −0,2 dB para igualarla a la mediana; no se cambió nada más y no satura. Duración 1,07 s, igual que el original. QA: RECHAZO. Duración 1.07 s."
+    },
+    "50_sil_lip_rC_s1234.mp3": {
+      "grupo": "50 · lip",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma C · grafía «Líp.» con tilde, etiqueta base alegre, lenta y clara, «Decimos la sílaba, en español...», semilla 1234 · QA REVISAR",
+      "texto": "lip",
+      "uso": "Sílaba «lip» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos la sílaba, en español... [long pause] Líp. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper small «Lip», medium «LEAP». La i es española al principio pero se abre hacia el final; hay una explosión de la p separada. QA: REVISAR. Duración 0.83 s."
+    },
+    "50_sil_lip_rD_s2026.mp3": {
+      "grupo": "50 · lip",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma D · grafía «Liip.», voz cálida y sonriente, «Decimos despacio, con sonido español...», semilla 2026 · QA RECHAZO",
+      "texto": "lip",
+      "uso": "Sílaba «lip» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio, con sonido español... [long pause] Liip. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper «Leap» / «LEAP»: puede sonar todavía en inglés, aunque la i mide F2 alta (~3000 Hz). QA: RECHAZO. Duración 1.03 s."
+    },
+    "50_sil_lip_rE_s42.mp3": {
+      "grupo": "50 · lip",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma E · recorte de «lip» sacado de la palabra española «Felipe.», etiqueta base alegre, semilla 42 · QA REVISAR",
+      "texto": "lip",
+      "uso": "Sílaba «lip» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos la palabra... [long pause] Felipe. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper small «¡Lip!», medium «¡Li-». El recorte empieza dentro de la l; se añadió silencio antes y un fundido corto de entrada. QA: REVISAR. Duración 0.48 s."
+    },
+    "60_sil_obs_rC_s1234.mp3": {
+      "grupo": "60 · obs",
+      "etiqueta": "toma C · grafía «Óbsss.», más lenta, etiqueta base alegre, lenta y clara, «Decimos muy despacio la sílaba...», semilla 1234 · QA REVISAR",
+      "texto": "obs",
+      "uso": "Sílaba «obs» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos muy despacio la sílaba... [long pause] Óbsss. [long pause] Fin.",
+      "notas": "Más lenta que las rechazadas (1,29 s frente a ~0,8 s). La s final dura unos 0,6 s y decae suave. Whisper small «¡Obs!», medium «Ops!». QA: REVISAR. Duración 1.29 s."
+    },
+    "60_sil_obs_rD_s2026.mp3": {
+      "grupo": "60 · obs",
+      "etiqueta": "toma D · grafía «Obsss.», voz cálida y sonriente, «Decimos muy despacio, alargando la ese final...», semilla 2026 · QA RECHAZO",
+      "texto": "obs",
+      "uso": "Sílaba «obs» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos muy despacio, alargando la ese final... [long pause] Obsss. [long pause] Fin.",
+      "notas": "Duración 1,44 s; s final de unos 0,6 s, final suave. Whisper «¡Ops!» / «Ops!». QA: RECHAZO. Duración 1.44 s."
+    },
+    "60_sil_obs_rE_s555.mp3": {
+      "grupo": "60 · obs",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma E · recorte de «obs» sacado de «Obstáculo.», voz cálida, alegre y amable, ritmo suave, semilla 555 · QA RECHAZO",
+      "texto": "obs",
+      "uso": "Sílaba «obs» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[warm, cheerful, kind teacher voice, gentle pace] Decimos la palabra con calma... [long pause] Obstáculo. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Recorte antes de la t de «obstáculo». La s final dura solo unos 0,2 s, menos que en las tomas C y D. Whisper «¡Ops!». QA: RECHAZO. Duración 0.62 s."
+    },
+    "62_sil_pig_rC_s1234.mp3": {
+      "grupo": "62 · pig",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma C · grafía «Pígu.», etiqueta base alegre, lenta y clara, «Decimos la sílaba, en español...», semilla 1234 · QA RECHAZO",
+      "texto": "pig",
+      "uso": "Sílaba «pig» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos la sílaba, en español... [long pause] Pígu. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper «¡Pigu!» / «PIGO»: parece que queda una vocal «u» después de la g. QA: RECHAZO. Duración 0.70 s."
+    },
+    "62_sil_pig_rD_s2026.mp3": {
+      "grupo": "62 · pig",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma D · grafía «Píg.» con tilde, voz cálida y sonriente, «Decimos despacio, con sonido español...», semilla 2026 · QA RECHAZO",
+      "texto": "pig",
+      "uso": "Sílaba «pig» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio, con sonido español... [long pause] Píg. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper «Big» / «big»: la p inicial puede oírse como b, y no se puede descartar que suene inglés. La vocal i se mantiene (F2 alta). QA: RECHAZO. Duración 0.79 s."
+    },
+    "65_sil_rar_rC_s1234.mp3": {
+      "grupo": "65 · rar",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma C · grafía «Rrarr.», etiqueta base alegre, lenta y clara, «Decimos la sílaba...», semilla 1234 · QA RECHAZO",
+      "texto": "rar",
+      "uso": "Sílaba «rar» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos la sílaba... [long pause] Rrarr. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper «¡Raz!» / «¡Raf!»: la r final puede sonar como s o f. La r inicial es múltiple (vibraciones visibles en la señal). Final suave. QA: RECHAZO. Duración 1.12 s."
+    },
+    "65_sil_rar_rD_s2026.mp3": {
+      "grupo": "65 · rar",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma D · grafía «Rrar.», voz cálida y sonriente, «Decimos despacio, marcando las erres...», semilla 2026 · QA RECHAZO",
+      "texto": "rar",
+      "uso": "Sílaba «rar» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, warm, smiling, kind teacher voice] Decimos despacio, marcando las erres... [long pause] Rrar. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper «¡RAS!» / «RAAAFF»: la r final puede sonar como s o f. QA: RECHAZO. Duración 1.20 s."
+    },
+    "65_sil_rar_rE_s42.mp3": {
+      "grupo": "65 · rar",
+      "etiqueta": "⚠ REVISAR CON ATENCIÓN · toma E · recorte de «rar» sacado de la palabra española «Raro.», antes de la o final, etiqueta base alegre, semilla 42 · QA REVISAR",
+      "texto": "rar",
+      "uso": "Sílaba «rar» interna de las palabras nuevas de codas/TL.",
+      "prompt": "[slow, clear, warm, cheerful, kind teacher voice] Decimos la palabra... [long pause] Raro. [long pause] Fin.",
+      "notas": "⚠ REVISAR CON ATENCIÓN: no se da por verificado. Whisper small «¡Rar!», medium «RARO». R inicial múltiple; final con fundido suave. QA: REVISAR. Duración 0.68 s."
+    }
+  }
+}
