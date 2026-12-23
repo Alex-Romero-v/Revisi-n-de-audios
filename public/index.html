@@ -1,75 +1,130 @@
 <!DOCTYPE html>
 <html lang="es-MX">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <title>Silabio · revisión de audios</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>Silabio · revisión de audios</title>
+<style>
+:root{--ok:#1b8a3a;--mal:#c62828;--borde:#d7dbe0;--fondo:#f5f6f8}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fondo);color:#1d2126;font-size:17px}
+header{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--borde);padding:10px 12px}
+header h1{font-size:19px;margin:0 0 4px}
+#cuenta{font-size:14px;color:#555}
+main{max-width:720px;margin:0 auto;padding:10px 10px 30px}
+.tarjeta{background:#fff;border:1px solid var(--borde);border-radius:12px;padding:12px;margin:10px 0}
+.tarjeta.bien{border-color:var(--ok);box-shadow:inset 4px 0 0 var(--ok)}
+.tarjeta.mal{border-color:var(--mal);box-shadow:inset 4px 0 0 var(--mal)}
+.palabra{font-size:24px;font-weight:700;margin:0 0 8px}
+.fila{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0}
+.fila audio{flex:1 1 200px;min-width:0;width:100%;height:40px}
+.op{font-weight:700;min-width:22px}
+button{font:inherit;border:1px solid var(--borde);background:#fff;border-radius:10px;padding:10px 14px;min-height:44px;cursor:pointer}
+.b-bien[aria-pressed=true]{background:var(--ok);color:#fff;border-color:var(--ok)}
+.b-mal[aria-pressed=true]{background:var(--mal);color:#fff;border-color:var(--mal)}
+.b-el[aria-pressed=true]{background:#1f5fbf;color:#fff;border-color:#1f5fbf}
+textarea{width:100%;font:inherit;border:1px solid var(--borde);border-radius:10px;padding:8px;margin-top:6px;resize:vertical}
+.acciones{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 8px}
+.acciones button{flex:1 1 140px}
+#salida{width:100%;min-height:160px;font:14px ui-monospace,Menlo,monospace}
+#aviso{font-size:14px;color:#333;min-height:20px}
+</style>
 </head>
 <body>
-  <header class="cabecera">
-    <div class="cabecera__fila">
-      <h1>Silabio · revisión de audios</h1>
-      <p class="cabecera__estado" id="estado-manifiesto" aria-live="polite">Cargando…</p>
-    </div>
-
-    <div class="contadores" id="contadores" aria-live="polite"></div>
-
-    <div class="barra">
-      <label class="campo">
-        <span>Lote</span>
-        <select id="sel-lote"></select>
-      </label>
-      <div class="segmentos" role="group" aria-label="Filtrar por estado" id="filtros">
-        <button type="button" data-filtro="todos">Todos</button>
-        <button type="button" data-filtro="pendiente">Pendientes</button>
-        <button type="button" data-filtro="bien">Bien</button>
-        <button type="button" data-filtro="mal">Mal</button>
-        <button type="button" data-filtro="comentados">Con comentario</button>
-      </div>
-      <label class="campo campo--crece">
-        <span>Buscar</span>
-        <input type="search" id="buscar" placeholder="sílaba, archivo, texto…" autocomplete="off">
-      </label>
-      <div class="segmentos" role="group" aria-label="Velocidad para todos" id="velocidades">
-        <button type="button" data-velocidad="0.75">0.75×</button>
-        <button type="button" data-velocidad="1">1×</button>
-      </div>
-    </div>
-
-    <div class="barra barra--acciones">
-      <button type="button" id="btn-actualizar">↻ Actualizar</button>
-      <button type="button" id="btn-copiar">Copiar resumen</button>
-      <button type="button" id="btn-copiar-md">Copiar Markdown</button>
-      <button type="button" id="btn-exportar">Exportar revisión (.json)</button>
-      <label class="boton">Importar revisión<input type="file" id="in-importar" accept="application/json,.json" hidden></label>
-      <label class="boton boton--primario">＋ Añadir audios para escuchar<input type="file" id="in-locales" accept="audio/*" multiple hidden></label>
-    </div>
-
-    <div class="aviso-nuevos" id="aviso-nuevos" hidden>
-      Hay audios nuevos o cambios publicados.
-      <button type="button" id="btn-aplicar-nuevos">Mostrar ahora</button>
-    </div>
-  </header>
-
-  <details class="avisos" id="avisos" hidden>
-    <summary id="avisos-resumen"></summary>
-    <ul id="avisos-lista"></ul>
-  </details>
-
-  <main id="lista" tabindex="-1"></main>
-
-  <div class="soltar" id="soltar" hidden><p>Suelta los audios para escucharlos aquí</p></div>
-
-  <footer class="pie">
-    <p><strong>Atajos</strong> (con una tarjeta seleccionada): <kbd>Espacio</kbd> reproducir/pausar ·
-      <kbd>R</kbd> repetir · <kbd>B</kbd> bien · <kbd>M</kbd> mal · <kbd>U</kbd> quitar marca ·
-      <kbd>J</kbd>/<kbd>K</kbd> siguiente/anterior · <kbd>C</kbd> comentar</p>
-    <p>Las marcas y comentarios se guardan en este navegador. Usa «Exportar revisión» para compartirlos.</p>
-  </footer>
-
-  <noscript><p class="vacio">Esta página necesita JavaScript.</p></noscript>
+<header>
+  <h1>Silabio · revisión de audios</h1>
+  <div id="cuenta"></div>
+</header>
+<main>
+  <div id="lista"></div>
+  <div class="acciones">
+    <button type="button" id="copiar">Copiar resultado</button>
+    <button type="button" id="descargar">Descargar resultado</button>
+  </div>
+  <div id="aviso" aria-live="polite"></div>
+  <textarea id="salida" readonly aria-label="Resultado de la revisión"></textarea>
+</main>
+<script>
+const CLAVE = 'silabio-revision:61-palabras-2026-12-23';
+const DATOS = [{"id": "altas", "palabra": "altas", "tomas": [{"opcion": "A", "archivo": "audios/01_altas.mp3"}]}, {"id": "antiguo", "palabra": "antiguo", "tomas": [{"opcion": "A", "archivo": "audios/02_antiguo.mp3"}]}, {"id": "aparece", "palabra": "aparece", "tomas": [{"opcion": "A", "archivo": "audios/03_aparece.mp3"}]}, {"id": "asiento", "palabra": "asiento", "tomas": [{"opcion": "A", "archivo": "audios/04_asiento.mp3"}]}, {"id": "atoró", "palabra": "atoró", "tomas": [{"opcion": "A", "archivo": "audios/05_atoro.mp3"}]}, {"id": "aves", "palabra": "aves", "tomas": [{"opcion": "A", "archivo": "audios/06_aves.mp3"}]}, {"id": "brilla", "palabra": "brilla", "tomas": [{"opcion": "A", "archivo": "audios/07_brilla.mp3"}]}, {"id": "buscamos", "palabra": "buscamos", "tomas": [{"opcion": "A", "archivo": "audios/08_buscamos.mp3"}]}, {"id": "cajas", "palabra": "cajas", "tomas": [{"opcion": "A", "archivo": "audios/09_cajas.mp3"}]}, {"id": "cámara", "palabra": "cámara", "tomas": [{"opcion": "A", "archivo": "audios/10_camara.mp3"}]}, {"id": "camila", "palabra": "Camila", "tomas": [{"opcion": "A", "archivo": "audios/11_camila.mp3"}]}, {"id": "cantamos", "palabra": "cantamos", "tomas": [{"opcion": "A", "archivo": "audios/12_cantamos.mp3"}]}, {"id": "carrera", "palabra": "carrera", "tomas": [{"opcion": "A", "archivo": "audios/13_carrera.mp3"}, {"opcion": "B", "archivo": "audios/13_carrera_B.mp3"}]}, {"id": "clases", "palabra": "clases", "tomas": [{"opcion": "A", "archivo": "audios/14_clases.mp3"}]}, {"id": "crecen", "palabra": "crecen", "tomas": [{"opcion": "A", "archivo": "audios/15_crecen.mp3"}]}, {"id": "cruza", "palabra": "cruza", "tomas": [{"opcion": "A", "archivo": "audios/16_cruza.mp3"}]}, {"id": "cúpula", "palabra": "cúpula", "tomas": [{"opcion": "A", "archivo": "audios/17_cupula.mp3"}]}, {"id": "dibujos", "palabra": "dibujos", "tomas": [{"opcion": "A", "archivo": "audios/18_dibujos.mp3"}]}, {"id": "emilio", "palabra": "Emilio", "tomas": [{"opcion": "A", "archivo": "audios/19_emilio.mp3"}]}, {"id": "empiezan", "palabra": "empiezan", "tomas": [{"opcion": "A", "archivo": "audios/20_empiezan.mp3"}]}, {"id": "entero", "palabra": "entero", "tomas": [{"opcion": "A", "archivo": "audios/21_entero.mp3"}]}, {"id": "entrena", "palabra": "entrena", "tomas": [{"opcion": "A", "archivo": "audios/22_entrena.mp3"}]}, {"id": "especiales", "palabra": "especiales", "tomas": [{"opcion": "A", "archivo": "audios/23_especiales.mp3"}]}, {"id": "esteban", "palabra": "Esteban", "tomas": [{"opcion": "A", "archivo": "audios/24_esteban.mp3"}]}, {"id": "formando", "palabra": "formando", "tomas": [{"opcion": "A", "archivo": "audios/25_formando.mp3"}]}, {"id": "fotos", "palabra": "fotos", "tomas": [{"opcion": "A", "archivo": "audios/26_fotos.mp3"}]}, {"id": "frías", "palabra": "frías", "tomas": [{"opcion": "A", "archivo": "audios/27_frias.mp3"}]}, {"id": "fuertes", "palabra": "fuertes", "tomas": [{"opcion": "A", "archivo": "audios/28_fuertes.mp3"}]}, {"id": "incluye", "palabra": "incluye", "tomas": [{"opcion": "A", "archivo": "audios/29_incluye.mp3"}]}, {"id": "indica", "palabra": "indica", "tomas": [{"opcion": "A", "archivo": "audios/30_indica.mp3"}]}, {"id": "intenso", "palabra": "intenso", "tomas": [{"opcion": "A", "archivo": "audios/31_intenso.mp3"}, {"opcion": "B", "archivo": "audios/31_intenso_B.mp3"}]}, {"id": "joaquín", "palabra": "Joaquín", "tomas": [{"opcion": "A", "archivo": "audios/32_joaquin.mp3"}]}, {"id": "joven", "palabra": "joven", "tomas": [{"opcion": "A", "archivo": "audios/33_joven.mp3"}]}, {"id": "juego", "palabra": "juego", "tomas": [{"opcion": "A", "archivo": "audios/34_juego.mp3"}]}, {"id": "lentes", "palabra": "lentes", "tomas": [{"opcion": "A", "archivo": "audios/35_lentes.mp3"}]}, {"id": "llovió", "palabra": "llovió", "tomas": [{"opcion": "A", "archivo": "audios/36_llovio.mp3"}]}, {"id": "luciana", "palabra": "Luciana", "tomas": [{"opcion": "A", "archivo": "audios/37_luciana.mp3"}]}, {"id": "marca", "palabra": "marca", "tomas": [{"opcion": "A", "archivo": "audios/38_marca.mp3"}]}, {"id": "mariana", "palabra": "Mariana", "tomas": [{"opcion": "A", "archivo": "audios/39_mariana.mp3"}]}, {"id": "mezclamos", "palabra": "mezclamos", "tomas": [{"opcion": "A", "archivo": "audios/40_mezclamos.mp3"}]}, {"id": "mini", "palabra": "mini", "tomas": [{"opcion": "A", "archivo": "audios/41_mini.mp3"}]}, {"id": "mónica", "palabra": "Mónica", "tomas": [{"opcion": "A", "archivo": "audios/42_monica.mp3"}]}, {"id": "muestra", "palabra": "muestra", "tomas": [{"opcion": "A", "archivo": "audios/43_muestra.mp3"}]}, {"id": "museo", "palabra": "museo", "tomas": [{"opcion": "A", "archivo": "audios/44_museo.mp3"}]}, {"id": "palmeras", "palabra": "palmeras", "tomas": [{"opcion": "A", "archivo": "audios/45_palmeras.mp3"}]}, {"id": "patines", "palabra": "patines", "tomas": [{"opcion": "A", "archivo": "audios/46_patines.mp3"}]}, {"id": "pirámides", "palabra": "pirámides", "tomas": [{"opcion": "A", "archivo": "audios/47_piramides.mp3"}]}, {"id": "raíces", "palabra": "raíces", "tomas": [{"opcion": "A", "archivo": "audios/48_raices.mp3"}, {"opcion": "B", "archivo": "audios/48_raices_B.mp3"}]}, {"id": "reciben", "palabra": "reciben", "tomas": [{"opcion": "A", "archivo": "audios/49_reciben.mp3"}]}, {"id": "recicladas", "palabra": "recicladas", "tomas": [{"opcion": "A", "archivo": "audios/50_recicladas.mp3"}]}, {"id": "reúne", "palabra": "reúne", "tomas": [{"opcion": "A", "archivo": "audios/51_reune.mp3"}]}, {"id": "rosas", "palabra": "rosas", "tomas": [{"opcion": "A", "archivo": "audios/52_rosas.mp3"}]}, {"id": "saltea", "palabra": "saltea", "tomas": [{"opcion": "A", "archivo": "audios/53_saltea.mp3"}]}, {"id": "sencillo", "palabra": "sencillo", "tomas": [{"opcion": "A", "archivo": "audios/54_sencillo.mp3"}]}, {"id": "silencio", "palabra": "silencio", "tomas": [{"opcion": "A", "archivo": "audios/55_silencio.mp3"}]}, {"id": "sonrisa", "palabra": "sonrisa", "tomas": [{"opcion": "A", "archivo": "audios/56_sonrisa.mp3"}]}, {"id": "trajeron", "palabra": "trajeron", "tomas": [{"opcion": "A", "archivo": "audios/57_trajeron.mp3"}]}, {"id": "usar", "palabra": "usar", "tomas": [{"opcion": "A", "archivo": "audios/58_usar.mp3"}]}, {"id": "viernes", "palabra": "viernes", "tomas": [{"opcion": "A", "archivo": "audios/59_viernes.mp3"}]}, {"id": "visitamos", "palabra": "visitamos", "tomas": [{"opcion": "A", "archivo": "audios/60_visitamos.mp3"}]}, {"id": "vista", "palabra": "vista", "tomas": [{"opcion": "A", "archivo": "audios/61_vista.mp3"}]}];
+let rev = {};
+try { rev = JSON.parse(localStorage.getItem(CLAVE) || '{}') || {}; } catch (e) { rev = {}; }
+function guardar(){ try { localStorage.setItem(CLAVE, JSON.stringify(rev)); } catch (e) {} actualizar(); }
+const lista = document.getElementById('lista');
+const todos = [];
+function pararOtros(a){ todos.forEach(x => { if (x !== a) x.pause(); }); }
+DATOS.forEach((d, i) => {
+  const r = rev[d.id] || (rev[d.id] = {});
+  const t = document.createElement('section');
+  t.className = 'tarjeta';
+  const h = document.createElement('p'); h.className = 'palabra'; h.textContent = (i + 1) + '. ' + d.palabra; t.appendChild(h);
+  const varias = d.tomas.length > 1;
+  d.tomas.forEach(tm => {
+    const f = document.createElement('div'); f.className = 'fila';
+    if (varias) { const s = document.createElement('span'); s.className = 'op'; s.textContent = tm.opcion; f.appendChild(s); }
+    const a = document.createElement('audio'); a.controls = true; a.preload = 'none'; a.src = tm.archivo; a.setAttribute('aria-label', 'Reproducir ' + d.palabra + (varias ? ' ' + tm.opcion : ''));
+    a.addEventListener('play', () => pararOtros(a)); todos.push(a); f.appendChild(a);
+    if (varias) {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'b-el'; b.textContent = 'Elegir ' + tm.opcion;
+      b.setAttribute('aria-pressed', String(r.elegida === tm.opcion));
+      b.addEventListener('click', () => { r.elegida = r.elegida === tm.opcion ? '' : tm.opcion; guardar(); pintar(); });
+      tm._b = b; f.appendChild(b);
+    }
+    t.appendChild(f);
+  });
+  if (!varias) {
+    const f = document.createElement('div'); f.className = 'fila';
+    const bb = document.createElement('button'); bb.type = 'button'; bb.className = 'b-bien'; bb.textContent = '✔ Bien';
+    const bm = document.createElement('button'); bm.type = 'button'; bm.className = 'b-mal'; bm.textContent = '✖ Mal';
+    bb.addEventListener('click', () => { r.estado = r.estado === 'bien' ? '' : 'bien'; guardar(); pintar(); });
+    bm.addEventListener('click', () => { r.estado = r.estado === 'mal' ? '' : 'mal'; guardar(); pintar(); });
+    d._bb = bb; d._bm = bm; f.appendChild(bb); f.appendChild(bm); t.appendChild(f);
+  }
+  const c = document.createElement('textarea'); c.rows = 2; c.placeholder = 'Comentario (opcional)'; c.value = r.comentario || '';
+  c.addEventListener('input', () => { r.comentario = c.value; guardar(); });
+  t.appendChild(c);
+  d._t = t; lista.appendChild(t);
+  function pintar(){
+    t.classList.remove('bien', 'mal');
+    if (varias) { d.tomas.forEach(tm => tm._b.setAttribute('aria-pressed', String(r.elegida === tm.opcion))); if (r.elegida) t.classList.add('bien'); }
+    else { d._bb.setAttribute('aria-pressed', String(r.estado === 'bien')); d._bm.setAttribute('aria-pressed', String(r.estado === 'mal')); if (r.estado) t.classList.add(r.estado); }
+  }
+  d._pintar = pintar; pintar();
+});
+function resultado(){
+  const L = ['Revisión 61 palabras (23 dic 2026)'];
+  let n = 0;
+  DATOS.forEach((d, i) => {
+    const r = rev[d.id] || {};
+    const com = (r.comentario || '').trim();
+    let marca;
+    if (d.tomas.length > 1) { marca = r.elegida ? 'elijo ' + r.elegida : 'sin elegir'; if (r.elegida) n++; }
+    else { marca = r.estado === 'bien' ? 'Bien' : r.estado === 'mal' ? 'Mal' : 'sin marcar'; if (r.estado) n++; }
+    L.push((i + 1) + '. ' + d.palabra + ': ' + marca + (com ? ' — ' + com : ''));
+  });
+  return { texto: L.join('\n'), n };
+}
+function actualizar(){
+  const { texto, n } = resultado();
+  document.getElementById('salida').value = texto;
+  document.getElementById('cuenta').textContent = n + ' de ' + DATOS.length + ' revisadas';
+}
+actualizar();
+const aviso = m => { document.getElementById('aviso').textContent = m; };
+document.getElementById('copiar').addEventListener('click', async () => {
+  const { texto } = resultado(); const s = document.getElementById('salida'); s.value = texto;
+  try { await navigator.clipboard.writeText(texto); aviso('Resultado copiado.'); }
+  catch (e) { s.focus(); s.select(); s.setSelectionRange(0, texto.length); let ok = false; try { ok = document.execCommand('copy'); } catch (_) {} aviso(ok ? 'Resultado copiado.' : 'El resultado está seleccionado abajo: mantenlo pulsado y copia.'); }
+});
+document.getElementById('descargar').addEventListener('click', () => {
+  const { texto } = resultado();
+  const b = new Blob([texto], { type: 'text/plain;charset=utf-8' });
+  const u = URL.createObjectURL(b); const a = document.createElement('a');
+  a.href = u; a.download = 'revision_61_palabras.txt'; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(u), 2000); aviso('Resultado descargado.');
+});
+</script>
 </body>
 </html>
